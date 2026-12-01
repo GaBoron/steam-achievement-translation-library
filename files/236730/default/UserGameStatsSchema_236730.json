@@ -1,0 +1,791 @@
+{
+  "achievements": {
+    "6_UNIT_CONVOY": {
+      "translations": {
+        "english": {
+          "description": "Build a convoy made of 6 units.",
+          "name": "That's What I Call a Convoy!"
+        },
+        "schinese": {
+          "description": "组建一支由 6 个单位组成的车队。",
+          "name": "这才叫车队！"
+        }
+      }
+    },
+    "BUY_100_UNIT": {
+      "translations": {
+        "english": {
+          "description": "Buy 100 units.",
+          "name": "Squad Quartermaster"
+        },
+        "schinese": {
+          "description": "购买 100 个单位。",
+          "name": "小队军需官"
+        }
+      }
+    },
+    "BUY_10_UNIT": {
+      "translations": {
+        "english": {
+          "description": "Buy 10 units.",
+          "name": "I'll Take This And That, And…"
+        },
+        "schinese": {
+          "description": "购买 10 个单位。",
+          "name": "这个那个我都要"
+        }
+      }
+    },
+    "BUY_50_UNIT": {
+      "translations": {
+        "english": {
+          "description": "Buy 50 units.",
+          "name": "Squad Merchant"
+        },
+        "schinese": {
+          "description": "购买 50 个单位。",
+          "name": "小队商人"
+        }
+      }
+    },
+    "COLLECT_1000_CARUSAURUM": {
+      "translations": {
+        "english": {
+          "description": "Gather 1000 units of Carusaurum.",
+          "name": "I'm Rich!"
+        },
+        "schinese": {
+          "description": "采集 1000 单位卡鲁萨矿石。",
+          "name": "我发财了！"
+        }
+      }
+    },
+    "COLLECT_100_CARUSAURUM": {
+      "translations": {
+        "english": {
+          "description": "Gather 100 units of Carusaurum.",
+          "name": "Money Is Everything"
+        },
+        "schinese": {
+          "description": "采集 100 单位卡鲁萨矿石。",
+          "name": "有钱就有一切"
+        }
+      }
+    },
+    "COLLECT_10_CARUSAURUM": {
+      "translations": {
+        "english": {
+          "description": "Gather 10 units of Carusaurum.",
+          "name": "They're Mine, Mine!"
+        },
+        "schinese": {
+          "description": "采集 10 单位卡鲁萨矿石。",
+          "name": "都是我的！"
+        }
+      }
+    },
+    "DESTROY_1000_TOWERS": {
+      "translations": {
+        "english": {
+          "description": "Destroy 1000 towers.",
+          "name": "Destroyer"
+        },
+        "schinese": {
+          "description": "摧毁 1000 座炮塔。",
+          "name": "毁灭者"
+        }
+      }
+    },
+    "DESTROY_100_TOWERS": {
+      "translations": {
+        "english": {
+          "description": "Destroy 100 towers.",
+          "name": "Demolisher"
+        },
+        "schinese": {
+          "description": "摧毁 100 座炮塔。",
+          "name": "拆迁专家"
+        }
+      }
+    },
+    "DESTROY_10_TOWERS": {
+      "translations": {
+        "english": {
+          "description": "Destroy 10 towers.",
+          "name": "First Blood"
+        },
+        "schinese": {
+          "description": "摧毁 10 座炮塔。",
+          "name": "首杀"
+        }
+      }
+    },
+    "DESTROY_10_TOWERS_EACH_TYPE": {
+      "translations": {
+        "english": {
+          "description": "Destroy 10 towers of each type.",
+          "name": "Towers Bane"
+        },
+        "schinese": {
+          "description": "每种类型的炮塔各摧毁 10 座。",
+          "name": "炮塔克星"
+        }
+      }
+    },
+    "EVERY_GOLD_MEDAL": {
+      "translations": {
+        "english": {
+          "description": "Earn every gold medal there is to earn in this game.",
+          "name": "War Hero"
+        },
+        "schinese": {
+          "description": "拿到本作中所有可获得的金牌。",
+          "name": "战争英雄"
+        }
+      }
+    },
+    "FULL_UPGRADE": {
+      "translations": {
+        "english": {
+          "description": "Fully upgrade one of your units.",
+          "name": "Pimp My Ride"
+        },
+        "schinese": {
+          "description": "把其中一个单位完全升级。",
+          "name": "改装我的座驾"
+        }
+      }
+    },
+    "GATHER_20_ABILITIES": {
+      "translations": {
+        "english": {
+          "description": "Gather 20 abilities.",
+          "name": "Little Collector"
+        },
+        "schinese": {
+          "description": "收集 20 个能力。",
+          "name": "小小收藏家"
+        }
+      }
+    },
+    "GATHER_500_ABILITIES": {
+      "translations": {
+        "english": {
+          "description": "Gather 500 abilities.",
+          "name": "Suit Up!"
+        },
+        "schinese": {
+          "description": "收集 500 个能力。",
+          "name": "全副武装！"
+        }
+      }
+    },
+    "GOLD_EFFICIENT_3": {
+      "translations": {
+        "english": {
+          "description": "Earn 3 gold medals of Efficiency.",
+          "name": "Armor of Steel"
+        },
+        "schinese": {
+          "description": "获得 3 枚「高效」金牌。",
+          "name": "钢铁之甲"
+        }
+      }
+    },
+    "GOLD_MEDAL_1": {
+      "translations": {
+        "english": {
+          "description": "Earn a gold medal.",
+          "name": "Gold Standard"
+        },
+        "schinese": {
+          "description": "获得一枚金牌。",
+          "name": "金本位"
+        }
+      }
+    },
+    "GOLD_RUTHLESS_3": {
+      "translations": {
+        "english": {
+          "description": "Earn 3 gold medals of Ruthlessness.",
+          "name": "Fist of Stone"
+        },
+        "schinese": {
+          "description": "获得 3 枚「冷酷」金牌。",
+          "name": "磐石之拳"
+        }
+      }
+    },
+    "GOLD_SWIFT_3": {
+      "translations": {
+        "english": {
+          "description": "Earn 3 gold medals of Swiftness.",
+          "name": "Speed of Light"
+        },
+        "schinese": {
+          "description": "获得 3 枚「迅捷」金牌。",
+          "name": "光速"
+        }
+      }
+    },
+    "M01": {
+      "translations": {
+        "english": {
+          "description": "Upload Project's Shockwave data to Doctor Zander.",
+          "name": "Doomsday Weapon Specialist"
+        },
+        "schinese": {
+          "description": "把「冲击波计划」的数据上传给赞德博士。",
+          "name": "末日武器专家"
+        }
+      }
+    },
+    "M04": {
+      "translations": {
+        "english": {
+          "description": "Finish all VR trainings.",
+          "name": "VR Is Overrated"
+        },
+        "schinese": {
+          "description": "完成全部 VR 训练。",
+          "name": "虚拟现实被高估了"
+        }
+      }
+    },
+    "M10": {
+      "translations": {
+        "english": {
+          "description": "Cross the border of the Anomaly.",
+          "name": "I'm Sick of Snow"
+        },
+        "schinese": {
+          "description": "越过异常区边界。",
+          "name": "我受够雪了"
+        }
+      }
+    },
+    "M13": {
+      "translations": {
+        "english": {
+          "description": "Reach Antarctica.",
+          "name": "Have You Seen Amundsen?"
+        },
+        "schinese": {
+          "description": "抵达南极洲。",
+          "name": "见过阿蒙森吗？"
+        }
+      }
+    },
+    "M15BLUE": {
+      "translations": {
+        "english": {
+          "description": "Finish the game but spare Alien cocoons.",
+          "name": "New Neighbors"
+        },
+        "schinese": {
+          "description": "通关，但放过异形虫茧。",
+          "name": "新邻居"
+        }
+      }
+    },
+    "M15RED": {
+      "translations": {
+        "english": {
+          "description": "Finish the game by destroying the Anomaly.",
+          "name": "Eternal Winter Is Coming"
+        },
+        "schinese": {
+          "description": "摧毁异常区并通关。",
+          "name": "凛冬将至"
+        }
+      }
+    },
+    "MORPH_100_TIMES": {
+      "translations": {
+        "english": {
+          "description": "Morph your units 100 times.",
+          "name": "I Just Can't Decide!"
+        },
+        "schinese": {
+          "description": "让单位切换形态 100 次。",
+          "name": "我真的选不出来！"
+        }
+      }
+    },
+    "MORPH_50_TIMES": {
+      "translations": {
+        "english": {
+          "description": "Morph your units 50 times.",
+          "name": "Back And Forth"
+        },
+        "schinese": {
+          "description": "让单位切换形态 50 次。",
+          "name": "反复横跳"
+        }
+      }
+    },
+    "MORPH_5_TIMES": {
+      "translations": {
+        "english": {
+          "description": "Morph your units 5 times.",
+          "name": "Two In One"
+        },
+        "schinese": {
+          "description": "让单位切换形态 5 次。",
+          "name": "一车两用"
+        }
+      }
+    },
+    "MP_BUY_MAX_TECH": {
+      "translations": {
+        "english": {
+          "description": "MULTI: Buy forth technology level.",
+          "name": "Tech Maniac"
+        },
+        "schinese": {
+          "description": "多人：购买第四级科技。",
+          "name": "科技狂人"
+        }
+      }
+    },
+    "MP_DESTROY_10_TOWERS_WITHOUT_UNIT": {
+      "translations": {
+        "english": {
+          "description": "MULTI: Destroy 10 towers without losing a unit.",
+          "name": "Bandit"
+        },
+        "schinese": {
+          "description": "多人：不损失任何单位的情况下摧毁 10 座炮塔。",
+          "name": "强盗"
+        }
+      }
+    },
+    "MP_DESTROY_25_TOWERS_WITHOUT_UNIT": {
+      "translations": {
+        "english": {
+          "description": "MULTI: Destroy 25 towers without losing a unit.",
+          "name": "Juggernaut"
+        },
+        "schinese": {
+          "description": "多人：不损失任何单位的情况下摧毁 25 座炮塔。",
+          "name": "主宰"
+        }
+      }
+    },
+    "MP_DESTROY_50_TOWERS_WITHOUT_UNIT": {
+      "translations": {
+        "english": {
+          "description": "MULTI: Destroy 50 towers without losing a unit.",
+          "name": "Reaper"
+        },
+        "schinese": {
+          "description": "多人：不损失任何单位的情况下摧毁 50 座炮塔。",
+          "name": "死神"
+        }
+      }
+    },
+    "MP_DESTROY_GEN": {
+      "translations": {
+        "english": {
+          "description": "MULTI: Destroy the generator.",
+          "name": "Tower unplugged"
+        },
+        "schinese": {
+          "description": "多人：摧毁发电机。",
+          "name": "拔掉电源"
+        }
+      }
+    },
+    "MP_DESTROY_GEN_ONE_SHOT": {
+      "translations": {
+        "english": {
+          "description": "MULTI: Destroy the generator that has full HP with just one shot.",
+          "name": "One Shot Is All I Need"
+        },
+        "schinese": {
+          "description": "多人：只用一发就打掉满血的发电机。",
+          "name": "一发足矣"
+        }
+      }
+    },
+    "MP_DESTROY_WHOLE_SQUAD": {
+      "translations": {
+        "english": {
+          "description": "MULTI: Destroy whole convoy.",
+          "name": "All targets eliminated"
+        },
+        "schinese": {
+          "description": "多人：全歼敌方车队。",
+          "name": "目标全灭"
+        }
+      }
+    },
+    "MP_DMG_3_AIM_4": {
+      "translations": {
+        "english": {
+          "description": "MULTI: Buy a Damage technology on third level and A.I.M. technology on the forth.",
+          "name": "Guns of Navarone"
+        },
+        "schinese": {
+          "description": "多人：第三级购买「伤害」科技，第四级购买「A.I.M.」科技。",
+          "name": "纳瓦隆大炮"
+        }
+      }
+    },
+    "MP_DMG_3_BERSERK_4": {
+      "translations": {
+        "english": {
+          "description": "MULTI: Buy Damage upgrade on third level and Berserk upgrade on forth.",
+          "name": "Taste My Fire!"
+        },
+        "schinese": {
+          "description": "多人：第三级购买「伤害」升级，第四级购买「狂暴」升级。",
+          "name": "尝尝我的火力！"
+        }
+      }
+    },
+    "MP_HARVEST_500_CARUSAURUM": {
+      "translations": {
+        "english": {
+          "description": "MULTI: Harvest 500 Carusaurum units in one match.",
+          "name": "Carusaurum, My Preciousss"
+        },
+        "schinese": {
+          "description": "多人：在一局对战中采集 500 单位卡鲁萨矿石。",
+          "name": "卡鲁萨，我的宝贝"
+        }
+      }
+    },
+    "MP_HARVEST_600_POINTS": {
+      "translations": {
+        "english": {
+          "description": "MULTI: Harvest 600 points in one match.",
+          "name": "No Need For a Bloodshed"
+        },
+        "schinese": {
+          "description": "多人：在一局对战中拿到 600 分。",
+          "name": "不必见血"
+        }
+      }
+    },
+    "MP_HARVEST_90_ABILITIES": {
+      "translations": {
+        "english": {
+          "description": "MULTI: Harvest 90 abilities in one match.",
+          "name": "Abilities Addict"
+        },
+        "schinese": {
+          "description": "多人：在一局对战中采集 90 个能力。",
+          "name": "能力成瘾"
+        }
+      }
+    },
+    "MP_HERO_3_ABILITY_4_DRONE_BOOST": {
+      "translations": {
+        "english": {
+          "description": "MULTI: Having a HERO upgrade bought on third level of tech and whichever ability upgrade on the forth throw this ability during a match and boost it by Drone Support.",
+          "name": "Ultimate Power"
+        },
+        "schinese": {
+          "description": "多人：第三级科技买「英雄」升级、第四级买任一项能力升级，然后在比赛中释放该能力并用「无人机支援」强化它。",
+          "name": "终极力量"
+        }
+      }
+    },
+    "MP_HOLD_50_ABILITIES": {
+      "translations": {
+        "english": {
+          "description": "MULTI: Hold a total of 50 abilities at once.",
+          "name": "Call Me Hamster"
+        },
+        "schinese": {
+          "description": "多人：一次同时持有 50 个能力。",
+          "name": "叫我仓鼠"
+        }
+      }
+    },
+    "MP_KILL_CONVOY_ONE_KAMIKADZE": {
+      "translations": {
+        "english": {
+          "description": "MULTI: Kill the whole convoy by using one kamikadze.",
+          "name": "Divine Wind"
+        },
+        "schinese": {
+          "description": "多人：用一架神风自爆机消灭整支车队。",
+          "name": "神风"
+        }
+      }
+    },
+    "MP_LOSE_5_MATCHES_IN_A_ROW": {
+      "translations": {
+        "english": {
+          "description": "MULTI: Lose 5 matches in a row.",
+          "name": "Die Hard"
+        },
+        "schinese": {
+          "description": "多人：连续输掉 5 局对战。",
+          "name": "虎胆龙威"
+        }
+      }
+    },
+    "MP_PLAY_TOWERS": {
+      "translations": {
+        "english": {
+          "description": "MULTI: Play Towers in multiplayer mode.",
+          "name": "The Other Side"
+        },
+        "schinese": {
+          "description": "多人：在多人模式中扮演炮塔方。",
+          "name": "另一面"
+        }
+      }
+    },
+    "MP_PLAY_WITHOUT_SURRENDERING": {
+      "translations": {
+        "english": {
+          "description": "MULTI: Play one match without surrendering.",
+          "name": "Young Rural Professional"
+        },
+        "schinese": {
+          "description": "多人：不投降完成一局对战。",
+          "name": "年轻乡下人"
+        }
+      }
+    },
+    "MP_SQUAD_WORTH_VERY_MUCH": {
+      "translations": {
+        "english": {
+          "description": "MULTI: Compose a convoy worth 3000 units of Carusaurum.",
+          "name": "Kiss My Shiny Golden A**"
+        },
+        "schinese": {
+          "description": "多人：组建一支价值 3000 单位卡鲁萨矿石的车队。",
+          "name": "亲亲我闪亮的金屁股"
+        }
+      }
+    },
+    "MP_UNLOCK_ALL_MAPS": {
+      "translations": {
+        "english": {
+          "description": "MULTI: Unlock all maps.",
+          "name": "Mastah Explorah"
+        },
+        "schinese": {
+          "description": "多人：解锁全部地图。",
+          "name": "探险大师"
+        }
+      }
+    },
+    "MP_USE_3_WAVES_IN_A_ROW": {
+      "translations": {
+        "english": {
+          "description": "MULTI: Use tower energy waves 25 times in one match.",
+          "name": "Energy Wave Specialist"
+        },
+        "schinese": {
+          "description": "多人：在一局对战中使用炮塔能量波 25 次。",
+          "name": "能量波专家"
+        }
+      }
+    },
+    "MP_WIN_100_IN_TOTAL": {
+      "translations": {
+        "english": {
+          "description": "MULTI: Win 100 matches in total.",
+          "name": "True fan"
+        },
+        "schinese": {
+          "description": "多人：累计赢下 100 局对战。",
+          "name": "真爱粉"
+        }
+      }
+    },
+    "MP_WIN_20_IN_TOTAL": {
+      "translations": {
+        "english": {
+          "description": "MULTI: Win 20 matches in total.",
+          "name": "Baptism of fire"
+        },
+        "schinese": {
+          "description": "多人：累计赢下 20 局对战。",
+          "name": "战火洗礼"
+        }
+      }
+    },
+    "MP_WIN_3_IN_A_ROW": {
+      "translations": {
+        "english": {
+          "description": "MULTI: Win 3 matches in a row.",
+          "name": "Killstreak"
+        },
+        "schinese": {
+          "description": "多人：连赢 3 局对战。",
+          "name": "连胜如虹"
+        }
+      }
+    },
+    "MP_WIN_50_IN_TOTAL": {
+      "translations": {
+        "english": {
+          "description": "MULTI: Win 50 matches in total.",
+          "name": "Veteran"
+        },
+        "schinese": {
+          "description": "多人：累计赢下 50 局对战。",
+          "name": "老兵"
+        }
+      }
+    },
+    "MP_WIN_5_IN_A_ROW": {
+      "translations": {
+        "english": {
+          "description": "MULTI: Win 5 matches in a row.",
+          "name": "Nothing Can Stop Me"
+        },
+        "schinese": {
+          "description": "多人：连赢 5 局对战。",
+          "name": "谁也拦不住我"
+        }
+      }
+    },
+    "MP_WIN_AFTER_LOSING": {
+      "translations": {
+        "english": {
+          "description": "MULTI: Win after losing 3 or more matches.",
+          "name": "Never Surrender!"
+        },
+        "schinese": {
+          "description": "多人：在连输 3 局或以上之后再赢下一局。",
+          "name": "决不投降！"
+        }
+      }
+    },
+    "MP_WIN_BY_TOWERS": {
+      "translations": {
+        "english": {
+          "description": "MULTI: Win a match while controlling the Towers.",
+          "name": "Call Me Alien"
+        },
+        "schinese": {
+          "description": "多人：操控炮塔方赢下一局对战。",
+          "name": "叫我异形"
+        }
+      }
+    },
+    "MP_WIN_IN_LESS_THAN_5_MIN": {
+      "translations": {
+        "english": {
+          "description": "MULTI: Win a match in less than 5 minutes. [Surrender doesn't count]",
+          "name": "Blitzkrieg"
+        },
+        "schinese": {
+          "description": "多人：在 5 分钟内赢下一局对战（对方投降不算）。",
+          "name": "闪电战"
+        }
+      }
+    },
+    "MP_WIN_POINTS_ADVANTAGE": {
+      "translations": {
+        "english": {
+          "description": "MULTI: Win a match by points advantage.",
+          "name": "Nothing Personal - I'm Just Better"
+        },
+        "schinese": {
+          "description": "多人：以分数优势赢下一局对战。",
+          "name": "别介意，我只是更强"
+        }
+      }
+    },
+    "MP_WIN_SQUAD_3_TIMES_IN_A_ROW": {
+      "translations": {
+        "english": {
+          "description": "MULTI: Win by playing the Squad 3 times in a row.",
+          "name": "I'm On Fire!"
+        },
+        "schinese": {
+          "description": "多人：以小队方连赢 3 局对战。",
+          "name": "手感火热！"
+        }
+      }
+    },
+    "MP_WIN_SQUAD_ON_EVERY_MAP": {
+      "translations": {
+        "english": {
+          "description": "MULTI: Win by playing the Squad at least once on every map.",
+          "name": "Veni, Vidi, Vici!"
+        },
+        "schinese": {
+          "description": "多人：在每一张地图上都至少以小队方赢一次。",
+          "name": "我来，我见，我征服！"
+        }
+      }
+    },
+    "MP_WIN_TOWERS_3_TIMES_IN_A_ROW": {
+      "translations": {
+        "english": {
+          "description": "MULTI: Win by playing the Towers three times in a row.",
+          "name": "It's Good To Be An Alien"
+        },
+        "schinese": {
+          "description": "多人：以炮塔方连赢 3 局对战。",
+          "name": "当异形真好"
+        }
+      }
+    },
+    "MP_WIN_TOWERS_ON_EVERY_MAP": {
+      "translations": {
+        "english": {
+          "description": "MULTI: Win by playing the Towers on every map.",
+          "name": "This Is My Planet!"
+        },
+        "schinese": {
+          "description": "多人：在每一张地图上都以炮塔方赢一次。",
+          "name": "这是我的星球！"
+        }
+      }
+    },
+    "MP_WIN_WITH_SQUAD": {
+      "translations": {
+        "english": {
+          "description": "MULTI: Win a match by playing the Squad.",
+          "name": "The Commander Is Born"
+        },
+        "schinese": {
+          "description": "多人：以小队方赢下一局对战。",
+          "name": "指挥官诞生"
+        }
+      }
+    },
+    "SELL_10_UNITS": {
+      "translations": {
+        "english": {
+          "description": "Sell 10 units for their full price.",
+          "name": "Full Refund"
+        },
+        "schinese": {
+          "description": "以原价卖出 10 个单位。",
+          "name": "全额退款"
+        }
+      }
+    },
+    "SELL_10_UNITS_CHEAPER": {
+      "translations": {
+        "english": {
+          "description": "Sell 10 units for the price lower than their original.",
+          "name": "It's Better Than Nothing"
+        },
+        "schinese": {
+          "description": "以低于原价的价格卖出 10 个单位。",
+          "name": "聊胜于无"
+        }
+      }
+    }
+  },
+  "app_id": "236730",
+  "languages": [
+    "english",
+    "schinese"
+  ],
+  "variant_id": "default",
+  "version": 2
+}
