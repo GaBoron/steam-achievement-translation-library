@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_884660.json"`
-Source SHA-256: `"4ba1e1e6c2c37168abdf2347521e9179ea1adc0e6fe34c7361572cf879b79564"`
+Source SHA-256: `"5dd9a32f3c8c0669903582bf423154b41a234b909b356918a24f40285fe9e687"`
 Added: 13; Changed: 0; Removed: 0
 
 ## Added: `"achievement_ready_to_fight"`
@@ -57,7 +57,7 @@ Added: 13; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Play 100 hours in battles"`
-- **schinese:** `"在战斗中游玩100小时"`
+- **schinese:** `"在战斗中游玩 100 小时"`
 - **tchinese:** `"在戰鬥中玩 100 小時"`
 
 ## Added: `"achievement_head_hunter"`
@@ -71,7 +71,7 @@ Added: 13; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Do 4 headshot kills in one game"`
-- **schinese:** `"单场完成4次爆头击杀"`
+- **schinese:** `"单场完成 4 次爆头击杀"`
 - **tchinese:** `"一場遊戲中有 4 次爆頭殺戮"`
 
 ## Added: `"achievement_gunslinger"`
@@ -85,7 +85,7 @@ Added: 13; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Kill 3 enemies at the same time. All kills should be within 10 seconds time from first to last one"`
-- **schinese:** `"同时击杀3名敌人，且从第一次到第三次击杀必须在10秒内完成"`
+- **schinese:** `"在 10 秒内击杀 3 名敌人"`
 - **tchinese:** `"同時殺死 3 個敵人。第一次和最後一次殺戮之間的時間不應超過 10 秒"`
 
 ## Added: `"achievement_bomberman"`
@@ -99,7 +99,7 @@ Added: 13; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Kill 3 players with grenades in one battle"`
-- **schinese:** `"单场用手榴弹击杀3名玩家"`
+- **schinese:** `"单场用手榴弹击杀 3 名玩家"`
 - **tchinese:** `"在一場戰鬥中用手榴彈殺死 3 個敵人"`
 
 ## Added: `"achievement_war_machine"`
@@ -127,7 +127,7 @@ Added: 13; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Kill 7 players in one battle"`
-- **schinese:** `"单场击杀7名玩家"`
+- **schinese:** `"单场击杀 7 名玩家"`
 - **tchinese:** `"在一場戰鬥中殺死 7 個敵人"`
 
 ## Added: `"achievement_equilibrium"`
@@ -141,7 +141,7 @@ Added: 13; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Kill 4 enemies at the same time. All kills should be within 10 seconds time from first to last one"`
-- **schinese:** `"同时击杀4名敌人，且从第一次到第四次击杀必须在10秒内完成"`
+- **schinese:** `"在 10 秒内击杀 4 名敌人"`
 - **tchinese:** `"同時殺死 4 個敵人。第一次和最後一次殺戮之間的時間不應超過 10 秒"`
 
 ## Added: `"achievement_hoarder"`
@@ -155,7 +155,7 @@ Added: 13; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Loot at least one of each Regular, Premium, Tactical and Royale fridges in one battle. You have to take out all the items from the fridge for it to count"`
-- **schinese:** `"单场至少拾取普通、高级、战术、皇家冰箱各一台；必须把冰箱里的物品全部取出才会计入"`
+- **schinese:** `"单场至少搜刮普通、高级、战术、皇家冰箱各 1 台。每台冰箱都要取空才计入。"`
 - **tchinese:** `"在一場戰鬥中至少掠奪普通、高級、戰術與皇家冰箱各一台。必須把冰箱裡的所有物品拿出來才會列入計算"`
 
 ## Added: `"achievement_the_invisible_man"`
@@ -183,5 +183,5 @@ Added: 13; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Win 3 games in a row"`
-- **schinese:** `"连续赢得3场比赛"`
+- **schinese:** `"连续赢得 3 场比赛"`
 - **tchinese:** `"連續贏 3 場遊戲"`
