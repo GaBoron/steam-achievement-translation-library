@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_236730.json"`
-Source SHA-256: `"bb96fa047224271b5cc4f5bb10ae90912ff7cb97fd97c9bb048e5275a4e36843"`
+Source SHA-256: `"65df48595069999dea0a2362efc85e6ad3b6c7e87e3bccde1b382ab405d5f7b7"`
 Added: 65; Changed: 0; Removed: 0
 
 ## Added: `"6_UNIT_CONVOY"`
@@ -662,7 +662,7 @@ Added: 65; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"MULTI: Win after losing 3 or more matches."`
-- **schinese:** `"多人：在连输 3 局或以上之后再赢下一局。"`
+- **schinese:** `"多人：输掉至少 3 局后赢下一局。"`
 
 ## Added: `"MP_WIN_BY_TOWERS"`
 
@@ -686,7 +686,7 @@ Added: 65; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"MULTI: Win a match in less than 5 minutes. [Surrender doesn't count]"`
-- **schinese:** `"多人：在 5 分钟内赢下一局对战（对方投降不算）。"`
+- **schinese:** `"多人：用时少于 5 分钟赢下一局对战（投降不计）。"`
 
 ## Added: `"MP_WIN_POINTS_ADVANTAGE"`
 
