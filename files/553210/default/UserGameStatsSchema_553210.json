@@ -1,0 +1,911 @@
+{
+  "version": 2,
+  "app_id": "553210",
+  "variant_id": "default",
+  "languages": [
+    "english",
+    "schinese"
+  ],
+  "achievements": {
+    "pve.mission.1.1.completed": {
+      "translations": {
+        "english": {
+          "name": "Brothers at Arms",
+          "description": "Complete 'Brothers at Arms' mission."
+        },
+        "schinese": {
+          "name": "兄弟连",
+          "description": "完成“兄弟连”任务。"
+        }
+      }
+    },
+    "all.armor.unlocked": {
+      "translations": {
+        "english": {
+          "name": "Wolf Pack",
+          "description": "Find all surviving brothers."
+        },
+        "schinese": {
+          "name": "狼包",
+          "description": "找到所有幸存的兄弟。"
+        }
+      }
+    },
+    "pve.chapter.1.completed": {
+      "translations": {
+        "english": {
+          "name": "Perfect Storm",
+          "description": "Complete the first campaign."
+        },
+        "schinese": {
+          "name": "完美风暴",
+          "description": "完成第一个战役。"
+        }
+      }
+    },
+    "pve.chapter.2.completed": {
+      "translations": {
+        "english": {
+          "name": "Fatal Aftermath",
+          "description": "Complete the second campaign."
+        },
+        "schinese": {
+          "name": "致命后果",
+          "description": "完成第二个战役。"
+        }
+      }
+    },
+    "pve.chapter.3.completed": {
+      "translations": {
+        "english": {
+          "name": "Wicked Incantation",
+          "description": "Complete the third campaign."
+        },
+        "schinese": {
+          "name": "邪恶咒语",
+          "description": "完成第三个战役。"
+        }
+      }
+    },
+    "pve.kill.barrel.1": {
+      "translations": {
+        "english": {
+          "name": "More Mjod!",
+          "description": "Destroy 30 barrels."
+        },
+        "schinese": {
+          "name": "更多 Mjod！",
+          "description": "摧毁 30 个管子。"
+        }
+      }
+    },
+    "kill.by.plasma.cannon.1": {
+      "translations": {
+        "english": {
+          "name": "Blazing Sun (common)",
+          "description": "Destroy 50 enemies with a Plasma Cannon."
+        },
+        "schinese": {
+          "name": "闪耀太阳（普通）",
+          "description": "使用离子炮杀死 50 个敌人。"
+        }
+      }
+    },
+    "kill.by.plasma.cannon.2": {
+      "translations": {
+        "english": {
+          "name": "Blazing Sun (rare)",
+          "description": "Destroy 150 enemies with a Plasma Cannon."
+        },
+        "schinese": {
+          "name": "闪耀太阳（稀有）",
+          "description": "使用离子炮杀死 150 个敌人。"
+        }
+      }
+    },
+    "kill.by.plasma.cannon.3": {
+      "translations": {
+        "english": {
+          "name": "Blazing Sun (epic)",
+          "description": "Destroy 450 enemies with a Plasma Cannon."
+        },
+        "schinese": {
+          "name": "闪耀太阳（史诗）",
+          "description": "使用离子炮摧毁 450 个敌人。"
+        }
+      }
+    },
+    "kill.by.thunder.hammer.1": {
+      "translations": {
+        "english": {
+          "name": "Thunder Bearer (common)",
+          "description": "Destroy 50 enemies with a Thunder Hammer."
+        },
+        "schinese": {
+          "name": "携雷者（普通）",
+          "description": "使用雷锤杀死 50 个敌人。"
+        }
+      }
+    },
+    "kill.by.thunder.hammer.2": {
+      "translations": {
+        "english": {
+          "name": "Thunder Bearer (rare)",
+          "description": "Destroy 150 enemies with a Thunder Hammer."
+        },
+        "schinese": {
+          "name": "携雷者（稀有）",
+          "description": "使用雷锤杀死 150 个敌人。"
+        }
+      }
+    },
+    "kill.by.thunder.hammer.3": {
+      "translations": {
+        "english": {
+          "name": "Thunder Bearer (epic)",
+          "description": "Destroy 450 enemies with a Thunder Hammer."
+        },
+        "schinese": {
+          "name": "携雷者（史诗）",
+          "description": "使用雷锤杀死 450 个敌人。"
+        }
+      }
+    },
+    "kill.by.sniper.rifle.1": {
+      "translations": {
+        "english": {
+          "name": "Vigilant Eye (common)",
+          "description": "Destroy 50 enemies with a Sniper Rifle."
+        },
+        "schinese": {
+          "name": "警惕之眼（普通）",
+          "description": "使用狙击枪杀死 50 个敌人。"
+        }
+      }
+    },
+    "kill.by.sniper.rifle.2": {
+      "translations": {
+        "english": {
+          "name": "Vigilant Eye (rare)",
+          "description": "Destroy 150 enemies with a Sniper Rifle."
+        },
+        "schinese": {
+          "name": "警惕之眼（稀有）",
+          "description": "使用狙击枪杀死 150 个敌人。"
+        }
+      }
+    },
+    "kill.by.sniper.rifle.3": {
+      "translations": {
+        "english": {
+          "name": "Vigilant Eye (epic)",
+          "description": "Destroy 450 enemies with a Sniper Rifle."
+        },
+        "schinese": {
+          "name": "警惕之眼（史诗）",
+          "description": "使用狙击枪杀死 450 个敌人。"
+        }
+      }
+    },
+    "craft.card.legendary.1": {
+      "translations": {
+        "english": {
+          "name": "Master of the Forge (common)",
+          "description": "Forge 1 legendary card."
+        },
+        "schinese": {
+          "name": "熔铸大师（普通）",
+          "description": "铸造 1 张传奇卡牌。"
+        }
+      }
+    },
+    "craft.card.legendary.2": {
+      "translations": {
+        "english": {
+          "name": "Master of the Forge (rare)",
+          "description": "Forge 5 legendary cards."
+        },
+        "schinese": {
+          "name": "熔铸大师（稀有）",
+          "description": "铸造 5 张传奇卡牌。"
+        }
+      }
+    },
+    "craft.card.legendary.3": {
+      "translations": {
+        "english": {
+          "name": "Master of the Forge (epic)",
+          "description": "Forge 10 legendary cards."
+        },
+        "schinese": {
+          "name": "熔铸大师（史诗）",
+          "description": "铸造 10 张传奇卡牌。"
+        }
+      }
+    },
+    "pve.kill.cultist.1": {
+      "translations": {
+        "english": {
+          "name": "The Exicutioner (common)",
+          "description": "Destroy 50 Chaos Cultists."
+        },
+        "schinese": {
+          "name": "行刑者（普通）",
+          "description": "杀死 50 个混沌邪教徒。"
+        }
+      }
+    },
+    "pve.kill.cultist.2": {
+      "translations": {
+        "english": {
+          "name": "The Exicutioner (rare)",
+          "description": "Destroy 150 Chaos Cultists."
+        },
+        "schinese": {
+          "name": "行刑者（稀有）",
+          "description": "杀死 150 个混沌邪教徒。"
+        }
+      }
+    },
+    "pve.kill.cultist.3": {
+      "translations": {
+        "english": {
+          "name": "The Executioner (epic)",
+          "description": "Destroy 450 Chaos Cultists."
+        },
+        "schinese": {
+          "name": "行刑者（史诗）",
+          "description": "杀死 450 个混沌邪教徒。"
+        }
+      }
+    },
+    "pve.kill.chaus.marines.1": {
+      "translations": {
+        "english": {
+          "name": "The Vindicator (common)",
+          "description": "Destroy 50 Chaos Marines."
+        },
+        "schinese": {
+          "name": "维护者（普通）",
+          "description": "杀死 50 个混沌陆战队员。"
+        }
+      }
+    },
+    "pve.kill.chaus.marines.2": {
+      "translations": {
+        "english": {
+          "name": "The Vindicator (rare)",
+          "description": "Destroy 150 Chaos Marines."
+        },
+        "schinese": {
+          "name": "维护者（稀有）",
+          "description": "杀死 150 个混沌陆战队员。"
+        }
+      }
+    },
+    "pve.kill.chaus.marines.3": {
+      "translations": {
+        "english": {
+          "name": "The Vindicator (epic)",
+          "description": "Destroy 450 Chaos Marines."
+        },
+        "schinese": {
+          "name": "维护者（史诗）",
+          "description": "杀死 450 个混沌陆战队员。"
+        }
+      }
+    },
+    "pve.kill.bloodletters.1": {
+      "translations": {
+        "english": {
+          "name": "The Exorcist (common)",
+          "description": "Destroy 50 Bloodletters of Khorne."
+        },
+        "schinese": {
+          "name": "驱魔者（普通）",
+          "description": "杀死 50 个恐虐放血者。"
+        }
+      }
+    },
+    "pve.kill.bloodletters.2": {
+      "translations": {
+        "english": {
+          "name": "The Exorcist (rare)",
+          "description": "Destroy 150 Bloodletters of Khorne."
+        },
+        "schinese": {
+          "name": "驱魔者（稀有）",
+          "description": "杀死 150 个恐虐放血者。"
+        }
+      }
+    },
+    "pve.kill.bloodletters.3": {
+      "translations": {
+        "english": {
+          "name": "The Exorcist (epic)",
+          "description": "Destroy 450 Bloodletters of Khorne."
+        },
+        "schinese": {
+          "name": "驱魔者（史诗）",
+          "description": "杀死 450 个恐虐放血者。"
+        }
+      }
+    },
+    "armor.ulock.final.slot.power": {
+      "translations": {
+        "english": {
+          "name": "Grey Hunter",
+          "description": "Aquire all upgrades for the Power Armour."
+        },
+        "schinese": {
+          "name": "灰狼猎人",
+          "description": "获得动力装甲的所有升级。"
+        }
+      }
+    },
+    "armor.ulock.final.slot.terminator": {
+      "translations": {
+        "english": {
+          "name": "Wolf Guard",
+          "description": "Aquire all upgrades for the Terminator Armour."
+        },
+        "schinese": {
+          "name": "战狼守卫",
+          "description": "获得终结者装甲的所有升级。"
+        }
+      }
+    },
+    "armor.ulock.final.slot.scout": {
+      "translations": {
+        "english": {
+          "name": "Wolf Scout",
+          "description": "Aquire all upgrades for the Scout Armour."
+        },
+        "schinese": {
+          "name": "战狼哨兵",
+          "description": "获得侦察兵装甲的所有升级。"
+        }
+      }
+    },
+    "skull.arena.mission.start": {
+      "translations": {
+        "english": {
+          "name": "Acolyte of the Blood God",
+          "description": "Take part in the Fall of Kanak event."
+        },
+        "schinese": {
+          "name": "血神的侍僧",
+          "description": "参加“卡纳克的坠落”事件。"
+        }
+      }
+    },
+    "skull.arena.kill.any.units.1": {
+      "translations": {
+        "english": {
+          "name": "Skulls for the Skull Throne! (common)",
+          "description": "Collect 100 skulls."
+        },
+        "schinese": {
+          "name": "头骨王座的头骨（普通)",
+          "description": "收集 100 个头骨。"
+        }
+      }
+    },
+    "skull.arena.kill.any.units.2": {
+      "translations": {
+        "english": {
+          "name": "Skulls for the Skull Throne! (rare)",
+          "description": "Collect 250 skulls."
+        },
+        "schinese": {
+          "name": "头骨王座的头骨（稀有）",
+          "description": "收集 250 个头骨。"
+        }
+      }
+    },
+    "skull.arena.kill.any.units.3": {
+      "translations": {
+        "english": {
+          "name": "Skulls for the Skull Throne! (epic)",
+          "description": "Collect 500 skulls."
+        },
+        "schinese": {
+          "name": "头骨王座的头骨（史诗）",
+          "description": "收集 500 个头骨。"
+        }
+      }
+    },
+    "skull.arena.kill.any.units.4": {
+      "translations": {
+        "english": {
+          "name": "Skulls for the Skull Throne! (legendary)",
+          "description": "Collect 1000 skulls."
+        },
+        "schinese": {
+          "name": "头骨王座的头骨（传说）",
+          "description": "收集 1000 个头骨。"
+        }
+      }
+    },
+    "pve.mission.4.1.completed": {
+      "translations": {
+        "english": {
+          "name": "Forced Retreat",
+          "description": "Complete 'Cold Welcome' mission."
+        },
+        "schinese": {
+          "name": "被迫撤退",
+          "description": "完成“冷酷的迎接”任务。"
+        }
+      }
+    },
+    "pve.mission.4.10.completed": {
+      "translations": {
+        "english": {
+          "name": "At the Threshold of the Unknown",
+          "description": "Complete the fourth campaign."
+        },
+        "schinese": {
+          "name": "在未知的边缘",
+          "description": "完成第四个战役。"
+        }
+      }
+    },
+    "pve.kill.necron.cryptek.n": {
+      "translations": {
+        "english": {
+          "name": "Knowledge or Power",
+          "description": "Defeat Necron Cryptek in the 'Gate to Eternity' mission."
+        },
+        "schinese": {
+          "name": "知识或力量",
+          "description": "在“永恒之门”任务中击败机械骷髅地穴技师。"
+        }
+      }
+    },
+    "pve.kill.keeper.of.secrets.n": {
+      "translations": {
+        "english": {
+          "name": "Revealing Secrets",
+          "description": "Defeat the Keeper of Secrets."
+        },
+        "schinese": {
+          "name": "揭露秘密",
+          "description": "击败守密者。"
+        }
+      }
+    },
+    "pve.kill.keeper.of.secrets.no.obelisk.n": {
+      "translations": {
+        "english": {
+          "name": "Perfect Banishment",
+          "description": "Defeat the Keeper of Secrets without destroying the obelisks."
+        },
+        "schinese": {
+          "name": "完美放逐",
+          "description": "在不破坏方尖碑的情况下击败守密者。"
+        }
+      }
+    },
+    "pve.kill.necron.lord.n": {
+      "translations": {
+        "english": {
+          "name": "Disrupting Plots",
+          "description": "Defeat the Necron Lord."
+        },
+        "schinese": {
+          "name": "中止阴谋",
+          "description": "击败机械骷髅主。"
+        }
+      }
+    },
+    "pve.mission.4.6.use.9.cogitators": {
+      "translations": {
+        "english": {
+          "name": "Thirst for Knowledge",
+          "description": "Aquire data from all 9 cogitators in the 'Straight Through' mission."
+        },
+        "schinese": {
+          "name": "求知若渴",
+          "description": "在“直接穿过”任务中从全部 9 个准直仪获取数据。"
+        }
+      }
+    },
+    "pve.mission.4.9.with.main.hero.only.completed": {
+      "translations": {
+        "english": {
+          "name": "The Undaunted",
+          "description": "Complete 'Stairs of Nightmare' mission whithout any squadmates."
+        },
+        "schinese": {
+          "name": "无所畏惧",
+          "description": "在没有任何小队成员队友的情况下完成“恶梦阶梯”任务。"
+        }
+      }
+    },
+    "pve.mission.4.1.kill.all.and.completed": {
+      "translations": {
+        "english": {
+          "name": "My Enemy’s Enemy Is Not My Friend!",
+          "description": "Destroy all anemies in 'Cold Welcome' mission."
+        },
+        "schinese": {
+          "name": "敌人的敌人也不是我的朋友！",
+          "description": "在“冷酷的迎接”任务中杀死所有敌人。"
+        }
+      }
+    },
+    "pve.kill.necron.lychguard.1": {
+      "translations": {
+        "english": {
+          "name": "A Matter of Honour",
+          "description": "Defeat 10 Necron Lychguards."
+        },
+        "schinese": {
+          "name": "荣耀事迹",
+          "description": "击败 10 个机械骷髅尸卫士。"
+        }
+      }
+    },
+    "pve.kill.necron.destroyer.1": {
+      "translations": {
+        "english": {
+          "name": "Stopping Destruction",
+          "description": "Defeat 5 Necron Destroyer"
+        },
+        "schinese": {
+          "name": "阻止破坏",
+          "description": "击败 5 个机械骷髅摧毁者"
+        }
+      }
+    },
+    "kill.by.gravgun.1": {
+      "translations": {
+        "english": {
+          "name": "Restrained Gravity (common)",
+          "description": "Destroy 50 enemies with a Grav-gun."
+        },
+        "schinese": {
+          "name": "重力受限（普通）",
+          "description": "使用重力枪杀死 50 个敌人。"
+        }
+      }
+    },
+    "kill.by.gravgun.2": {
+      "translations": {
+        "english": {
+          "name": "Restrained Gravity (rare)",
+          "description": "Destroy 150 enemies with a Grav-gun."
+        },
+        "schinese": {
+          "name": "重力受限（稀有）",
+          "description": "使用重力枪杀死 150 个敌人。"
+        }
+      }
+    },
+    "kill.by.gravgun.3": {
+      "translations": {
+        "english": {
+          "name": "Restrained Gravity (epic)",
+          "description": "Destroy 450 enemies with a Grav-gun."
+        },
+        "schinese": {
+          "name": "重力受限（史诗）",
+          "description": "使用重力枪杀死 450 个敌人。"
+        }
+      }
+    },
+    "kill.by.power.maul.1": {
+      "translations": {
+        "english": {
+          "name": "Crushing Blow (common)",
+          "description": "Destroy 50 enemies with a Power Maul."
+        },
+        "schinese": {
+          "name": "压制一击（普通）",
+          "description": "使用力量大槌杀死 50 个敌人。"
+        }
+      }
+    },
+    "kill.by.power.maul.2": {
+      "translations": {
+        "english": {
+          "name": "Crushing Blow (rare)",
+          "description": "Destroy 150 enemies with a Power Maul."
+        },
+        "schinese": {
+          "name": "压制一击（稀有）",
+          "description": "使用力量大槌杀死 150 个敌人。"
+        }
+      }
+    },
+    "kill.by.power.maul.3": {
+      "translations": {
+        "english": {
+          "name": "Crushing Blow (epic)",
+          "description": "Destroy 450 enemies with a Power Maul."
+        },
+        "schinese": {
+          "name": "压制一击（史诗）",
+          "description": "使用力量大槌杀死 450 个敌人。"
+        }
+      }
+    },
+    "pve.kill.necron.warrior.1": {
+      "translations": {
+        "english": {
+          "name": "The Tide Breaker (common)",
+          "description": "Destroy 50 Necron Warriors."
+        },
+        "schinese": {
+          "name": "潮流破碎者（普通）",
+          "description": "杀死 50 个机械骷髅战士。"
+        }
+      }
+    },
+    "pve.kill.necron.warrior.2": {
+      "translations": {
+        "english": {
+          "name": "The Tide Breaker (rare)",
+          "description": "Destroy 150 Necron Warriors."
+        },
+        "schinese": {
+          "name": "潮流破碎者（稀有）",
+          "description": "杀死 150 个机械骷髅战士。"
+        }
+      }
+    },
+    "pve.kill.necron.warrior.3": {
+      "translations": {
+        "english": {
+          "name": "The Tide Breaker (epic)",
+          "description": "Destroy 450 Necron Warriors."
+        },
+        "schinese": {
+          "name": "潮流破碎者（史诗）",
+          "description": "杀死 450 个机械骷髅战士。"
+        }
+      }
+    },
+    "pve.kill.necron.deathmark.1": {
+      "translations": {
+        "english": {
+          "name": "The Death Stopper (common)",
+          "description": "Destroy 50 Necron Deathmarks."
+        },
+        "schinese": {
+          "name": "死亡阻止者（普通）",
+          "description": "杀死 50 个机械骷髅死标。"
+        }
+      }
+    },
+    "pve.kill.necron.deathmark.2": {
+      "translations": {
+        "english": {
+          "name": "The Death Stopper (rare)",
+          "description": "Destroy 150 Necron Deathmarks."
+        },
+        "schinese": {
+          "name": "死亡阻止者（稀有）",
+          "description": "杀死 150 个机械骷髅死标。"
+        }
+      }
+    },
+    "pve.kill.necron.deathmark.3": {
+      "translations": {
+        "english": {
+          "name": "The Death Stopper (epic)",
+          "description": "Destroy 450 Necron Deathmarks."
+        },
+        "schinese": {
+          "name": "死亡阻止者（史诗）",
+          "description": "杀死 450 个机械骷髅死标。"
+        }
+      }
+    },
+    "pve.kill.canoptek.scarab.1": {
+      "translations": {
+        "english": {
+          "name": "The Swarm Scatterer (common)",
+          "description": "Destroy 50 Canoptek Scarabs."
+        },
+        "schinese": {
+          "name": "蜂群散播者（普通）",
+          "description": "杀死 50 个天篷圣甲虫。"
+        }
+      }
+    },
+    "pve.kill.canoptek.scarab.2": {
+      "translations": {
+        "english": {
+          "name": "The Swarm Scatterer (rare)",
+          "description": "Destroy 150 Canoptek Scarabs."
+        },
+        "schinese": {
+          "name": "蜂群散播者（稀有）",
+          "description": "杀死 150 个天篷圣甲虫。"
+        }
+      }
+    },
+    "pve.kill.canoptek.scarab.3": {
+      "translations": {
+        "english": {
+          "name": "The Swarm Scatterer (epic)",
+          "description": "Destroy 450 Canoptek Scarabs."
+        },
+        "schinese": {
+          "name": "蜂群散播者（史诗）",
+          "description": "杀死 450 个天篷圣甲虫。"
+        }
+      }
+    },
+    "wrathdamned.arena.mission.start": {
+      "translations": {
+        "english": {
+          "name": "The Hour of the Damned",
+          "description": "Take part in the Wrath of the Damned event."
+        },
+        "schinese": {
+          "name": "受诅者之时",
+          "description": "参加“受诅者之怒”事件。"
+        }
+      }
+    },
+    "wrathdamned.arena.kill.any.units.1": {
+      "translations": {
+        "english": {
+          "name": "In Dedicato Imperatum Ultra Articulo Mortis (common)",
+          "description": "Destroy 50 enemies."
+        },
+        "schinese": {
+          "name": "为了帝皇，超越死亡（普通）",
+          "description": "摧毁 50 个敌人。"
+        }
+      }
+    },
+    "wrathdamned.arena.kill.any.units.2": {
+      "translations": {
+        "english": {
+          "name": "In Dedicato Imperatum Ultra Articulo Mortis (rare)",
+          "description": "Destroy 100 enemies."
+        },
+        "schinese": {
+          "name": "为了帝皇，超越死亡（稀有）",
+          "description": "摧毁 100 个敌人。"
+        }
+      }
+    },
+    "wrathdamned.arena.kill.any.units.3": {
+      "translations": {
+        "english": {
+          "name": "In Dedicato Imperatum Ultra Articulo Mortis (epic)",
+          "description": "Destroy 200 enemies."
+        },
+        "schinese": {
+          "name": "为了帝皇，超越死亡（史诗）",
+          "description": "摧毁 200 个敌人。"
+        }
+      }
+    },
+    "wrathdamned.arena.kill.any.units.4": {
+      "translations": {
+        "english": {
+          "name": "In Dedicato Imperatum Ultra Articulo Mortis (legendary)",
+          "description": "Destroy 500 enemies."
+        },
+        "schinese": {
+          "name": "为了帝皇，超越死亡（传说）",
+          "description": "摧毁 500 个敌人。"
+        }
+      }
+    },
+    "wrathdamned.defeat.all.enemies": {
+      "translations": {
+        "english": {
+          "name": "Dark Truth",
+          "description": "Defeat all the enemies."
+        },
+        "schinese": {
+          "name": "黑暗真相",
+          "description": "击败所有敌人。"
+        }
+      }
+    },
+    "wrathdamned.blessed.omnissiah": {
+      "translations": {
+        "english": {
+          "name": "Blessed by the Omnissiah",
+          "description": "Keep both Sentry Guns."
+        },
+        "schinese": {
+          "name": "受欧姆弥赛亚庇佑",
+          "description": "保住两座哨戒炮。"
+        }
+      }
+    },
+    "wrathdamned.saviours.from.beyond": {
+      "translations": {
+        "english": {
+          "name": "Saviours from Beyond",
+          "description": "Egil and Corus must survive."
+        },
+        "schinese": {
+          "name": "彼岸的救星",
+          "description": "埃吉尔与科鲁斯必须存活。"
+        }
+      }
+    },
+    "wrathdamned.arena.kill.any.units.5": {
+      "translations": {
+        "english": {
+          "name": "In Dedicato Imperatum Ultra Articulo Mortis (mythic)",
+          "description": "Destroy 1000 enemies."
+        },
+        "schinese": {
+          "name": "为了帝皇，超越死亡（神话）",
+          "description": "摧毁 1000 个敌人。"
+        }
+      }
+    },
+    "dlc.sigurd2.gold.chest": {
+      "translations": {
+        "english": {
+          "name": "Relic Hunter (Liquid Flame)",
+          "description": "Aquire a special 'Liquid Flame' Volkite Caliver card."
+        },
+        "schinese": {
+          "name": "遗物猎人（液态火焰）",
+          "description": "获得一张特殊的“液态火焰”沃尔基特步枪卡牌。"
+        }
+      }
+    },
+    "dlc.sigurd2.victory": {
+      "translations": {
+        "english": {
+          "name": "Unexpected Reunion",
+          "description": "Complete 'Meeting of Priests' mission."
+        },
+        "schinese": {
+          "name": "意外重逢",
+          "description": "完成“祭司会面”任务。"
+        }
+      }
+    },
+    "dlc.sigurd1.destroyer.kill": {
+      "translations": {
+        "english": {
+          "name": "Recklessness",
+          "description": "Defeat Necron Destroyer in the 'One Wolf Army' mission."
+        },
+        "schinese": {
+          "name": "鲁莽",
+          "description": "在“孤狼成军”任务中击败机械骷髅摧毁者。"
+        }
+      }
+    },
+    "dlc.sigurd1.gold.chest": {
+      "translations": {
+        "english": {
+          "name": "Relic Hunter (Ion Flux)",
+          "description": "Aquire a special 'Ion Flux' Lascutter card."
+        },
+        "schinese": {
+          "name": "遗物猎人（离子通量）",
+          "description": "获得一张特殊的“离子通量”激光切割器卡牌。"
+        }
+      }
+    },
+    "dlc.sigurd1.victory": {
+      "translations": {
+        "english": {
+          "name": "Vertigo",
+          "description": "Complete 'One Wolf Army' mission."
+        },
+        "schinese": {
+          "name": "眩晕",
+          "description": "完成“孤狼成军”任务。"
+        }
+      }
+    }
+  }
+}
