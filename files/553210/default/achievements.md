@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_553210.json"`
-Source SHA-256: `"74224517f2a5de6c9dfdceaf20db4275f528bbd8b1b5b05e7186e74312b5f18a"`
+Source SHA-256: `"01e976699ae26beef35609073db12a018c454e4ed52b101fbdc84dad36491b27"`
 Added: 75; Changed: 0; Removed: 0
 
 ## Added: `"pve.mission.1.1.completed"`
@@ -74,7 +74,7 @@ Added: 75; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Destroy 30 barrels."`
-- **schinese:** `"摧毁 30 个管子。"`
+- **schinese:** `"摧毁 30 个桶。"`
 
 ## Added: `"kill.by.plasma.cannon.1"`
 
