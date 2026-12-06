@@ -1,0 +1,604 @@
+{
+  "version": 2,
+  "app_id": "274920",
+  "variant_id": "default",
+  "languages": [
+    "english",
+    "schinese",
+    "tchinese"
+  ],
+  "achievements": {
+    "ACH_LAUNCH_100_TIMES": {
+      "translations": {
+        "english": {
+          "name": "FaceRig Addict",
+          "description": "Run FaceRig 100 times"
+        },
+        "schinese": {
+          "name": "FaceRig 狂人",
+          "description": "启动 FaceRig 100 次"
+        },
+        "tchinese": {
+          "name": "FaceRig 狂",
+          "description": "執行 FaceRig 100 次"
+        }
+      }
+    },
+    "ACH_AVATAR_FIRST_PICK": {
+      "translations": {
+        "english": {
+          "name": "First Pick",
+          "description": "Change avatar (1st time)"
+        },
+        "schinese": {
+          "name": "变脸初体验",
+          "description": "更换形象（1 次）"
+        },
+        "tchinese": {
+          "name": "變臉初體驗",
+          "description": "變更人物造型 (1 次)"
+        }
+      }
+    },
+    "ACH_AVATAR_25_PICKS": {
+      "translations": {
+        "english": {
+          "name": "Bronze Picker",
+          "description": "Change avatar 25 times"
+        },
+        "schinese": {
+          "name": "铜牌变脸达人",
+          "description": "更换形象（25 次）"
+        },
+        "tchinese": {
+          "name": "銅牌變臉手",
+          "description": "變更人物造型 (25 次)"
+        }
+      }
+    },
+    "ACH_AVATAR_50_PICKS": {
+      "translations": {
+        "english": {
+          "name": "Silver Chooser",
+          "description": "Change avatar 50 times"
+        },
+        "schinese": {
+          "name": "银牌变脸达人",
+          "description": "更换形象（50 次）"
+        },
+        "tchinese": {
+          "name": "銀牌變臉手",
+          "description": "變更人物造型 (50 次)"
+        }
+      }
+    },
+    "ACH_AVATAR_100_PICKS": {
+      "translations": {
+        "english": {
+          "name": "Gold Digger",
+          "description": "Change avatar 100 times"
+        },
+        "schinese": {
+          "name": "金牌变脸达人",
+          "description": "更换形象（100 次）"
+        },
+        "tchinese": {
+          "name": "金牌變臉手",
+          "description": "變更人物造型 (100 次)"
+        }
+      }
+    },
+    "ACH_BACKGROUND_10_PICKS": {
+      "translations": {
+        "english": {
+          "name": "I've been places",
+          "description": "Use 10 backgrounds"
+        },
+        "schinese": {
+          "name": "环游世界",
+          "description": "使用 10 种不同背景"
+        },
+        "tchinese": {
+          "name": "環遊世界",
+          "description": "使用過 10 種不同背景"
+        }
+      }
+    },
+    "ACH_FELINE_AVATARS": {
+      "translations": {
+        "english": {
+          "name": "Cat Lady",
+          "description": "Use all the feline avatars "
+        },
+        "schinese": {
+          "name": "喵妹妹",
+          "description": "使用全部猫系形象"
+        },
+        "tchinese": {
+          "name": "喵妹妹",
+          "description": "使用過所有貓系人物造型"
+        }
+      }
+    },
+    "ACH_CANIDAE_AVATARS": {
+      "translations": {
+        "english": {
+          "name": "Man's best friends",
+          "description": "Use all the canidae avatars"
+        },
+        "schinese": {
+          "name": "人类最好的朋友",
+          "description": "使用全部犬系形象"
+        },
+        "tchinese": {
+          "name": "人們好夥伴",
+          "description": "使用過所有犬系人物造型"
+        }
+      }
+    },
+    "ACH_FLUFFY_AVATARS": {
+      "translations": {
+        "english": {
+          "name": "Fur, it soothes me",
+          "description": "Use all fluffy avatars"
+        },
+        "schinese": {
+          "name": "毛茸茸真治愈",
+          "description": "使用全部毛茸茸形象"
+        },
+        "tchinese": {
+          "name": "毛絨絨觸感",
+          "description": "使用過所有毛絨絨人物造型"
+        }
+      }
+    },
+    "ACH_TF2_AVATARS": {
+      "translations": {
+        "english": {
+          "name": "We make good team!",
+          "description": "Use all TF2 avatars"
+        },
+        "schinese": {
+          "name": "好队友！",
+          "description": "使用全部 TF2 形象"
+        },
+        "tchinese": {
+          "name": "好隊友！",
+          "description": "使用過所有 TF2 人物造型"
+        }
+      }
+    },
+    "ACH_SCARY_AVATARS": {
+      "translations": {
+        "english": {
+          "name": "Boohooo, I'm a monster!",
+          "description": "Use all scary avatars"
+        },
+        "schinese": {
+          "name": "怪物来啦！",
+          "description": "使用全部恐怖形象"
+        },
+        "tchinese": {
+          "name": "怪物來惹！",
+          "description": "使用過所有恐怖人物造型"
+        }
+      }
+    },
+    "ACH_2D_AVATARS": {
+      "translations": {
+        "english": {
+          "name": "So kawai",
+          "description": "Use Live2D avatars more than 30 times"
+        },
+        "schinese": {
+          "name": "太可爱了",
+          "description": "使用 Live2D 形象超过 30 次"
+        },
+        "tchinese": {
+          "name": "可愛",
+          "description": "使用 Live2D 人物造型的次數超過 30 次"
+        }
+      }
+    },
+    "ACH_CUSTOM_ITEMS": {
+      "translations": {
+        "english": {
+          "name": "Modding is so cool!",
+          "description": "Load workshop/custom items 30 times"
+        },
+        "schinese": {
+          "name": "万能改造王！",
+          "description": "加载创意工坊／自定义项目 30 次"
+        },
+        "tchinese": {
+          "name": "萬能改造王！",
+          "description": "載入工作坊／自訂項目 30 次"
+        }
+      }
+    },
+    "ACH_PROPS": {
+      "translations": {
+        "english": {
+          "name": "Popularity award",
+          "description": "Use 10 props"
+        },
+        "schinese": {
+          "name": "万人迷",
+          "description": "使用 10 个道具"
+        },
+        "tchinese": {
+          "name": "萬人迷",
+          "description": "使用過 10 個道具"
+        }
+      }
+    },
+    "ACH_FIRST_MOVIE": {
+      "translations": {
+        "english": {
+          "name": "A Flint Westwood film",
+          "description": "Export a performance"
+        },
+        "schinese": {
+          "name": "我也来当导演",
+          "description": "导出一次演出"
+        },
+        "tchinese": {
+          "name": "我也來當導演",
+          "description": "輸出一次演出"
+        }
+      }
+    },
+    "ACH_1H_MOVIE_TIME": {
+      "translations": {
+        "english": {
+          "name": "Coming to cinemas near you",
+          "description": "Export more than 60 minutes worth of movies"
+        },
+        "schinese": {
+          "name": "优秀导演",
+          "description": "累计导出 60 分钟以上的视频"
+        },
+        "tchinese": {
+          "name": "優秀導演",
+          "description": "輸出影片總時間達 60 分鐘"
+        }
+      }
+    },
+    "ACH_FIRST_SCREENSHOT": {
+      "translations": {
+        "english": {
+          "name": "But first, a selfie",
+          "description": "Take first screenshot"
+        },
+        "schinese": {
+          "name": "自拍秀",
+          "description": "拍下第一张截图"
+        },
+        "tchinese": {
+          "name": "自拍秀",
+          "description": "拍下第一張截圖"
+        }
+      }
+    },
+    "ACH_50_SCREENSHOTS": {
+      "translations": {
+        "english": {
+          "name": "Make an album or die trying",
+          "description": "Take 50 screenshots"
+        },
+        "schinese": {
+          "name": "专辑达人",
+          "description": "拍下 50 张截图"
+        },
+        "tchinese": {
+          "name": "專輯達人",
+          "description": "拍下 50 張截圖"
+        }
+      }
+    },
+    "ACH_2H_PLAYING_KARAOKE": {
+      "translations": {
+        "english": {
+          "name": "Superstar",
+          "description": "Play karaoke for more than 120 minutes"
+        },
+        "schinese": {
+          "name": "超级巨星",
+          "description": "唱卡拉 OK 超过 120 分钟"
+        },
+        "tchinese": {
+          "name": "超級巨星",
+          "description": "卡拉 OK 遊玩時間超過 120 分鐘"
+        }
+      }
+    },
+    "ACH_KARAOKE_USE_KAR_FILE": {
+      "translations": {
+        "english": {
+          "name": "Wow, they still make those?",
+          "description": "Use a karaoke audio and text file"
+        },
+        "schinese": {
+          "name": "复古风",
+          "description": "使用卡拉 OK 的音频和文本文件"
+        },
+        "tchinese": {
+          "name": "復古風",
+          "description": "使用卡拉 OK 影音及文字檔"
+        }
+      }
+    },
+    "ACH_USE_VIDEO_AS_SOURCE": {
+      "translations": {
+        "english": {
+          "name": "Track THIS!",
+          "description": "Load video as input source"
+        },
+        "schinese": {
+          "name": "电影风",
+          "description": "加载视频作为输入源"
+        },
+        "tchinese": {
+          "name": "電影風",
+          "description": "載入影片，作為輸入來源"
+        }
+      }
+    },
+    "ACH_RESET_ALL_TO_DEFAULTS": {
+      "translations": {
+        "english": {
+          "name": "Take-backsies",
+          "description": "Reset to default 20 times"
+        },
+        "schinese": {
+          "name": "回味经典",
+          "description": "恢复默认设置 20 次"
+        },
+        "tchinese": {
+          "name": "回味經典",
+          "description": "回歸原始設定 20 次"
+        }
+      }
+    },
+    "ACH_USE_LIPSYNC_5H": {
+      "translations": {
+        "english": {
+          "name": "In'Sync",
+          "description": "Use lipsync for 300 minutes"
+        },
+        "schinese": {
+          "name": "同步达人",
+          "description": "累计使用唇形同步 300 分钟"
+        },
+        "tchinese": {
+          "name": "讀心",
+          "description": "使用 lipsync 達 300 分鐘"
+        }
+      }
+    },
+    "ACH_BROADCAST_4H": {
+      "translations": {
+        "english": {
+          "name": "Alter ego",
+          "description": "Broadcast for 240 minutes"
+        },
+        "schinese": {
+          "name": "欢迎收听",
+          "description": "累计直播 240 分钟"
+        },
+        "tchinese": {
+          "name": "歡迎收聽",
+          "description": "廣播達 240 分鐘"
+        }
+      }
+    },
+    "ACH_FACE_NOT_TRACKED": {
+      "translations": {
+        "english": {
+          "name": "A man has no face",
+          "description": "Spend 60 minutes with no face detected"
+        },
+        "schinese": {
+          "name": "无脸人",
+          "description": "累计 60 分钟未检测到人脸"
+        },
+        "tchinese": {
+          "name": "藏鏡人",
+          "description": "未偵測到臉部的時間達 60 分鐘"
+        }
+      }
+    },
+    "ACH_VOICE_EFFECTS": {
+      "translations": {
+        "english": {
+          "name": "Hello, who is this?",
+          "description": "Use voice effects for 120 minutes"
+        },
+        "schinese": {
+          "name": "喂，你哪位？",
+          "description": "累计使用变声效果 120 分钟"
+        },
+        "tchinese": {
+          "name": "試音：",
+          "description": "使用音效的時間達 120 分鐘"
+        }
+      }
+    },
+    "ACH_PLAY_PERFORMANCE": {
+      "translations": {
+        "english": {
+          "name": "Playback is easy",
+          "description": "Play performance for 60 minutes"
+        },
+        "schinese": {
+          "name": "表演达人",
+          "description": "累计播放演出 60 分钟"
+        },
+        "tchinese": {
+          "name": "表演達人",
+          "description": "演出的時間達 60 分鐘"
+        }
+      }
+    },
+    "ACH_RECORD_PERFORMANCES": {
+      "translations": {
+        "english": {
+          "name": "Scene 2 Act 9 Take 2014, Action!",
+          "description": "Record 30 performances"
+        },
+        "schinese": {
+          "name": "开拍！",
+          "description": "录制 30 次演出"
+        },
+        "tchinese": {
+          "name": "開麥拉！",
+          "description": "錄下 30 次演出"
+        }
+      }
+    },
+    "ACH_MAKE_GIF": {
+      "translations": {
+        "english": {
+          "name": "It's \"Gif\", not \"Jif\"",
+          "description": "Export a Gif"
+        },
+        "schinese": {
+          "name": "有图有真相",
+          "description": "导出一个 Gif 文件"
+        },
+        "tchinese": {
+          "name": "有圖有真相",
+          "description": "輸出一個 Gif 檔"
+        }
+      }
+    },
+    "ACH_MAKE_LAYOUT": {
+      "translations": {
+        "english": {
+          "name": "Graffiti artist on the rise",
+          "description": "Create and save an overlay layout"
+        },
+        "schinese": {
+          "name": "个性主题师",
+          "description": "创建并保存一套叠加布局"
+        },
+        "tchinese": {
+          "name": "個性主題師",
+          "description": "創造、儲存一組主題設置"
+        }
+      }
+    },
+    "ACH_VIRTUAL_POSE": {
+      "translations": {
+        "english": {
+          "name": "Simon Says",
+          "description": "Use pupeteering"
+        },
+        "schinese": {
+          "name": "西蒙说",
+          "description": "使用木偶操控功能"
+        },
+        "tchinese": {
+          "name": "主人說：",
+          "description": "使用操縱術"
+        }
+      }
+    },
+    "ACH_BACKGROUNDS_CUSTOMIZE": {
+      "translations": {
+        "english": {
+          "name": "Remodeling is my life",
+          "description": "Customize 10 backgrounds"
+        },
+        "schinese": {
+          "name": "艺术感养成",
+          "description": "自定义 10 组背景"
+        },
+        "tchinese": {
+          "name": "藝術感養成",
+          "description": "自製 10 組背景"
+        }
+      }
+    },
+    "ACH_AVATARS_CUSTOMIZE": {
+      "translations": {
+        "english": {
+          "name": "I'm a Makeup Artist!",
+          "description": "Customize 20 avatars"
+        },
+        "schinese": {
+          "name": "造型设计师",
+          "description": "自定义 20 个形象"
+        },
+        "tchinese": {
+          "name": "造型設計師",
+          "description": "自製 20 組人物造型"
+        }
+      }
+    },
+    "ACH_LOTS_PROPS_ON_AVATAR": {
+      "translations": {
+        "english": {
+          "name": "I'm so creative",
+          "description": "Add 5 props to a single avatar"
+        },
+        "schinese": {
+          "name": "创意家",
+          "description": "给一个形象添加 5 个道具"
+        },
+        "tchinese": {
+          "name": "創意家",
+          "description": "為一組造型使用 5 種道具"
+        }
+      }
+    },
+    "ACH_TONGUE_OUT": {
+      "translations": {
+        "english": {
+          "name": "That's some way to hold your tongue",
+          "description": "Hold the avatar's tongue out for 30 minutes"
+        },
+        "schinese": {
+          "name": "咧～",
+          "description": "形象吐舌头累计 30 分钟"
+        },
+        "tchinese": {
+          "name": "咧～",
+          "description": "造型吐舌時間達 30 分鐘"
+        }
+      }
+    },
+    "ACH_HANDS_OUT": {
+      "translations": {
+        "english": {
+          "name": "Get your hands up in the air!",
+          "description": "Play with the avatar's hands (special actions or through multi-sensor update) for 30 minutes"
+        },
+        "schinese": {
+          "name": "一起动起来！",
+          "description": "与形象的双手互动累计 30 分钟"
+        },
+        "tchinese": {
+          "name": "一起跟我動一動！",
+          "description": "與人物造型的雙手遊玩 30 分鐘"
+        }
+      }
+    },
+    "ACH_360_ROT": {
+      "translations": {
+        "english": {
+          "name": "Woooohooo, spinning is fuun!",
+          "description": "360 Rotate an avatar in a background"
+        },
+        "schinese": {
+          "name": "转呀转～",
+          "description": "在背景里把形象旋转 360 度"
+        },
+        "tchinese": {
+          "name": "轉呀轉～",
+          "description": "在一組背景裡將一組人物造型旋轉 360 度"
+        }
+      }
+    }
+  }
+}
