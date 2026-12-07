@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_91200.json"`
-Source SHA-256: `"b083b25e0968bb1d5bd3cd8d5b341f8e75c4258c1c40d108c2976be437486745"`
+Source SHA-256: `"7a69818af59a1f8e1e4567297d2dfee00c2587f5329baa9c7c18d66ba26d6719"`
 Added: 42; Changed: 0; Removed: 0
 
 ## Added: `"AbilitiesDiversity1"`
@@ -254,7 +254,7 @@ Added: 42; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Complete mission 5 having 20 ability charges in Advanced difficulty mode"`
-- **schinese:** `"在高级难度下，以 20 次技能充能完成第 5 关"`
+- **schinese:** `"在高级难度下，完成第 5 关时剩余 20 次技能充能"`
 
 ## Added: `"Mission06"`
 
@@ -266,7 +266,7 @@ Added: 42; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Complete mission 6 while beating timed part in less than 190 seconds in Advanced difficulty mode"`
-- **schinese:** `"在高级难度下，190 秒内通过限时段完成第 6 关"`
+- **schinese:** `"在高级难度下完成第 6 关，并用少于 190 秒通过限时段"`
 
 ## Added: `"Mission07"`
 
