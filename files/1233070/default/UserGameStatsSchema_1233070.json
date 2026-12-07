@@ -1,0 +1,264 @@
+{
+  "version": 1,
+  "app_id": "1233070",
+  "variant_id": "default",
+  "source_sha256": "55db1356fd796aa0ef48d6be11f49cbe02d3758d5192741d580221232c281919",
+  "languages": [
+    "english",
+    "schinese"
+  ],
+  "achievements": {
+    "SANCTUM_VISITED": {
+      "translations": {
+        "english": {
+          "name": "Pathfinder",
+          "description": "Visit the Sanctum."
+        },
+        "schinese": {
+          "name": "探路者",
+          "description": "造访圣域。"
+        }
+      }
+    },
+    "TIDAL_REEF_VISITED": {
+      "translations": {
+        "english": {
+          "name": "Tidepooler",
+          "description": "Visit the Tidal Reef."
+        },
+        "schinese": {
+          "name": "潮间漫步",
+          "description": "造访潮汐礁。"
+        }
+      }
+    },
+    "RAGING_VOLCANO_VISITED": {
+      "translations": {
+        "english": {
+          "name": "Firewalker",
+          "description": "Visit the Raging Volcano."
+        },
+        "schinese": {
+          "name": "踏焰者",
+          "description": "造访狂暴火山。"
+        }
+      }
+    },
+    "FROZEN_SPIRE_VISITED": {
+      "translations": {
+        "english": {
+          "name": "Ice Climber",
+          "description": "Visit the Frozen Spire."
+        },
+        "schinese": {
+          "name": "攀冰者",
+          "description": "造访冰封尖塔。"
+        }
+      }
+    },
+    "STONEY_CLIFFS_VISITED": {
+      "translations": {
+        "english": {
+          "name": "Rock Climber",
+          "description": "Visit the Stoney Cliffs."
+        },
+        "schinese": {
+          "name": "攀岩者",
+          "description": "造访巨石崖。"
+        }
+      }
+    },
+    "RIDE_THE_TURTLE": {
+      "translations": {
+        "english": {
+          "name": "Turtle Rider",
+          "description": "Befriend the sea turtle!"
+        },
+        "schinese": {
+          "name": "海龟骑士",
+          "description": "与海龟交上朋友！"
+        }
+      }
+    },
+    "STONE_ELEMENTAL_GET": {
+      "translations": {
+        "english": {
+          "name": "Rock and Roll",
+          "description": "Awaken the Stone Elementals."
+        },
+        "schinese": {
+          "name": "石破天惊",
+          "description": "唤醒岩石元素精灵。"
+        }
+      }
+    },
+    "WATER_ELEMENTAL_GET": {
+      "translations": {
+        "english": {
+          "name": "Slip and Slide",
+          "description": "Awaken the Water Elementals."
+        },
+        "schinese": {
+          "name": "顺水滑行",
+          "description": "唤醒水元素精灵。"
+        }
+      }
+    },
+    "FIRE_ELEMENTAL_GET": {
+      "translations": {
+        "english": {
+          "name": "Turn and Burn",
+          "description": "Awaken the Fire Elementals."
+        },
+        "schinese": {
+          "name": "火力全开",
+          "description": "唤醒火元素精灵。"
+        }
+      }
+    },
+    "AIR_ELEMENTAL_GET": {
+      "translations": {
+        "english": {
+          "name": "Huff and Puff",
+          "description": "Awaken the Air Elementals."
+        },
+        "schinese": {
+          "name": "风起云涌",
+          "description": "唤醒风元素精灵。"
+        }
+      }
+    },
+    "ALL_RUNES_GET": {
+      "translations": {
+        "english": {
+          "name": "Master of Runes",
+          "description": "Collect every Rune Stone."
+        },
+        "schinese": {
+          "name": "符文大师",
+          "description": "收集所有符文石。"
+        }
+      }
+    },
+    "BASE_GEMS_GET": {
+      "translations": {
+        "english": {
+          "name": "Gemologist",
+          "description": "Collect 12 of each elemental gem."
+        },
+        "schinese": {
+          "name": "宝石鉴赏家",
+          "description": "每种元素宝石各收集 12 颗。"
+        }
+      }
+    },
+    "WELL_RESTED": {
+      "translations": {
+        "english": {
+          "name": "Power Napper",
+          "description": "Sleep for a total (cumulative) of 1 hour."
+        },
+        "schinese": {
+          "name": "小憩达人",
+          "description": "累计睡满 1 小时。"
+        }
+      }
+    },
+    "ISLANDS_15_VISIT": {
+      "translations": {
+        "english": {
+          "name": "Voyager",
+          "description": "Visit 15 different islands."
+        },
+        "schinese": {
+          "name": "航海家",
+          "description": "造访 15 座不同的岛屿。"
+        }
+      }
+    },
+    "STARS_25_GET": {
+      "translations": {
+        "english": {
+          "name": "Starman Junior",
+          "description": "Collect 25 stars."
+        },
+        "schinese": {
+          "name": "摘星新手",
+          "description": "收集 25 颗星星。"
+        }
+      }
+    },
+    "STARS_50_GET": {
+      "translations": {
+        "english": {
+          "name": "Starman",
+          "description": "Collect 50 stars."
+        },
+        "schinese": {
+          "name": "摘星者",
+          "description": "收集 50 颗星星。"
+        }
+      }
+    },
+    "STARS_100_GET": {
+      "translations": {
+        "english": {
+          "name": "Starman Deluxe",
+          "description": "Collect 100 stars."
+        },
+        "schinese": {
+          "name": "摘星大师",
+          "description": "收集 100 颗星星。"
+        }
+      }
+    },
+    "STARS_120_GET": {
+      "translations": {
+        "english": {
+          "name": "Final Starman",
+          "description": "Collect 120 stars."
+        },
+        "schinese": {
+          "name": "终极摘星者",
+          "description": "收集 120 颗星星。"
+        }
+      }
+    },
+    "PYRAMIDION_10_GET": {
+      "translations": {
+        "english": {
+          "name": "Insight",
+          "description": "Collect 10 Pyramidions."
+        },
+        "schinese": {
+          "name": "初窥奥秘",
+          "description": "收集 10 座小金字塔。"
+        }
+      }
+    },
+    "PYRAMIDION_20_GET": {
+      "translations": {
+        "english": {
+          "name": "Illumination",
+          "description": "Collect 20 Pyramidions."
+        },
+        "schinese": {
+          "name": "豁然开朗",
+          "description": "收集 20 座小金字塔。"
+        }
+      }
+    },
+    "PYRAMIDION_30_GET": {
+      "translations": {
+        "english": {
+          "name": "Enlightenment",
+          "description": "Collect 30 Pyramidions."
+        },
+        "schinese": {
+          "name": "大彻大悟",
+          "description": "收集 30 座小金字塔。"
+        }
+      }
+    }
+  }
+}
