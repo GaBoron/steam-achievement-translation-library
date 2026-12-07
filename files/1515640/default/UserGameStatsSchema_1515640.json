@@ -1,0 +1,812 @@
+{
+  "version": 2,
+  "app_id": "1515640",
+  "variant_id": "default",
+  "languages": [
+    "english",
+    "schinese",
+    "tchinese"
+  ],
+  "achievements": {
+    "ACH_ADVENTURE_TIME": {
+      "translations": {
+        "english": {
+          "name": "Adventure Time",
+          "description": "Play through a Run of Adventure Mode"
+        },
+        "schinese": {
+          "name": "冒险时刻",
+          "description": "以冒险模式完成一局游戏"
+        },
+        "tchinese": {
+          "name": "冒險時間",
+          "description": "以冒險模式完成一場遊戲"
+        }
+      }
+    },
+    "ACH_SEASONED_ADVENTURER": {
+      "translations": {
+        "english": {
+          "name": "Seasoned Adventurer",
+          "description": "Play 25 Runs of Adventure Mode"
+        },
+        "schinese": {
+          "name": "老练冒险家",
+          "description": "以冒险模式完成 25 局游戏"
+        },
+        "tchinese": {
+          "name": "資深冒險家",
+          "description": "以冒險模式完成25場遊戲"
+        }
+      }
+    },
+    "ACH_INFINITE_ADVENTURES": {
+      "translations": {
+        "english": {
+          "name": "Infinite Adventures!",
+          "description": "Play 100 Runs of Adventure Mode"
+        },
+        "schinese": {
+          "name": "无限冒险！",
+          "description": "以冒险模式完成 100 局游戏"
+        },
+        "tchinese": {
+          "name": "冒險永無止境！",
+          "description": "以冒險模式完成100場遊戲"
+        }
+      }
+    },
+    "ACH_MECHING_ENEMIES": {
+      "translations": {
+        "english": {
+          "name": "Meching Enemies",
+          "description": "Defeat The FFC Mech Boss"
+        },
+        "schinese": {
+          "name": "机甲公敌",
+          "description": "击败头目：FFC 机甲"
+        },
+        "tchinese": {
+          "name": "機械公敵",
+          "description": "擊敗頭目：FFC Mech"
+        }
+      }
+    },
+    "ACH_COUP_DETAT": {
+      "translations": {
+        "english": {
+          "name": "Coup d'etat",
+          "description": "Defeat the Data Daemon Prince Boss"
+        },
+        "schinese": {
+          "name": "发动政变",
+          "description": "击败头目：数据恶魔王子"
+        },
+        "tchinese": {
+          "name": "發動政變",
+          "description": "擊敗頭目：資料惡魔王子"
+        }
+      }
+    },
+    "ACH_GET_FURIOUS": {
+      "translations": {
+        "english": {
+          "name": "Get Furious",
+          "description": "Defeat the Fury Boss"
+        },
+        "schinese": {
+          "name": "怒不可遏",
+          "description": "击败头目：怒火恶魔"
+        },
+        "tchinese": {
+          "name": "怒火中燒",
+          "description": "擊敗頭目：怒火惡魔"
+        }
+      }
+    },
+    "ACH_YOURE_FIRED": {
+      "translations": {
+        "english": {
+          "name": "You're Fired",
+          "description": "Defeat the FFC CEO Boss"
+        },
+        "schinese": {
+          "name": "你被开除了",
+          "description": "击败头目：FFC 首席执行官"
+        },
+        "tchinese": {
+          "name": "你被開除了",
+          "description": "擊敗頭目：FFC CEO"
+        }
+      }
+    },
+    "ACH_THE_FULL_MONTY": {
+      "translations": {
+        "english": {
+          "name": "The Full Monty",
+          "description": "Defeat all 4 bosses in a single run"
+        },
+        "schinese": {
+          "name": "一杀到底",
+          "description": "在一局游戏中击败全部 4 个头目"
+        },
+        "tchinese": {
+          "name": "一殺到底",
+          "description": "在一場遊戲擊敗所有4名頭目"
+        }
+      }
+    },
+    "ACH_BOOTY_BASHING": {
+      "translations": {
+        "english": {
+          "name": "Booty Bashing",
+          "description": "Destroy 500 Crates"
+        },
+        "schinese": {
+          "name": "箱破天惊",
+          "description": "摧毁 500 个箱子"
+        },
+        "tchinese": {
+          "name": "箱破天驚",
+          "description": "摧毀500個箱子"
+        }
+      }
+    },
+    "ACH_TREASURE_HUNTING": {
+      "translations": {
+        "english": {
+          "name": "Treasure Hunting",
+          "description": "Open 500 Treasure Chests"
+        },
+        "schinese": {
+          "name": "寻宝达人",
+          "description": "打开 500 个宝箱"
+        },
+        "tchinese": {
+          "name": "尋寶遊戲",
+          "description": "打開500個寶箱"
+        }
+      }
+    },
+    "ACH_THE_COLLECTOR": {
+      "translations": {
+        "english": {
+          "name": "The Collector",
+          "description": "Collect 51 Figurines"
+        },
+        "schinese": {
+          "name": "大收藏家",
+          "description": "收集 51 个手办"
+        },
+        "tchinese": {
+          "name": "大收藏家",
+          "description": "收集51個模型"
+        }
+      }
+    },
+    "ACH_TO_BE_CONTINUED": {
+      "translations": {
+        "english": {
+          "name": "To Be Continued",
+          "description": "Continue a Run 10 times"
+        },
+        "schinese": {
+          "name": "未完待续",
+          "description": "在一局游戏中续关 10 次"
+        },
+        "tchinese": {
+          "name": "未完待續",
+          "description": "在遊戲中續命10次"
+        }
+      }
+    },
+    "ACH_SURGE_AHEAD": {
+      "translations": {
+        "english": {
+          "name": "Surge Ahead",
+          "description": "Use Surge Abilities 100 times"
+        },
+        "schinese": {
+          "name": "狂潮出击",
+          "description": "使用狂潮能力 100 次"
+        },
+        "tchinese": {
+          "name": "狂潮出擊",
+          "description": "使用狂潮能力100次"
+        }
+      }
+    },
+    "ACH_THE_FINAL_BLOW": {
+      "translations": {
+        "english": {
+          "name": "The Final Blow",
+          "description": "Defeat a boss with a melee attack as the final hit"
+        },
+        "schinese": {
+          "name": "最后一击",
+          "description": "用近战攻击作为最后一击击败一个头目"
+        },
+        "tchinese": {
+          "name": "終結一擊",
+          "description": "以近戰攻擊作為最後一擊來擊敗頭目"
+        }
+      }
+    },
+    "ACH_START_YOUR_COLLECTION": {
+      "translations": {
+        "english": {
+          "name": "Start Your Collection",
+          "description": "Collect 10 Figurines"
+        },
+        "schinese": {
+          "name": "收藏新手",
+          "description": "收集 10 个手办"
+        },
+        "tchinese": {
+          "name": "收藏菜鳥",
+          "description": "收集10個模型"
+        }
+      }
+    },
+    "ACH_TICKET_TODDLER": {
+      "translations": {
+        "english": {
+          "name": "Ticket Toddler",
+          "description": "Collect 100000 Tickets"
+        },
+        "schinese": {
+          "name": "票券小能手",
+          "description": "收集 100000 张票券"
+        },
+        "tchinese": {
+          "name": "票券小能手",
+          "description": "收集100000張票券"
+        }
+      }
+    },
+    "ACH_TICKET_TITAN": {
+      "translations": {
+        "english": {
+          "name": "Ticket Titan",
+          "description": "Collect 500000 Tickets"
+        },
+        "schinese": {
+          "name": "票券大亨",
+          "description": "收集 500000 张票券"
+        },
+        "tchinese": {
+          "name": "票券大亨",
+          "description": "收集500000張票券"
+        }
+      }
+    },
+    "ACH_HACKS_IN_STACKS": {
+      "translations": {
+        "english": {
+          "name": "Hacks in Stacks",
+          "description": "Stack 3 of the same hacks"
+        },
+        "schinese": {
+          "name": "骇客增益叠叠乐",
+          "description": "叠加 3 个相同的骇客增益"
+        },
+        "tchinese": {
+          "name": "駭增益疊疊樂",
+          "description": "疊加3個相同的駭增益"
+        }
+      }
+    },
+    "ACH_HERE_COMES_A_NEW_CHALLENGER": {
+      "translations": {
+        "english": {
+          "name": "Here Comes a New Challenger",
+          "description": "Win 1 PVP Matches"
+        },
+        "schinese": {
+          "name": "新挑战者登场",
+          "description": "赢得 1 场 PVP 对战"
+        },
+        "tchinese": {
+          "name": "新人駕到",
+          "description": "贏得1場PVP對戰"
+        }
+      }
+    },
+    "ACH_GET_IN_THE_RING": {
+      "translations": {
+        "english": {
+          "name": "Get In The Ring!",
+          "description": "Win 10 PVP Matches"
+        },
+        "schinese": {
+          "name": "登上擂台！",
+          "description": "赢得 10 场 PVP 对战"
+        },
+        "tchinese": {
+          "name": "登上擂台！",
+          "description": "贏得10場PVP對戰"
+        }
+      }
+    },
+    "ACH_NEXUWIZARD": {
+      "translations": {
+        "english": {
+          "name": "Nexuwizard",
+          "description": "Win 25 PVP Matches"
+        },
+        "schinese": {
+          "name": "高手过招",
+          "description": "赢得 25 场 PVP 对战"
+        },
+        "tchinese": {
+          "name": "高手過招",
+          "description": "贏得25場PVP對戰"
+        }
+      }
+    },
+    "ACH_BOSS_OF_BOSSES": {
+      "translations": {
+        "english": {
+          "name": "Boss of Bosses",
+          "description": "Defeat 25 Bosses"
+        },
+        "schinese": {
+          "name": "头目之王",
+          "description": "击败 25 个头目"
+        },
+        "tchinese": {
+          "name": "王中之王",
+          "description": "擊敗25名頭目"
+        }
+      }
+    },
+    "ACH_FIELD_MEDIC": {
+      "translations": {
+        "english": {
+          "name": "Field Medic",
+          "description": "Pick up 100 Health boxes"
+        },
+        "schinese": {
+          "name": "战地医生",
+          "description": "捡起 100 个急救箱"
+        },
+        "tchinese": {
+          "name": "戰地醫生",
+          "description": "撿拾100個急救箱"
+        }
+      }
+    },
+    "ACH_GUARDIAN_ANGEL": {
+      "translations": {
+        "english": {
+          "name": "Guardian Angel",
+          "description": "Heal teammates for 3000 hitpoints"
+        },
+        "schinese": {
+          "name": "守护天使",
+          "description": "为队友恢复 3000 点生命值"
+        },
+        "tchinese": {
+          "name": "守護天使",
+          "description": "讓隊友恢復3000點生命值"
+        }
+      }
+    },
+    "ACH_RAPID_RESPONSE": {
+      "translations": {
+        "english": {
+          "name": "Rapid Response",
+          "description": "Revive yourself using the Medic Drone"
+        },
+        "schinese": {
+          "name": "快速响应",
+          "description": "使用医疗无人机复活自己"
+        },
+        "tchinese": {
+          "name": "眼明手快",
+          "description": "使用醫療無人機復活自己"
+        }
+      }
+    },
+    "ACH_RESCUE_RANGER": {
+      "translations": {
+        "english": {
+          "name": "Rescue Ranger",
+          "description": "Help 50 downed teammates up"
+        },
+        "schinese": {
+          "name": "救援突击队",
+          "description": "扶起 50 名倒地的队友"
+        },
+        "tchinese": {
+          "name": "救援突擊隊",
+          "description": "復活50名被擊倒的隊友"
+        }
+      }
+    },
+    "ACH_CLIPS_AND_CRITS": {
+      "translations": {
+        "english": {
+          "name": "Clips and Crits",
+          "description": "Get 500 Kills with Militech Weapons"
+        },
+        "schinese": {
+          "name": "弹匣与暴击",
+          "description": "使用军用科技武器取得 500 次击杀"
+        },
+        "tchinese": {
+          "name": "招招致命",
+          "description": "使用軍用科技武器取得500次擊殺"
+        }
+      }
+    },
+    "ACH_GREY_GOO": {
+      "translations": {
+        "english": {
+          "name": "Grey Goo",
+          "description": "Get 500 Kills with Nanotech Weapons"
+        },
+        "schinese": {
+          "name": "灰蛊",
+          "description": "使用纳米科技武器取得 500 次击杀"
+        },
+        "tchinese": {
+          "name": "灰霧瀰漫",
+          "description": "使用奈米科技武器取得500次擊殺"
+        }
+      }
+    },
+    "ACH_NO_CHILL": {
+      "translations": {
+        "english": {
+          "name": "No Chill",
+          "description": "Get 500 Kills with ZeroCool Weapons"
+        },
+        "schinese": {
+          "name": "冷酷到底",
+          "description": "使用零酷武器取得 500 次击杀"
+        },
+        "tchinese": {
+          "name": "冰冷無情",
+          "description": "使用零酷武器取得500次擊殺"
+        }
+      }
+    },
+    "ACH_SHOCK_AND_AWE": {
+      "translations": {
+        "english": {
+          "name": "1.21 Gigawatts",
+          "description": "Get 500 Kills with Surge Weapons"
+        },
+        "schinese": {
+          "name": "1.21 吉瓦",
+          "description": "使用狂潮武器取得 500 次击杀"
+        },
+        "tchinese": {
+          "name": "1.21百萬瓩",
+          "description": "使用狂潮武器取得500次擊殺"
+        }
+      }
+    },
+    "ACH_LIGHT_MY_FIRE": {
+      "translations": {
+        "english": {
+          "name": "Light My Fire",
+          "description": "Get 500 Kills with Infernal Weapons"
+        },
+        "schinese": {
+          "name": "点燃战火",
+          "description": "使用地狱火武器取得 500 次击杀"
+        },
+        "tchinese": {
+          "name": "點燃戰火",
+          "description": "使用地獄火武器取得500次擊殺"
+        }
+      }
+    },
+    "ACH_THIS_IS_MY_BOOMSTICK": {
+      "translations": {
+        "english": {
+          "name": "This Is My Boomstick!",
+          "description": "Get 500 Kills with Demolisher Weapons"
+        },
+        "schinese": {
+          "name": "这是我的爆裂枪！",
+          "description": "使用爆破者武器取得 500 次击杀"
+        },
+        "tchinese": {
+          "name": "此乃吾之火槍！",
+          "description": "使用爆破者武器取得500次擊殺"
+        }
+      }
+    },
+    "ACH_MASTER_OF_ARMS": {
+      "translations": {
+        "english": {
+          "name": "Master of Arms",
+          "description": "Get 500 Kills with each manufacturer type"
+        },
+        "schinese": {
+          "name": "武器大师",
+          "description": "使用每一种制造商的武器各取得 500 次击杀"
+        },
+        "tchinese": {
+          "name": "武器大師",
+          "description": "使用各個製造商的武器取得500次擊殺"
+        }
+      }
+    },
+    "ACH_POPPIN_NOGGINS": {
+      "translations": {
+        "english": {
+          "name": "Poppin Noggins",
+          "description": "Get 100 Headshots with sniper rifles"
+        },
+        "schinese": {
+          "name": "脑袋开花",
+          "description": "使用狙击步枪取得 100 次爆头"
+        },
+        "tchinese": {
+          "name": "腦袋開花",
+          "description": "使用狙擊步槍取得100次爆頭擊殺"
+        }
+      }
+    },
+    "ACH_PLAYING_WITH_POWER": {
+      "translations": {
+        "english": {
+          "name": "Playing With Power",
+          "description": "Use a Surge Guantlet Ability"
+        },
+        "schinese": {
+          "name": "力量全开",
+          "description": "使用一次狂潮护腕能力"
+        },
+        "tchinese": {
+          "name": "與電共舞",
+          "description": "使用狂潮護腕能力"
+        }
+      }
+    },
+    "ACH_TEAM_PLAYER": {
+      "translations": {
+        "english": {
+          "name": "Team Player",
+          "description": "Heal a full team of 4 with the Medic Drone"
+        },
+        "schinese": {
+          "name": "团队之光",
+          "description": "用医疗无人机把 4 人小队全部治好"
+        },
+        "tchinese": {
+          "name": "通力合作",
+          "description": "使用醫療無人機治療全隊4人"
+        }
+      }
+    },
+    "ACH_EVERYBODY_FREEZE": {
+      "translations": {
+        "english": {
+          "name": "Everybody Freeze",
+          "description": "Freeze 10 enemies with a single Freeze Blast Ability"
+        },
+        "schinese": {
+          "name": "全体冻结",
+          "description": "用一次寒冰冲击波能力冻结 10 个敌人"
+        },
+        "tchinese": {
+          "name": "不准動",
+          "description": "僅使用寒冰衝擊波凍結10個敵人"
+        }
+      }
+    },
+    "ACH_SHIELD_AND_SHRED": {
+      "translations": {
+        "english": {
+          "name": "Shield and Shred",
+          "description": "Kill 20 enemies while boosted by a single Shield Drone Ability"
+        },
+        "schinese": {
+          "name": "护盾与撕裂",
+          "description": "在单次护盾无人机能力的加持下击杀 20 个敌人"
+        },
+        "tchinese": {
+          "name": "護盾攻擊",
+          "description": "在僅使用護盾無人機能力時擊殺20個敵人"
+        }
+      }
+    },
+    "ACH_GROUND_CONTROL": {
+      "translations": {
+        "english": {
+          "name": "Ground Control",
+          "description": "Kill 10 enemies using a single Major Tombot"
+        },
+        "schinese": {
+          "name": "地面控制",
+          "description": "用单个 Tombot 少校击杀 10 个敌人"
+        },
+        "tchinese": {
+          "name": "地面控制中心",
+          "description": "僅使用Tombot少校擊殺10個敵人"
+        }
+      }
+    },
+    "ACH_EVENT_HORIZON": {
+      "translations": {
+        "english": {
+          "name": "Event Horizon",
+          "description": "Trap 15 enemies with a single Black Hole"
+        },
+        "schinese": {
+          "name": "事件视界",
+          "description": "用单个黑洞困住 15 个敌人"
+        },
+        "tchinese": {
+          "name": "事件視界",
+          "description": "僅使用黑洞困住15個敵人"
+        }
+      }
+    },
+    "ACH_PYROTECHNICAL": {
+      "translations": {
+        "english": {
+          "name": "Pyrotechnical",
+          "description": "Kill 15 enemies with a single Fireball"
+        },
+        "schinese": {
+          "name": "烟火表演",
+          "description": "用单次火球击杀 15 个敌人"
+        },
+        "tchinese": {
+          "name": "煙火表演",
+          "description": "僅使用火球擊殺15個敵人"
+        }
+      }
+    },
+    "ACH_IM_THE_PLUGGERNAUT": {
+      "translations": {
+        "english": {
+          "name": "I'm the Pluggernaut",
+          "description": "Kill 20 enemies with a single Pluggernaut Ability"
+        },
+        "schinese": {
+          "name": "我是插件巨兽",
+          "description": "用一次插件巨兽能力击杀 20 个敌人"
+        },
+        "tchinese": {
+          "name": "我是大力Plug",
+          "description": "僅使用大力Pllug能力擊殺20個敵人"
+        }
+      }
+    },
+    "ACH_NATURE_IS_LIT": {
+      "translations": {
+        "english": {
+          "name": "Nature is Lit",
+          "description": "Have a single Tiny Tornado get frozen, electrified and set on fire"
+        },
+        "schinese": {
+          "name": "自然之力",
+          "description": "让同一个微型龙卷风同时处于冻结、电击和燃烧状态"
+        },
+        "tchinese": {
+          "name": "自然之力",
+          "description": "讓一個小型龍捲風遭到凍結、電擊與著火。"
+        }
+      }
+    },
+    "ACH_SURGE_GAUNTLET_JOCKEY": {
+      "translations": {
+        "english": {
+          "name": "Surge Gauntlet Jocky",
+          "description": "Customize Your Surge Gauntlet Abilities"
+        },
+        "schinese": {
+          "name": "狂潮护腕达人",
+          "description": "自定义你的狂潮护腕能力"
+        },
+        "tchinese": {
+          "name": "狂潮護腕達人",
+          "description": "自訂你的狂潮護腕能力"
+        }
+      }
+    },
+    "ACH_PHOTOGENIC": {
+      "translations": {
+        "english": {
+          "name": "Photogenic",
+          "description": "Customize Your Characters Appearance"
+        },
+        "schinese": {
+          "name": "十分上相",
+          "description": "自定义你的角色外观"
+        },
+        "tchinese": {
+          "name": "十分上相",
+          "description": "自訂你的角色外觀"
+        }
+      }
+    },
+    "ACH_GUNPLAY_AND_COSPLAY": {
+      "translations": {
+        "english": {
+          "name": "Gunplay & Cosplay",
+          "description": "Customize a Weapon"
+        },
+        "schinese": {
+          "name": "枪械与装扮",
+          "description": "自定义一把武器"
+        },
+        "tchinese": {
+          "name": "煥然一新",
+          "description": "自訂一把武器"
+        }
+      }
+    },
+    "ACH_PLUG_IT_IN": {
+      "translations": {
+        "english": {
+          "name": "Plug it In",
+          "description": "Equip a Plugin"
+        },
+        "schinese": {
+          "name": "即插即用",
+          "description": "装备一个插件"
+        },
+        "tchinese": {
+          "name": "開掛",
+          "description": "裝備外掛組件"
+        }
+      }
+    },
+    "ACH_LETS_GET_THIS_PARTY_STARTED": {
+      "translations": {
+        "english": {
+          "name": "Let's Get This Party Started",
+          "description": "Complete the Tutorial"
+        },
+        "schinese": {
+          "name": "派对开场",
+          "description": "完成教程"
+        },
+        "tchinese": {
+          "name": "派對開始",
+          "description": "完成教學"
+        }
+      }
+    },
+    "ACH_STOP_HITTING_YOURSELF": {
+      "translations": {
+        "english": {
+          "name": "Stop Hitting Yourself",
+          "description": "Pay to Increase the Difficulty 50 times"
+        },
+        "schinese": {
+          "name": "别打自己了",
+          "description": "付费提升难度 50 次"
+        },
+        "tchinese": {
+          "name": "別再打自己了",
+          "description": "付費提升難度50次"
+        }
+      }
+    },
+    "ACH_SURGE_GAUNTLET_SCHOLAR": {
+      "translations": {
+        "english": {
+          "name": "Surge Gauntlet Scholar",
+          "description": "Unlock all Primary Surge Abilities"
+        },
+        "schinese": {
+          "name": "狂潮护腕学者",
+          "description": "解锁所有主要狂潮能力"
+        },
+        "tchinese": {
+          "name": "狂潮護腕新手",
+          "description": "解鎖所有主要狂潮能力"
+        }
+      }
+    }
+  }
+}
