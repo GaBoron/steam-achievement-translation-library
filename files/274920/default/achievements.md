@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_274920.json"`
-Source SHA-256: `"7961ca32db10a692098c39b901da0f2e0ea8134b3aaea20c976f17c6b41e0c37"`
+Source SHA-256: `"962b113eaf9a88980f452f835ad4c8964b011a5576da21204067453ec475ff85"`
 Added: 37; Changed: 0; Removed: 0
 
 ## Added: `"ACH_LAUNCH_100_TIMES"`
@@ -225,7 +225,7 @@ Added: 37; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Export more than 60 minutes worth of movies"`
-- **schinese:** `"累计导出 60 分钟以上的视频"`
+- **schinese:** `"累计导出的视频时长超过 60 分钟"`
 - **tchinese:** `"輸出影片總時間達 60 分鐘"`
 
 ## Added: `"ACH_FIRST_SCREENSHOT"`
@@ -505,7 +505,7 @@ Added: 37; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Play with the avatar's hands (special actions or through multi-sensor update) for 30 minutes"`
-- **schinese:** `"与形象的双手互动累计 30 分钟"`
+- **schinese:** `"通过特殊动作或多传感器功能操控虚拟形象的双手，累计 30 分钟"`
 - **tchinese:** `"與人物造型的雙手遊玩 30 分鐘"`
 
 ## Added: `"ACH_360_ROT"`
