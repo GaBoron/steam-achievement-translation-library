@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_1515640.json"`
-Source SHA-256: `"29f2cdf213b520bf9e41845e1c83e9897f11c3aff21c63cf6ce24fed6a504553"`
+Source SHA-256: `"b3046478657980edf15a71ff79e2db8a6b2f1a3217ba62952e6b01405be2265a"`
 Added: 50; Changed: 0; Removed: 0
 
 ## Added: `"ACH_ADVENTURE_TIME"`
@@ -169,7 +169,7 @@ Added: 50; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Continue a Run 10 times"`
-- **schinese:** `"在一局游戏中续关 10 次"`
+- **schinese:** `"选择续关 10 次"`
 - **tchinese:** `"在遊戲中續命10次"`
 
 ## Added: `"ACH_SURGE_AHEAD"`
@@ -505,7 +505,7 @@ Added: 50; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Heal a full team of 4 with the Medic Drone"`
-- **schinese:** `"用医疗无人机把 4 人小队全部治好"`
+- **schinese:** `"使用医疗无人机治疗小队全体 4 名成员"`
 - **tchinese:** `"使用醫療無人機治療全隊4人"`
 
 ## Added: `"ACH_EVERYBODY_FREEZE"`
@@ -603,7 +603,7 @@ Added: 50; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Have a single Tiny Tornado get frozen, electrified and set on fire"`
-- **schinese:** `"让同一个微型龙卷风同时处于冻结、电击和燃烧状态"`
+- **schinese:** `"让同一个微型龙卷风受到冻结、电击和燃烧三种效果"`
 - **tchinese:** `"讓一個小型龍捲風遭到凍結、電擊與著火。"`
 
 ## Added: `"ACH_SURGE_GAUNTLET_JOCKEY"`
