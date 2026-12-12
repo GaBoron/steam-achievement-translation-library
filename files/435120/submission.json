@@ -1,0 +1,49 @@
+{
+  "version": 2,
+  "games": {
+    "435120": {
+      "name": "Rusty Lake Hotel 锈湖：旅馆",
+      "submitted_at": "2026-12-12T12:19:31Z",
+      "updated_at": "2026-12-12T12:19:31Z",
+      "contributors": [
+        "wowwot"
+      ],
+      "variants": {
+        "default": {
+          "sha256": "1eee1275c8ce1bba1e3f16004294487147b8f7f4c4191dd87a5c3d29facbd1c2",
+          "languages": [
+            "english",
+            "schinese"
+          ],
+          "achievements": 23,
+          "size": 7601,
+          "json": {
+            "version": 1,
+            "size": 6624
+          },
+          "label": {
+            "zh": "不含成就获取方式",
+            "en": "Without unlock hints"
+          }
+        },
+        "with-guide": {
+          "sha256": "622bd7387a34a26934661a32ab8e5cf18415250f4a3f1751581aea93ae4a5881",
+          "languages": [
+            "english",
+            "schinese"
+          ],
+          "achievements": 23,
+          "size": 7984,
+          "json": {
+            "version": 1,
+            "size": 7010
+          },
+          "label": {
+            "zh": "包含成就获取方式",
+            "en": "With unlock hints"
+          }
+        }
+      }
+    }
+  }
+}
