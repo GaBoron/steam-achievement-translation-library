@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_1484720.json"`
-Source SHA-256: `"fe2704b6b601989d5cd2e066d503917f5896fbdec44e2036421a5702c8770be1"`
+Source SHA-256: `"5868281163438365d3c798e57bc3e7719482773f8924133e95d933f62940beb1"`
 Added: 200; Changed: 0; Removed: 0
 
 ## Added: `"CLEAR_GAME_NORMAL"`
@@ -698,7 +698,7 @@ Added: 200; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Kill 6+ enemies with less than a second gap between each kill."`
-- **schinese:** `"连续击杀至少 6 个敌人，每两次击杀间隔不足 1 秒。"`
+- **schinese:** `"连续击杀至少 6 个敌人，相邻两次击杀之间的间隔都不到 1 秒。"`
 
 ## Added: `"ANOTHER_GO_ROUND"`
 
@@ -1790,7 +1790,7 @@ Added: 200; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Complete No More Running."`
-- **schinese:** `"完成挑战“无处可逃”（No More Running）。"`
+- **schinese:** `"完成挑战“不许跑”（No More Running）。"`
 
 ## Added: `"CHALLENGE_14"`
 
@@ -2318,7 +2318,7 @@ Added: 200; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Defeat all three hanging men within 10 seconds of each other."`
-- **schinese:** `"在 10 秒内击败全部 3 名吊死鬼。"`
+- **schinese:** `"击败第 1 名吊死鬼后，在 10 秒内击败其余两名。"`
 
 ## Added: `"POWER_NAP"`
 
