@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_1388590.bin"`
-Source SHA-256: `"41ae762645b4624d403772a44e38f0c1d11b24249e88e173eb30b52fac3fb2e2"`
+Source SHA-256: `"0c2441750f70c22a2551013d585f47237cf134b921da67ca31f6b5ba79147587"`
 Added: 59; Changed: 0; Removed: 0
 
 ## Added: `"OGFAC01"`
@@ -337,7 +337,7 @@ Added: 59; Changed: 0; Removed: 0
 
 - **english:** `"Raised Health to a natural 150."`
 - **japanese:** `"装備無しで体力150を超えた"`
-- **schinese:** `"在无装备状态下的超过 150"`
+- **schinese:** `"在无装备状态下的体力超过 150"`
 - **tchinese:** `"在無裝備狀態下的體力超過150"`
 
 ## Added: `"OGFAC22"`
@@ -609,7 +609,7 @@ Added: 59; Changed: 0; Removed: 0
 
 - **english:** `"Raised the Kiryu Clan's influence to 10,000."`
 - **japanese:** `"組織図の勢力が10000を超えた"`
-- **schinese:** `"使组织团的势力超过 10000"`
+- **schinese:** `"使组织图的势力超过 10000"`
 - **tchinese:** `"使組織圖的勢力超過10000"`
 
 ## Added: `"OGFAC39"`
@@ -785,7 +785,7 @@ Added: 59; Changed: 0; Removed: 0
 
 - **english:** `"Won a baseball game."`
 - **japanese:** `"草野球で初勝利をあげた"`
-- **schinese:** `"率領业余棒球队伍获得首胜"`
+- **schinese:** `"率领业余棒球队伍获得首胜"`
 - **tchinese:** `"率領業餘棒球隊伍獲得首勝"`
 
 ## Added: `"OGFAC50"`
