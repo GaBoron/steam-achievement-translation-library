@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_2737070.bin"`
-Source SHA-256: `"290d7cd08f3f7048c0d569cfea10af5fce68edaf691e22556524375164551a9a"`
+Source SHA-256: `"a9dc805fb7f4c0ba641454aa5f34c0c148a03bec675cfc7cc1898fe89ee92e2f"`
 Added: 64; Changed: 0; Removed: 0
 
 ## Added: `"COMPLETE_TUTORIAL"`
@@ -110,7 +110,7 @@ Added: 64; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Complete 10 jobs in one game"`
-- **schinese:** `"完成 10 个工作"`
+- **schinese:** `"在一局游戏内完成 10 个工作"`
 
 ## Added: `"COMPLETE_5_ITEM_LISTS"`
 
@@ -134,7 +134,7 @@ Added: 64; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Steal 5 VIP items in one game"`
-- **schinese:** `"在一局游戏内获取 5 件 VIP 物品"`
+- **schinese:** `"在一局游戏内偷取 5 件 VIP 物品"`
 
 ## Added: `"USE_ABILITY"`
 
@@ -482,7 +482,7 @@ Added: 64; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Repair loot worth over $500 using the repair workbench"`
-- **schinese:** `"使用修理工作台修理价值超过 500 美元指标的物品"`
+- **schinese:** `"使用修理工作台修理价值超过 500 美元的物品"`
 
 ## Added: `"MAX_3_POLICE"`
 
@@ -542,7 +542,7 @@ Added: 64; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Have at least $25k worth of loot in the hideout"`
-- **schinese:** `"放置在基地的物品价值总值至少在 25000 美元指标以上"`
+- **schinese:** `"放置在基地的物品价值总值至少在 25000 美元以上"`
 
 ## Added: `"INTERROGATOR"`
 
@@ -566,7 +566,7 @@ Added: 64; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Complete 50 item request lists in one game"`
-- **schinese:** `"在一局游戏内完成所有物品委托"`
+- **schinese:** `"在一局游戏内完成 50 张物品委托"`
 
 ## Added: `"CAR_WITH_LOOT"`
 
@@ -578,7 +578,7 @@ Added: 64; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Sell a stolen car with at least $10k worth of loot in the trunk"`
-- **schinese:** `"出售一辆车，且后备箱里装有的物品总额至少价值 1 万美元指标"`
+- **schinese:** `"出售一辆车，且后备箱里装有的物品总额至少价值 1 万美元"`
 
 ## Added: `"CAR_REPAIR"`
 
