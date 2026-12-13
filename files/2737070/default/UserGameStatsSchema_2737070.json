@@ -1,0 +1,780 @@
+{
+  "version": 1,
+  "app_id": "2737070",
+  "variant_id": "default",
+  "source_sha256": "290d7cd08f3f7048c0d569cfea10af5fce68edaf691e22556524375164551a9a",
+  "languages": [
+    "english",
+    "schinese"
+  ],
+  "achievements": {
+    "COMPLETE_TUTORIAL": {
+      "translations": {
+        "english": {
+          "name": "Understood?",
+          "description": "Complete the tutorial"
+        },
+        "schinese": {
+          "name": "明白了？",
+          "description": "完成教程"
+        }
+      }
+    },
+    "STEAL_25_ITEMS": {
+      "translations": {
+        "english": {
+          "name": "Appretince thief",
+          "description": "Steal 25 items in one game"
+        },
+        "schinese": {
+          "name": "新手小偷",
+          "description": "在一局游戏内偷取 25 件物品"
+        }
+      }
+    },
+    "STEAL_100_ITEMS": {
+      "translations": {
+        "english": {
+          "name": "Master thief",
+          "description": "Steal 100 items in one game"
+        },
+        "schinese": {
+          "name": "大师小偷",
+          "description": "在一局游戏内偷取 100 件物品"
+        }
+      }
+    },
+    "COMPLETE_STANDARD": {
+      "translations": {
+        "english": {
+          "name": "Victory",
+          "description": "Complete the standard game mode"
+        },
+        "schinese": {
+          "name": "胜利",
+          "description": "完成标准游戏模式"
+        }
+      }
+    },
+    "COMPLETE_HARDCORE": {
+      "translations": {
+        "english": {
+          "name": "Insane victory",
+          "description": "Complete the hardcore game mode"
+        },
+        "schinese": {
+          "name": "疯狂的胜利",
+          "description": "完成极限游戏模式"
+        }
+      }
+    },
+    "COMPLETE_COMPLETIONIST": {
+      "translations": {
+        "english": {
+          "name": "Patient victory",
+          "description": "Complete the completionist game mode"
+        },
+        "schinese": {
+          "name": "耐心之胜",
+          "description": "完成完成主义游戏模式"
+        }
+      }
+    },
+    "COMPLETE_5_CHALLENGES": {
+      "translations": {
+        "english": {
+          "name": "Challenge me more!",
+          "description": "Complete 5 challenges in one game"
+        },
+        "schinese": {
+          "name": "放马过来",
+          "description": "在一局游戏内完成 5 个挑战"
+        }
+      }
+    },
+    "COMPLETE_10_CHALLENGES": {
+      "translations": {
+        "english": {
+          "name": "Master challenger",
+          "description": "Complete 10 challenges in one game"
+        },
+        "schinese": {
+          "name": "大师级挑战者",
+          "description": "在一局游戏内完成 10 个挑战"
+        }
+      }
+    },
+    "COMPLETE_10_JOBS": {
+      "translations": {
+        "english": {
+          "name": "Employement",
+          "description": "Complete 10 jobs in one game"
+        },
+        "schinese": {
+          "name": "就业",
+          "description": "完成 10 个工作"
+        }
+      }
+    },
+    "COMPLETE_5_ITEM_LISTS": {
+      "translations": {
+        "english": {
+          "name": "Delivery man",
+          "description": "Complete 5 item request lists in one game"
+        },
+        "schinese": {
+          "name": "送货员",
+          "description": "在一局游戏内完成 5 个物品委托"
+        }
+      }
+    },
+    "STEAL_5_VIP_ITEMS": {
+      "translations": {
+        "english": {
+          "name": "I'm the VIP",
+          "description": "Steal 5 VIP items in one game"
+        },
+        "schinese": {
+          "name": "我就是 VIP",
+          "description": "在一局游戏内获取 5 件 VIP 物品"
+        }
+      }
+    },
+    "USE_ABILITY": {
+      "translations": {
+        "english": {
+          "name": "I can do that now?",
+          "description": "Use any ability for the first time"
+        },
+        "schinese": {
+          "name": "我现在可以这么做吗？",
+          "description": "首次使用任何能力"
+        }
+      }
+    },
+    "DIE": {
+      "translations": {
+        "english": {
+          "name": "Whoops",
+          "description": "Die"
+        },
+        "schinese": {
+          "name": "哎呀",
+          "description": "死亡"
+        }
+      }
+    },
+    "10_SKILLS_LEARNED": {
+      "translations": {
+        "english": {
+          "name": "School time",
+          "description": "Learn 10 skills"
+        },
+        "schinese": {
+          "name": "上学时间",
+          "description": "学习 10 项技能"
+        }
+      }
+    },
+    "COMPLETE_RESIDENCE": {
+      "translations": {
+        "english": {
+          "name": "Completionist",
+          "description": "Complete any residence (all loot, jobs)"
+        },
+        "schinese": {
+          "name": "完美主义者",
+          "description": "完成任意房屋（所有物品、任务）"
+        }
+      }
+    },
+    "POLICEMAN_DOWN": {
+      "translations": {
+        "english": {
+          "name": "Policeman hunter",
+          "description": "Take out a policeman"
+        },
+        "schinese": {
+          "name": "警察猎人",
+          "description": "干掉一名警察"
+        }
+      }
+    },
+    "UNLOCK_10_REWARDS": {
+      "translations": {
+        "english": {
+          "name": "Rewards",
+          "description": "Unlock 10 world-level rewards"
+        },
+        "schinese": {
+          "name": "奖励",
+          "description": "解锁 10 个世界奖励"
+        }
+      }
+    },
+    "1000_CREDITS": {
+      "translations": {
+        "english": {
+          "name": "Gimme credits",
+          "description": "Earn 1000 credits in one game"
+        },
+        "schinese": {
+          "name": "给我信用点",
+          "description": "在一局游戏中赚取 1000 信用点"
+        }
+      }
+    },
+    "5000_CREDITS": {
+      "translations": {
+        "english": {
+          "name": "Gimme more credits!",
+          "description": "Earn 5000 credits in one game"
+        },
+        "schinese": {
+          "name": "给我更多的信用点！",
+          "description": "在一局游戏内赚取 5000 点信用点"
+        }
+      }
+    },
+    "3_STAR_ESCAPE": {
+      "translations": {
+        "english": {
+          "name": "Three & Free",
+          "description": "Escape a 3 star chase"
+        },
+        "schinese": {
+          "name": "逃脱三星",
+          "description": "逃脱三星追捕"
+        }
+      }
+    },
+    "USE_GOLDEN_CARD": {
+      "translations": {
+        "english": {
+          "name": "Golden card",
+          "description": "Deliver a golden card for the first time"
+        },
+        "schinese": {
+          "name": "金卡",
+          "description": "首次提交一张金卡"
+        }
+      }
+    },
+    "UPGRADE_MODULE": {
+      "translations": {
+        "english": {
+          "name": "Upgrades?!",
+          "description": "Use an upgrade module for the first time"
+        },
+        "schinese": {
+          "name": "升级？！",
+          "description": "首次使用升级模块"
+        }
+      }
+    },
+    "BUY_VOUCHER_MACHINE": {
+      "translations": {
+        "english": {
+          "name": "Voucher machine",
+          "description": "Purchase the voucher machine"
+        },
+        "schinese": {
+          "name": "券机",
+          "description": "购买一个券机"
+        }
+      }
+    },
+    "HAVE_10_FURNITURE": {
+      "translations": {
+        "english": {
+          "name": "Furnished base",
+          "description": "Have at least 10 pieces of furniture in your base"
+        },
+        "schinese": {
+          "name": "家具齐全的基地",
+          "description": "你的基地里至少要有 10 件家具"
+        }
+      }
+    },
+    "BUY_CROSSBOW": {
+      "translations": {
+        "english": {
+          "name": "Crossbow owner",
+          "description": "Purchase the crossbow"
+        },
+        "schinese": {
+          "name": "弩箭拥有者",
+          "description": "购买弩"
+        }
+      }
+    },
+    "BUY_SILENCED_PISTOL": {
+      "translations": {
+        "english": {
+          "name": "Hitman",
+          "description": "Purchase the silenced pistol"
+        },
+        "schinese": {
+          "name": "杀手",
+          "description": "购买消音手枪"
+        }
+      }
+    },
+    "BUY_DRONE": {
+      "translations": {
+        "english": {
+          "name": "Drone owner",
+          "description": "Purchase the drone"
+        },
+        "schinese": {
+          "name": "无人机所有者",
+          "description": "购买无人机"
+        }
+      }
+    },
+    "BUY_WEED_RACK": {
+      "translations": {
+        "english": {
+          "name": "I can grow weed now?",
+          "description": "Purchase the weed-growing rack"
+        },
+        "schinese": {
+          "name": "我现在可以种大麻了吗？",
+          "description": "购买大麻种植架"
+        }
+      }
+    },
+    "DOUBLE_QUOTA": {
+      "translations": {
+        "english": {
+          "name": "Efficient worker",
+          "description": "Deliver at least 2x the required quota"
+        },
+        "schinese": {
+          "name": "高效员工",
+          "description": "至少完成两倍以上的指标"
+        }
+      }
+    },
+    "BUY_INVISIBILITY_TOOL": {
+      "translations": {
+        "english": {
+          "name": "John Cena",
+          "description": "Purchase the invisibility tool"
+        },
+        "schinese": {
+          "name": "约翰·塞纳",
+          "description": "购买隐形工具"
+        }
+      }
+    },
+    "TIMED_JOB": {
+      "translations": {
+        "english": {
+          "name": "Timed job",
+          "description": "Complete any timed job"
+        },
+        "schinese": {
+          "name": "定时作业",
+          "description": "完成任意定时作业"
+        }
+      }
+    },
+    "UNLOCK_20_REWARDS": {
+      "translations": {
+        "english": {
+          "name": "Rewards 2",
+          "description": "Unlock 20 world-level rewards"
+        },
+        "schinese": {
+          "name": "奖励 2",
+          "description": "解锁 20 个世界奖励"
+        }
+      }
+    },
+    "TRIPLE_QUOTA": {
+      "translations": {
+        "english": {
+          "name": "Quota master",
+          "description": "Deliver at least 3x the required quota"
+        },
+        "schinese": {
+          "name": "指标大师",
+          "description": "至少完成三倍以上的指标"
+        }
+      }
+    },
+    "ALL_ABILITIES": {
+      "translations": {
+        "english": {
+          "name": "Master criminal",
+          "description": "Unlock all abilities"
+        },
+        "schinese": {
+          "name": "犯罪大师",
+          "description": "解锁所有能力"
+        }
+      }
+    },
+    "10000_CREDITS": {
+      "translations": {
+        "english": {
+          "name": "Rich",
+          "description": "Earn 10 000 credits in one game"
+        },
+        "schinese": {
+          "name": "富有",
+          "description": "在一局游戏内赚取 10000 点信用点"
+        }
+      }
+    },
+    "5_BLOWTORCH_LOCKS": {
+      "translations": {
+        "english": {
+          "name": "Welder",
+          "description": "Open 5 metal locks using the blowtorch"
+        },
+        "schinese": {
+          "name": "焊机",
+          "description": "用喷灯打开 5 把金属锁"
+        }
+      }
+    },
+    "DOUBLE_QUOTA_MASTER": {
+      "translations": {
+        "english": {
+          "name": "Worker of the year",
+          "description": "Deliver at least 2x the required quota on 'Master' difficulty"
+        },
+        "schinese": {
+          "name": "年度最佳员工",
+          "description": "在“大师”难度下完成至少两倍的指标"
+        }
+      }
+    },
+    "CROSSBOW_DISABLE_PANEL": {
+      "translations": {
+        "english": {
+          "name": "Magic dart",
+          "description": "Disable a security keypad using the crossbow's hacking dart"
+        },
+        "schinese": {
+          "name": "魔法飞镖",
+          "description": "使用弩的黑客镖禁用安全键盘"
+        }
+      }
+    },
+    "DROP_OFF_5_ITEMS": {
+      "translations": {
+        "english": {
+          "name": "Big delivery",
+          "description": "Use the drop-off box on the map to send at least 5 items to the truck. (Map drop-off boxes need to be unlocked first)"
+        },
+        "schinese": {
+          "name": "大宗货物",
+          "description": "使用地图上的配送箱向卡车发送至少 5 件物品"
+        }
+      }
+    },
+    "REPAIR_LOOT_WORTH_500": {
+      "translations": {
+        "english": {
+          "name": "Keeping it shiny",
+          "description": "Repair loot worth over $500 using the repair workbench"
+        },
+        "schinese": {
+          "name": "保持光泽",
+          "description": "使用修理工作台修理价值超过 500 美元指标的物品"
+        }
+      }
+    },
+    "MAX_3_POLICE": {
+      "translations": {
+        "english": {
+          "name": "Cautious",
+          "description": "Win a game on any mode with a maximum of 3 police calls"
+        },
+        "schinese": {
+          "name": "谨慎",
+          "description": "在任何游戏模式下通关，且最多被报警 3 次"
+        }
+      }
+    },
+    "STEAL_CAR": {
+      "translations": {
+        "english": {
+          "name": "Car thief",
+          "description": "Steal and sell a car"
+        },
+        "schinese": {
+          "name": "偷车贼",
+          "description": "偷窃然后卖掉一辆车"
+        }
+      }
+    },
+    "DESTROY_POLICE_DRONE": {
+      "translations": {
+        "english": {
+          "name": "Drone hunter",
+          "description": "Destroy a police drone"
+        },
+        "schinese": {
+          "name": "无人机猎手",
+          "description": "摧毁一架警用无人机"
+        }
+      }
+    },
+    "3_JOBS": {
+      "translations": {
+        "english": {
+          "name": "Honest work",
+          "description": "Complete 3 jobs in one night"
+        },
+        "schinese": {
+          "name": "诚实劳动",
+          "description": "一夜完成 3 个工作"
+        }
+      }
+    },
+    "HOARDER": {
+      "translations": {
+        "english": {
+          "name": "Hoarder",
+          "description": "Have at least $25k worth of loot in the hideout"
+        },
+        "schinese": {
+          "name": "囤积者",
+          "description": "放置在基地的物品价值总值至少在 25000 美元指标以上"
+        }
+      }
+    },
+    "INTERROGATOR": {
+      "translations": {
+        "english": {
+          "name": "Interrogator",
+          "description": "Interrogate a tied up person"
+        },
+        "schinese": {
+          "name": "审讯员",
+          "description": "审问被捆绑的人"
+        }
+      }
+    },
+    "COMPLETE_50_ITEM_LISTS": {
+      "translations": {
+        "english": {
+          "name": "Delivery of a lifetime",
+          "description": "Complete 50 item request lists in one game"
+        },
+        "schinese": {
+          "name": "终身交付",
+          "description": "在一局游戏内完成所有物品委托"
+        }
+      }
+    },
+    "CAR_WITH_LOOT": {
+      "translations": {
+        "english": {
+          "name": "Trunkload",
+          "description": "Sell a stolen car with at least $10k worth of loot in the trunk"
+        },
+        "schinese": {
+          "name": "装填后备箱",
+          "description": "出售一辆车，且后备箱里装有的物品总额至少价值 1 万美元指标"
+        }
+      }
+    },
+    "CAR_REPAIR": {
+      "translations": {
+        "english": {
+          "name": "Car mechanic",
+          "description": "Repair a broken car with a car toolbox"
+        },
+        "schinese": {
+          "name": "汽车修理工",
+          "description": "用汽车工具箱修理汽车"
+        }
+      }
+    },
+    "FULL_TANK": {
+      "translations": {
+        "english": {
+          "name": "Ready to go",
+          "description": "Sell a car with a tank full of gas"
+        },
+        "schinese": {
+          "name": "准备出发",
+          "description": "卖一辆油箱加满油的汽车"
+        }
+      }
+    },
+    "COMPETITION_VICTORY": {
+      "translations": {
+        "english": {
+          "name": "Competition",
+          "description": "Win a competition against other players"
+        },
+        "schinese": {
+          "name": "竞争",
+          "description": "在与其他玩家的比赛中获胜"
+        }
+      }
+    },
+    "COMPETITION_VICTORY_3": {
+      "translations": {
+        "english": {
+          "name": "Competition 2",
+          "description": "Win a competition 3 times"
+        },
+        "schinese": {
+          "name": "竞争 2",
+          "description": "赢得 3 次比赛"
+        }
+      }
+    },
+    "JEWELER": {
+      "translations": {
+        "english": {
+          "name": "Jeweler",
+          "description": "Inspect jewelry for the first time"
+        },
+        "schinese": {
+          "name": "珠宝商",
+          "description": "第一次检查珠宝"
+        }
+      }
+    },
+    "HIDEOUT_EXPANSION": {
+      "translations": {
+        "english": {
+          "name": "Living like a boss",
+          "description": "Purchase the hideout expansion"
+        },
+        "schinese": {
+          "name": "像老板一样生活",
+          "description": "购买藏身处扩展"
+        }
+      }
+    },
+    "HAVE_50_FURNITURE": {
+      "translations": {
+        "english": {
+          "name": "One more chair",
+          "description": "Have at least 50 pieces of furniture in your base"
+        },
+        "schinese": {
+          "name": "再来一把椅子",
+          "description": "你的基地里至少有 50 件家具"
+        }
+      }
+    },
+    "GOLD_BAR": {
+      "translations": {
+        "english": {
+          "name": "Forged in fire",
+          "description": "Smelt jewelry into a gold bar"
+        },
+        "schinese": {
+          "name": "锻刀大赛",
+          "description": "将珠宝熔铸成金条"
+        }
+      }
+    },
+    "GOLD_STACK": {
+      "translations": {
+        "english": {
+          "name": "You seein' this?",
+          "description": "Purchase the 'Gold stack' furniture"
+        },
+        "schinese": {
+          "name": "你看到这个了吗？",
+          "description": "购买家具“黄金堆叠”"
+        }
+      }
+    },
+    "CASINO_FURNITURE": {
+      "translations": {
+        "english": {
+          "name": "Welcome to my Casino",
+          "description": "Purchase the Slot machine or the Lucky Spin machine"
+        },
+        "schinese": {
+          "name": "欢迎来到我的赌场",
+          "description": "购买老虎机或者幸运转盘机"
+        }
+      }
+    },
+    "CUSTOMIZE": {
+      "translations": {
+        "english": {
+          "name": "Different",
+          "description": "Customize your truck / tools"
+        },
+        "schinese": {
+          "name": "与众不同",
+          "description": "定制您的卡车/工具"
+        }
+      }
+    },
+    "SLOT_MACHINE_WIN": {
+      "translations": {
+        "english": {
+          "name": "Luck is a Skill",
+          "description": "Earn at least 500 credits from the slot machine"
+        },
+        "schinese": {
+          "name": "运气是一种技能",
+          "description": "从老虎机赚取至少 500 信用点"
+        }
+      }
+    },
+    "MAKE_DRUG": {
+      "translations": {
+        "english": {
+          "name": "Drug dealer",
+          "description": "Prepare your first drug"
+        },
+        "schinese": {
+          "name": "毒贩",
+          "description": "准备你的第一种药物"
+        }
+      }
+    },
+    "QUALITY_DRUG": {
+      "translations": {
+        "english": {
+          "name": "Breaking Bad",
+          "description": "Make a drug with 100% purity"
+        },
+        "schinese": {
+          "name": "绝命毒师",
+          "description": "制造 100% 纯度的药物"
+        }
+      }
+    },
+    "MASTER_CRIMINAL": {
+      "translations": {
+        "english": {
+          "name": "Master criminal",
+          "description": "Complete Standard mode without being detected"
+        },
+        "schinese": {
+          "name": "犯罪大师",
+          "description": "在不被察觉的情况下完成标准模式"
+        }
+      }
+    },
+    "HANDYMAN": {
+      "translations": {
+        "english": {
+          "name": "Handyman",
+          "description": "Repair 50 items in one game"
+        },
+        "schinese": {
+          "name": "杂工",
+          "description": "一局游戏里修复 50 件物品"
+        }
+      }
+    }
+  }
+}
