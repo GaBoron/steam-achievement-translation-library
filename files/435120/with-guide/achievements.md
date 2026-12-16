@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_435120.bin"`
-Source SHA-256: `"622bd7387a34a26934661a32ab8e5cf18415250f4a3f1751581aea93ae4a5881"`
+Source SHA-256: `"ad8bf6a1de0d685d198ed2616f187390646fad3d5d00185ae830c80c82f03eee"`
 Added: 23; Changed: 0; Removed: 0
 
 ## Added: `"achievement_1"`
@@ -14,7 +14,7 @@ Added: 23; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Mr. Owl - 1"`
-- **schinese:** `"挂上 5 把钥匙，获得锈湖雪茄"`
+- **schinese:** `"白天在大堂，从乌鸦先生身后的挂架取下五把钥匙，按 3-5-4-1-2 插入电梯旁的保险箱，取出雪茄。"`
 
 ## Added: `"achievement_2"`
 
@@ -98,7 +98,7 @@ Added: 23; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Mr. Boar - 1"`
-- **schinese:** `"野猪先生 - 1"`
+- **schinese:** `"杀死野猪先生后获得野猪排"`
 
 ## Added: `"achievement_22"`
 
@@ -110,7 +110,7 @@ Added: 23; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Mr. Boar - 2"`
-- **schinese:** `"野猪先生 - 2"`
+- **schinese:** `"白天在大堂的窗边得到红酒"`
 
 ## Added: `"achievement_23"`
 
@@ -122,7 +122,7 @@ Added: 23; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Mr. Boar - 3"`
-- **schinese:** `"野猪先生 - 3"`
+- **schinese:** `"给野猪先生吃两个三明治，再与马桶互动直到出现番茄"`
 
 ## Added: `"achievement_24"`
 
@@ -134,7 +134,7 @@ Added: 23; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Mr. Boar - 4"`
-- **schinese:** `"野猪先生 - 4"`
+- **schinese:** `"在烟雾的森林中找乌鸦先生拿刀"`
 
 ## Added: `"achievement_31"`
 
@@ -182,7 +182,7 @@ Added: 23; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Ms. Pheasant - 4"`
-- **schinese:** `"打开窗户，等手伸进来就关窗"`
+- **schinese:** `"打开窗户，等手伸进来时关窗，再点击那只手。"`
 
 ## Added: `"achievement_41"`
 
@@ -213,12 +213,12 @@ Added: 23; Changed: 0; Removed: 0
 ### Name
 
 - **english:** `"White Beans"`
-- **schinese:** `"豆子"`
+- **schinese:** `"白豆"`
 
 ### Description
 
 - **english:** `"Mr. Rabbit - 3"`
-- **schinese:** `"用刀划开猫头鹰先生的画像，获得豆子"`
+- **schinese:** `"用刀划开猫头鹰先生的画像，获得白豆"`
 
 ## Added: `"achievement_44"`
 
@@ -230,7 +230,7 @@ Added: 23; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Mr. Rabbit - 4"`
-- **schinese:** `"在兔子先生的房间里与窗户互动"`
+- **schinese:** `"击败兔子先生后，先别取肉。在房间窗边等一会儿，直到看到他的灵魂。"`
 
 ## Added: `"achievement_51"`
 
@@ -261,12 +261,12 @@ Added: 23; Changed: 0; Removed: 0
 ### Name
 
 - **english:** `"Blackberries"`
-- **schinese:** `"蓝莓"`
+- **schinese:** `"黑莓"`
 
 ### Description
 
 - **english:** `"Mrs. Pigeon - 3"`
-- **schinese:** `"电击小鸟 6 次后获得蓝莓"`
+- **schinese:** `"电击小鸟 6 次后获得黑莓"`
 
 ## Added: `"achievement_54"`
 

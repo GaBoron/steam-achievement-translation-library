@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_435120.bin"`
-Source SHA-256: `"1eee1275c8ce1bba1e3f16004294487147b8f7f4c4191dd87a5c3d29facbd1c2"`
+Source SHA-256: `"08d6d4c0cde9519fe4d23bfaf018eb9d9b0f676b279c9bbef8cca7d9df2e7f93"`
 Added: 23; Changed: 0; Removed: 0
 
 ## Added: `"achievement_1"`
@@ -213,7 +213,7 @@ Added: 23; Changed: 0; Removed: 0
 ### Name
 
 - **english:** `"White Beans"`
-- **schinese:** `"豆子"`
+- **schinese:** `"白豆"`
 
 ### Description
 
@@ -261,7 +261,7 @@ Added: 23; Changed: 0; Removed: 0
 ### Name
 
 - **english:** `"Blackberries"`
-- **schinese:** `"蓝莓"`
+- **schinese:** `"黑莓"`
 
 ### Description
 
