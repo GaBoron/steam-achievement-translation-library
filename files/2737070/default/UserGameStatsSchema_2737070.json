@@ -2,7 +2,7 @@
   "version": 1,
   "app_id": "2737070",
   "variant_id": "default",
-  "source_sha256": "a9dc805fb7f4c0ba641454aa5f34c0c148a03bec675cfc7cc1898fe89ee92e2f",
+  "source_sha256": "6ec58194924d526083bef6dd247ee012aea392686b4aed17d232448f7056baf1",
   "languages": [
     "english",
     "schinese"
@@ -472,7 +472,7 @@
         },
         "schinese": {
           "name": "大宗货物",
-          "description": "使用地图上的配送箱向卡车发送至少 5 件物品"
+          "description": "使用地图上的配送箱向卡车发送至少 5 件物品（需先解锁地图上的投递箱）"
         }
       }
     },
@@ -544,7 +544,7 @@
         },
         "schinese": {
           "name": "囤积者",
-          "description": "放置在基地的物品价值总值至少在 25000 美元以上"
+          "description": "放置在基地的物品价值总值至少为 25000 美元"
         }
       }
     },
@@ -580,7 +580,7 @@
         },
         "schinese": {
           "name": "装填后备箱",
-          "description": "出售一辆车，且后备箱里装有的物品总额至少价值 1 万美元"
+          "description": "出售一辆偷来的汽车，且后备箱里装有的物品总额至少价值 1 万美元"
         }
       }
     },

@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_2737070.bin"`
-Source SHA-256: `"a9dc805fb7f4c0ba641454aa5f34c0c148a03bec675cfc7cc1898fe89ee92e2f"`
+Source SHA-256: `"6ec58194924d526083bef6dd247ee012aea392686b4aed17d232448f7056baf1"`
 Added: 64; Changed: 0; Removed: 0
 
 ## Added: `"COMPLETE_TUTORIAL"`
@@ -470,7 +470,7 @@ Added: 64; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Use the drop-off box on the map to send at least 5 items to the truck. (Map drop-off boxes need to be unlocked first)"`
-- **schinese:** `"使用地图上的配送箱向卡车发送至少 5 件物品"`
+- **schinese:** `"使用地图上的配送箱向卡车发送至少 5 件物品（需先解锁地图上的投递箱）"`
 
 ## Added: `"REPAIR_LOOT_WORTH_500"`
 
@@ -542,7 +542,7 @@ Added: 64; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Have at least $25k worth of loot in the hideout"`
-- **schinese:** `"放置在基地的物品价值总值至少在 25000 美元以上"`
+- **schinese:** `"放置在基地的物品价值总值至少为 25000 美元"`
 
 ## Added: `"INTERROGATOR"`
 
@@ -578,7 +578,7 @@ Added: 64; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Sell a stolen car with at least $10k worth of loot in the trunk"`
-- **schinese:** `"出售一辆车，且后备箱里装有的物品总额至少价值 1 万美元"`
+- **schinese:** `"出售一辆偷来的汽车，且后备箱里装有的物品总额至少价值 1 万美元"`
 
 ## Added: `"CAR_REPAIR"`
 
