@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_1987080.json"`
-Source SHA-256: `"a47500946782a574591586bbb55b17255ec759dbd53c3a088942c86aac1bed67"`
+Source SHA-256: `"82dddcc41eb3ab4dd36efc2029666167f74cd0844652302966f1f9d552c29e16"`
 Added: 31; Changed: 0; Removed: 0
 
 ## Added: `"ACH_LEVEL_1"`
@@ -158,7 +158,7 @@ Added: 31; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Complete 5 levels, each one in less than 20 minutes."`
-- **schinese:** `"通关 5 个层级，每个层级用时均不超过 20 分钟。"`
+- **schinese:** `"通关 5 个层级，每个层级的用时均少于 20 分钟。"`
 
 ## Added: `"ACH_SEWER_LEVEL"`
 
