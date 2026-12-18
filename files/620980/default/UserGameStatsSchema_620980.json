@@ -1,0 +1,323 @@
+{
+  "version": 2,
+  "app_id": "620980",
+  "variant_id": "default",
+  "languages": [
+    "english",
+    "schinese"
+  ],
+  "achievements": {
+    "FinishTutorialAchievement": {
+      "translations": {
+        "english": {
+          "name": "You Are Ready",
+          "description": "Finish the tutorial."
+        },
+        "schinese": {
+          "name": "准备就绪",
+          "description": "完成教程。"
+        }
+      }
+    },
+    "TotalScore100MilionAchievement": {
+      "translations": {
+        "english": {
+          "name": "100 Million",
+          "description": "Get total score 100 million or more."
+        },
+        "schinese": {
+          "name": "一亿分",
+          "description": "总分达到 1 亿或以上。"
+        }
+      }
+    },
+    "24HoursPlayedAchievement": {
+      "translations": {
+        "english": {
+          "name": "Day & Night",
+          "description": "Get total played time 24 hours or more."
+        },
+        "schinese": {
+          "name": "夜以继日",
+          "description": "累计游玩时长达到 24 小时或以上。"
+        }
+      }
+    },
+    "KilometersTravelled100Achievement": {
+      "translations": {
+        "english": {
+          "name": "Traveller",
+          "description": "Get 100 kilometers travelled hand distance or more."
+        },
+        "schinese": {
+          "name": "行者",
+          "description": "手部挥动累计距离达到 100 公里或以上。"
+        }
+      }
+    },
+    "15ExpertLevelsRankSAchievement": {
+      "translations": {
+        "english": {
+          "name": "Hope",
+          "description": "Get rank S on at least 15 different levels on expert difficulty (solo free play only)."
+        },
+        "schinese": {
+          "name": "希望",
+          "description": "在专家难度下，至少 15 个不同关卡获得 S 级（仅限单人自由游玩）。"
+        }
+      }
+    },
+    "15ExpertLevelsFullComboAchievement": {
+      "translations": {
+        "english": {
+          "name": "No Mistakes",
+          "description": "Get full combo on at least 15 different levels on expert difficulty (solo free play only)."
+        },
+        "schinese": {
+          "name": "零失误",
+          "description": "在专家难度下，至少 15 个不同关卡达成全连击（仅限单人自由游玩）。"
+        }
+      }
+    },
+    "15HardLevelsRankSAchievement": {
+      "translations": {
+        "english": {
+          "name": "Precision",
+          "description": "Get rank S on at least 15 different levels on hard difficulty (solo free play only)."
+        },
+        "schinese": {
+          "name": "精准",
+          "description": "在困难难度下，至少 15 个不同关卡获得 S 级（仅限单人自由游玩）。"
+        }
+      }
+    },
+    "15HardLevelsFullComboAchievement": {
+      "translations": {
+        "english": {
+          "name": "Drum Kit",
+          "description": "Get full combo on at least 15 different levels on hard difficulty (solo free play only)."
+        },
+        "schinese": {
+          "name": "鼓点",
+          "description": "在困难难度下，至少 15 个不同关卡达成全连击（仅限单人自由游玩）。"
+        }
+      }
+    },
+    "ExpertLevelClearedWithoutModifiersAchievement": {
+      "translations": {
+        "english": {
+          "name": "Expert",
+          "description": "Clear any level on expert difficulty without any modifiers."
+        },
+        "schinese": {
+          "name": "专家",
+          "description": "不启用任何模组，通关任一专家难度关卡。"
+        }
+      }
+    },
+    "FullComboExpertWithoutModifiersAchievement": {
+      "translations": {
+        "english": {
+          "name": "Supreme",
+          "description": "Get full combo on any level on expert difficulty without any modifiers."
+        },
+        "schinese": {
+          "name": "巅峰",
+          "description": "不启用任何模组，在任一专家难度关卡达成全连击。"
+        }
+      }
+    },
+    "GoodCuts10000Achievement": {
+      "translations": {
+        "english": {
+          "name": "Drill",
+          "description": "Get total 10 000 good cuts or more."
+        },
+        "schinese": {
+          "name": "苦练",
+          "description": "累计获得 10000 次良好判定或以上。"
+        }
+      }
+    },
+    "ResultMinRankANormalWithoutModifiersAchievement": {
+      "translations": {
+        "english": {
+          "name": "Good Enough",
+          "description": "Get at least rank A on any level on normal difficulty without any modifiers."
+        },
+        "schinese": {
+          "name": "尚可",
+          "description": "不启用任何模组，在任一普通难度关卡获得 A 级或以上。"
+        }
+      }
+    },
+    "ResultMinRankSHardWithoutModifiersAchievement": {
+      "translations": {
+        "english": {
+          "name": "Special",
+          "description": "Get at least rank S on any level on hard difficulty without any modifiers."
+        },
+        "schinese": {
+          "name": "出色",
+          "description": "不启用任何模组，在任一困难难度关卡获得 S 级或以上。"
+        }
+      }
+    },
+    "ResultMinRankSSExpertWithoutModifiersAchievement": {
+      "translations": {
+        "english": {
+          "name": "Flawless",
+          "description": "Get rank SS on any level on expert difficulty without any modifiers."
+        },
+        "schinese": {
+          "name": "无瑕",
+          "description": "不启用任何模组，在任一专家难度关卡获得 SS 级。"
+        }
+      }
+    },
+    "Combo50NormalWithoutModifiersAchievement": {
+      "translations": {
+        "english": {
+          "name": "Pay Attention",
+          "description": "Clear any level on normal difficulty and get at least 50 combo without any modifiers."
+        },
+        "schinese": {
+          "name": "集中注意力",
+          "description": "不启用任何模组，通关任一普通难度关卡并达成至少 50 连击。"
+        }
+      }
+    },
+    "Combo100HardWithoutModifiersAchievement": {
+      "translations": {
+        "english": {
+          "name": "Concentrate",
+          "description": "Clear any level on hard difficulty and get at least 100 combo without any modifiers."
+        },
+        "schinese": {
+          "name": "全神贯注",
+          "description": "不启用任何模组，通关任一困难难度关卡并达成至少 100 连击。"
+        }
+      }
+    },
+    "Combo500ExpertWithoutModifiersAchievement": {
+      "translations": {
+        "english": {
+          "name": "Focus",
+          "description": "Clear any level on expert difficulty and get at least 500 combo without any modifiers."
+        },
+        "schinese": {
+          "name": "专注",
+          "description": "不启用任何模组，通关任一专家难度关卡并达成至少 500 连击。"
+        }
+      }
+    },
+    "ClearedLevelWithoutModifiersAchievement": {
+      "translations": {
+        "english": {
+          "name": "Pure",
+          "description": "Clear any level without any modifiers."
+        },
+        "schinese": {
+          "name": "纯粹",
+          "description": "不启用任何模组，通关任一关卡。"
+        }
+      }
+    },
+    "ClearedLevelWithSongSpeedFasterModifierAchievement": {
+      "translations": {
+        "english": {
+          "name": "Faster",
+          "description": "Clear any level with faster song speed modifier."
+        },
+        "schinese": {
+          "name": "加速",
+          "description": "以更快歌曲速度模组通关任一关卡。"
+        }
+      }
+    },
+    "ClearedLevelWithInstaFailModifierAchievement": {
+      "translations": {
+        "english": {
+          "name": "On the Edge",
+          "description": "Clear any level with One Life modifier."
+        },
+        "schinese": {
+          "name": "刀刃之上",
+          "description": "以一命模式模组通关任一关卡。"
+        }
+      }
+    },
+    "ClearedLevelWithDisappearingArrowsModifierAchievement": {
+      "translations": {
+        "english": {
+          "name": "Memory",
+          "description": "Clear any level with disappearing arrows modifier."
+        },
+        "schinese": {
+          "name": "记忆",
+          "description": "以隐藏箭头模组通关任一关卡。"
+        }
+      }
+    },
+    "ClearedLevelWithBatteryEnergyModifierAchievement": {
+      "translations": {
+        "english": {
+          "name": "Charge",
+          "description": "Clear any level with 4 Lives modifier."
+        },
+        "schinese": {
+          "name": "充能",
+          "description": "以 4 条生命模组通关任一关卡。"
+        }
+      }
+    },
+    "Cleared30MissionsAchievement": {
+      "translations": {
+        "english": {
+          "name": "Progress",
+          "description": "Clear 30 missions in campaign."
+        },
+        "schinese": {
+          "name": "进展",
+          "description": "在战役中通关 30 个任务。"
+        }
+      }
+    },
+    "FinalMissionClearedAchievement": {
+      "translations": {
+        "english": {
+          "name": "Not the End",
+          "description": "Clear final mission in campaign."
+        },
+        "schinese": {
+          "name": "并非终点",
+          "description": "通关战役中的最终任务。"
+        }
+      }
+    },
+    "AllMissionClearedAchievement": {
+      "translations": {
+        "english": {
+          "name": "Peace",
+          "description": "Clear all missions in campaign."
+        },
+        "schinese": {
+          "name": "平静",
+          "description": "通关战役中的全部任务。"
+        }
+      }
+    },
+    "ClearedLevel100Achievement": {
+      "translations": {
+        "english": {
+          "name": "Warm-up",
+          "description": "Clear 100 levels or more."
+        },
+        "schinese": {
+          "name": "热身",
+          "description": "通关 100 个或以上关卡。"
+        }
+      }
+    }
+  }
+}
