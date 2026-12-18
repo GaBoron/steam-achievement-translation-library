@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_1394960.json"`
-Source SHA-256: `"a09d8e0bf06bbf7b6ea781664e85cb3f6bcd77dcffee8276de30e5cc5cb5a641"`
+Source SHA-256: `"a3a7f1100f80b58301c3cedcd76d3682f63c969eca8136276f5f374fafbfdd90"`
 Added: 30; Changed: 0; Removed: 0
 
 ## Added: `"ACH_STORY_01"`
@@ -9,7 +9,7 @@ Added: 30; Changed: 0; Removed: 0
 ### Name
 
 - **english:** `"The Introduction"`
-- **schinese:** `"简介"`
+- **schinese:** `"序章"`
 
 ### Description
 
@@ -242,7 +242,7 @@ Added: 30; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Read 10 unique books or notes that you find in the wild."`
-- **schinese:** `"在野外阅读 10 本不同的书籍或笔记。"`
+- **schinese:** `"阅读 10 份在野外找到的不同书籍或笔记。"`
 
 ## Added: `"ACH_BOOK_02"`
 
@@ -254,7 +254,7 @@ Added: 30; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Read 25 unique books or notes that you find in the wild."`
-- **schinese:** `"在野外阅读 25 本不同的书籍或笔记。"`
+- **schinese:** `"阅读 25 份在野外找到的不同书籍或笔记。"`
 
 ## Added: `"ACH_WOLF_FEAR_01"`
 
