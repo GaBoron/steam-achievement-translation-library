@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_620980.json"`
-Source SHA-256: `"51a3340eda3cb65842fa9c9b2a1a26369ecd1292a29c90e1c667f1a469f8be01"`
+Source SHA-256: `"c47458810e5d227262a03e1c947063789eebda9155a043c7578100d7cdc47c97"`
 Added: 26; Changed: 0; Removed: 0
 
 ## Added: `"FinishTutorialAchievement"`
@@ -110,7 +110,7 @@ Added: 26; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Clear any level on expert difficulty without any modifiers."`
-- **schinese:** `"不启用任何模组，通关任一专家难度关卡。"`
+- **schinese:** `"不启用任何玩法修正项，通关任一专家难度关卡。"`
 
 ## Added: `"FullComboExpertWithoutModifiersAchievement"`
 
@@ -122,7 +122,7 @@ Added: 26; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Get full combo on any level on expert difficulty without any modifiers."`
-- **schinese:** `"不启用任何模组，在任一专家难度关卡达成全连击。"`
+- **schinese:** `"不启用任何玩法修正项，在任一专家难度关卡达成全连击。"`
 
 ## Added: `"GoodCuts10000Achievement"`
 
@@ -146,7 +146,7 @@ Added: 26; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Get at least rank A on any level on normal difficulty without any modifiers."`
-- **schinese:** `"不启用任何模组，在任一普通难度关卡获得 A 级或以上。"`
+- **schinese:** `"不启用任何玩法修正项，在任一普通难度关卡获得 A 级或以上。"`
 
 ## Added: `"ResultMinRankSHardWithoutModifiersAchievement"`
 
@@ -158,7 +158,7 @@ Added: 26; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Get at least rank S on any level on hard difficulty without any modifiers."`
-- **schinese:** `"不启用任何模组，在任一困难难度关卡获得 S 级或以上。"`
+- **schinese:** `"不启用任何玩法修正项，在任一困难难度关卡获得 S 级或以上。"`
 
 ## Added: `"ResultMinRankSSExpertWithoutModifiersAchievement"`
 
@@ -170,7 +170,7 @@ Added: 26; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Get rank SS on any level on expert difficulty without any modifiers."`
-- **schinese:** `"不启用任何模组，在任一专家难度关卡获得 SS 级。"`
+- **schinese:** `"不启用任何玩法修正项，在任一专家难度关卡获得 SS 级。"`
 
 ## Added: `"Combo50NormalWithoutModifiersAchievement"`
 
@@ -182,7 +182,7 @@ Added: 26; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Clear any level on normal difficulty and get at least 50 combo without any modifiers."`
-- **schinese:** `"不启用任何模组，通关任一普通难度关卡并达成至少 50 连击。"`
+- **schinese:** `"不启用任何玩法修正项，通关任一普通难度关卡并达成至少 50 连击。"`
 
 ## Added: `"Combo100HardWithoutModifiersAchievement"`
 
@@ -194,7 +194,7 @@ Added: 26; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Clear any level on hard difficulty and get at least 100 combo without any modifiers."`
-- **schinese:** `"不启用任何模组，通关任一困难难度关卡并达成至少 100 连击。"`
+- **schinese:** `"不启用任何玩法修正项，通关任一困难难度关卡并达成至少 100 连击。"`
 
 ## Added: `"Combo500ExpertWithoutModifiersAchievement"`
 
@@ -206,7 +206,7 @@ Added: 26; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Clear any level on expert difficulty and get at least 500 combo without any modifiers."`
-- **schinese:** `"不启用任何模组，通关任一专家难度关卡并达成至少 500 连击。"`
+- **schinese:** `"不启用任何玩法修正项，通关任一专家难度关卡并达成至少 500 连击。"`
 
 ## Added: `"ClearedLevelWithoutModifiersAchievement"`
 
@@ -218,7 +218,7 @@ Added: 26; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Clear any level without any modifiers."`
-- **schinese:** `"不启用任何模组，通关任一关卡。"`
+- **schinese:** `"不启用任何玩法修正项，通关任一关卡。"`
 
 ## Added: `"ClearedLevelWithSongSpeedFasterModifierAchievement"`
 
@@ -230,7 +230,7 @@ Added: 26; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Clear any level with faster song speed modifier."`
-- **schinese:** `"以更快歌曲速度模组通关任一关卡。"`
+- **schinese:** `"开启游戏自带的「更快的歌曲」设置后，通关任一关卡。"`
 
 ## Added: `"ClearedLevelWithInstaFailModifierAchievement"`
 
@@ -242,7 +242,7 @@ Added: 26; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Clear any level with One Life modifier."`
-- **schinese:** `"以一命模式模组通关任一关卡。"`
+- **schinese:** `"开启游戏自带的「一条命」设置后，通关任一关卡。"`
 
 ## Added: `"ClearedLevelWithDisappearingArrowsModifierAchievement"`
 
@@ -254,7 +254,7 @@ Added: 26; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Clear any level with disappearing arrows modifier."`
-- **schinese:** `"以隐藏箭头模组通关任一关卡。"`
+- **schinese:** `"开启游戏自带的「消失箭头」设置后，通关任一关卡。"`
 
 ## Added: `"ClearedLevelWithBatteryEnergyModifierAchievement"`
 
@@ -266,7 +266,7 @@ Added: 26; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Clear any level with 4 Lives modifier."`
-- **schinese:** `"以 4 条生命模组通关任一关卡。"`
+- **schinese:** `"开启游戏自带的「四条命」设置后，通关任一关卡。"`
 
 ## Added: `"Cleared30MissionsAchievement"`
 
