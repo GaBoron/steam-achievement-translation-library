@@ -1,0 +1,1856 @@
+{
+  "version": 2,
+  "app_id": "589780",
+  "variant_id": "default",
+  "languages": [
+    "arabic",
+    "brazilian",
+    "czech",
+    "danish",
+    "dutch",
+    "english",
+    "finnish",
+    "french",
+    "german",
+    "greek",
+    "hungarian",
+    "italian",
+    "japanese",
+    "koreana",
+    "norwegian",
+    "polish",
+    "portuguese",
+    "russian",
+    "schinese",
+    "spanish",
+    "swedish",
+    "tchinese",
+    "turkish"
+  ],
+  "achievements": {
+    "TRSC_ACH_POTTERY_ALL": {
+      "translations": {
+        "arabic": {
+          "name": "الوعي الخلاق",
+          "description": "صنع كل الغرسات مع Akara."
+        },
+        "brazilian": {
+          "name": "Senciência criativa",
+          "description": "Fabrique todos os implantes com a Akara."
+        },
+        "czech": {
+          "name": "Tvůrčí vědomí",
+          "description": "Vyrobte všechny implantáty s Akarou."
+        },
+        "danish": {
+          "name": "Kreativ bevidsthed",
+          "description": "Lav alle implantaterne med Akara."
+        },
+        "dutch": {
+          "name": "Creatieve gewaarwording",
+          "description": "Maak alle implantaten met Akara."
+        },
+        "english": {
+          "name": "Creative Sentience",
+          "description": "Craft all the implants with Akara."
+        },
+        "finnish": {
+          "name": "Luova tietoisuus",
+          "description": "Valmista kaikki implantit Akaran kanssa."
+        },
+        "french": {
+          "name": "Sentience créative",
+          "description": "Fabriquez tous les implants avec Akara."
+        },
+        "german": {
+          "name": "Kreative Wahrnehmung",
+          "description": "Stelle alle Implantate mit Akara her."
+        },
+        "greek": {
+          "name": "Δημιουργική συνείδηση",
+          "description": "Δημιούργησε όλα τα εμφυτεύματα με την Akara."
+        },
+        "hungarian": {
+          "name": "Kreatív tudat",
+          "description": "Készítsd el az összes implantátumot Akarával."
+        },
+        "italian": {
+          "name": "Senza creativa",
+          "description": "Crea tutti gli impianti con Akara."
+        },
+        "japanese": {
+          "name": "創造的な知覚",
+          "description": "アカラと一緒にすべてのインプラントを作る。"
+        },
+        "koreana": {
+          "name": "창조적인 지각",
+          "description": "아카라와 함께 모든 임플란트를 제작하세요."
+        },
+        "norwegian": {
+          "name": "Kreativ bevissthet",
+          "description": "Lag alle implantatene med Akara."
+        },
+        "polish": {
+          "name": "Twórcza świadomość",
+          "description": "Wykonaj wszystkie implantaty z Akarą."
+        },
+        "portuguese": {
+          "name": "Senciência criativa",
+          "description": "Fabrique todos os implantes com a Akara."
+        },
+        "russian": {
+          "name": "Творческое сознание",
+          "description": "Создайте все импланты вместе с Акарой."
+        },
+        "schinese": {
+          "name": "创意感知",
+          "description": "与阿卡拉一同制作全部植入体。"
+        },
+        "spanish": {
+          "name": "Sentencia creativa",
+          "description": "Fabrica todos los implantes con Akara."
+        },
+        "swedish": {
+          "name": "Kreativ medvetenhet",
+          "description": "Tillverka alla implantat med Akara."
+        },
+        "tchinese": {
+          "name": "創意感知",
+          "description": "與阿卡拉一同製作全部植入體。"
+        },
+        "turkish": {
+          "name": "Yaratıcı farkındalık",
+          "description": "Tüm implantları Akara ile üret."
+        }
+      }
+    },
+    "TRSC_ACH_ALL_OBJECTIVES": {
+      "translations": {
+        "arabic": {
+          "name": "وسيط المعلومات",
+          "description": "أكمل جميع أهداف دفتر Donovan."
+        },
+        "brazilian": {
+          "name": "Intermediário de informações",
+          "description": "Complete todos os objetivos do caderno do Donovan."
+        },
+        "czech": {
+          "name": "Informační makléř",
+          "description": "Splňte všechny cíle v zápisníku Donovana."
+        },
+        "danish": {
+          "name": "Informationsmægler",
+          "description": "Opnå alle målene i Donovans notesbog."
+        },
+        "dutch": {
+          "name": "Informatiehandelaar",
+          "description": "Voltooi alle doelstellingen uit Donovans notitieboek."
+        },
+        "english": {
+          "name": "Information Broker",
+          "description": "Complete all the objectives of Donovan's notebook."
+        },
+        "finnish": {
+          "name": "Tiedonvälittäjä",
+          "description": "Täytä kaikki Donovanin muistikirjan tavoitteet."
+        },
+        "french": {
+          "name": "Courtier en informations",
+          "description": "Accomplissez tous les objectifs du carnet de Donovan."
+        },
+        "german": {
+          "name": "Informationshändler",
+          "description": "Schließe alle Ziele in Donovans Notizbuch ab."
+        },
+        "greek": {
+          "name": "Μέσος πληροφοριών",
+          "description": "Ολοκλήρωσε όλους τους στόχους του σημειωματάριου του Donovan."
+        },
+        "hungarian": {
+          "name": "Információközvetítő",
+          "description": "Teljesítsd Donovan jegyzetfüzete összes célját."
+        },
+        "italian": {
+          "name": "Intermediario di informazioni",
+          "description": "Completa tutti gli obiettivi del quaderno di Donovan."
+        },
+        "japanese": {
+          "name": "情報ブローカー",
+          "description": "ドノバンのノートの目標をすべて達成する。"
+        },
+        "koreana": {
+          "name": "정보 브로커",
+          "description": "도노반 노트의 모든 목표를 완료하세요."
+        },
+        "norwegian": {
+          "name": "Informasjonsmegler",
+          "description": "Oppnå alle målene i Donovans notatbok."
+        },
+        "polish": {
+          "name": "Pośrednik informacyjny",
+          "description": "Wykonaj wszystkie cele z notesu Donovana."
+        },
+        "portuguese": {
+          "name": "Intermediário de informações",
+          "description": "Complete todos os objetivos do caderno do Donovan."
+        },
+        "russian": {
+          "name": "Информационный посредник",
+          "description": "Выполните все задачи из блокнота Донована."
+        },
+        "schinese": {
+          "name": "情报贩子",
+          "description": "完成多诺万笔记本中的所有目标。"
+        },
+        "spanish": {
+          "name": "Intermediario de información",
+          "description": "Completa todos los objetivos de la libreta de Donovan."
+        },
+        "swedish": {
+          "name": "Informationsmäklare",
+          "description": "Slutför alla mål i Donovans anteckningsbok."
+        },
+        "tchinese": {
+          "name": "情報販子",
+          "description": "完成多諾萬筆記本中的所有目標。"
+        },
+        "turkish": {
+          "name": "Bilgi simsarı",
+          "description": "Donovan'ın not defterindeki tüm hedefleri tamamla."
+        }
+      }
+    },
+    "TRSC_ACH_DIANA_PERFECT_SCORE": {
+      "translations": {
+        "arabic": {
+          "name": "مهندس استشاري",
+          "description": "احصل على درجة كمال في اختبار Akara حول Diana Meyes."
+        },
+        "brazilian": {
+          "name": "Engenheiro consultor",
+          "description": "Tire nota máxima no quiz da Akara sobre Diana Meyes."
+        },
+        "czech": {
+          "name": "Konzultační inženýr",
+          "description": "Získejte perfektní skóre v kvízu Akary o Dianě Meyesové."
+        },
+        "danish": {
+          "name": "Rådgivende ingeniør",
+          "description": "Få en perfekt score i Akaras quiz om Diana Meyes."
+        },
+        "dutch": {
+          "name": "Consultant engineer",
+          "description": "Haal een perfecte score op Akaras quiz over Diana Meyes."
+        },
+        "english": {
+          "name": "Consultant Engineer",
+          "description": "Got a perfect score on Akara's quiz about Diana Meyes."
+        },
+        "finnish": {
+          "name": "Konsultti-insinööri",
+          "description": "Saa täydelliset pisteet Akaran visasta Dianasta Meyesista."
+        },
+        "french": {
+          "name": "Ingénieur consultant",
+          "description": "Obtenez un score parfait au quiz d'Akara sur Diana Meyes."
+        },
+        "german": {
+          "name": "Beratender Ingenieur",
+          "description": "Erreiche eine perfekte Punktzahl in Akaras Quiz über Diana Meyes."
+        },
+        "greek": {
+          "name": "Έντεχνος μηχανικός σύμβουλος",
+          "description": "Πέτυχε τέλεια βαθμολογία στο κουίζ της Akara για τη Diana Meyes."
+        },
+        "hungarian": {
+          "name": "Konzultáns mérnök",
+          "description": "Ért el tökéletes pontszámot Akarának Dianáról Meyesről szóló kvízén."
+        },
+        "italian": {
+          "name": "Ingegnere consulente",
+          "description": "Ottieni un punteggio perfetto al quiz di Akara su Diana Meyes."
+        },
+        "japanese": {
+          "name": "コンサルタントエンジニア",
+          "description": "アカラのダイアナ・メイズに関するクイズで満点を取る。"
+        },
+        "koreana": {
+          "name": "컨설턴트 엔지니어",
+          "description": "아카라의 다이아나 메이스 퀴즈에서 만점을 받으세요."
+        },
+        "norwegian": {
+          "name": "Rådgivende ingeniør",
+          "description": "Få perfekt poengsum i Akaras quiz om Diana Meyes."
+        },
+        "polish": {
+          "name": "Inżynier konsultant",
+          "description": "Uzyskaj maksymalną liczbę punktów w quizie Akaru o Dianie Meyes."
+        },
+        "portuguese": {
+          "name": "Engenheiro consultor",
+          "description": "Obtenha uma pontuação perfeita no questionário da Akara sobre Diana Meyes."
+        },
+        "russian": {
+          "name": "Инженер-консультант",
+          "description": "Наберите максимальный балл в викторине Акры о Диане Мейс."
+        },
+        "schinese": {
+          "name": "顾问工程师",
+          "description": "在阿卡拉关于黛安娜·梅斯的问答测试中取得满分。"
+        },
+        "spanish": {
+          "name": "Ingeniero consultor",
+          "description": "Consigue una puntuación perfecta en el cuestionario de Akara sobre Diana Meyes."
+        },
+        "swedish": {
+          "name": "Konsulterande ingenjör",
+          "description": "Få perfekt poäng i Akaras quiz om Diana Meyes."
+        },
+        "tchinese": {
+          "name": "顧問工程師",
+          "description": "在阿卡拉關於黛安娜·梅斯的問答測試中取得滿分。"
+        },
+        "turkish": {
+          "name": "Danışman mühendis",
+          "description": "Akaranın Diana Meyes hakkındaki quizinden tam puan al."
+        }
+      }
+    },
+    "TRSC_ACH_NAIMA_PERFECT_SCORE": {
+      "translations": {
+        "arabic": {
+          "name": "محامٍ شركات",
+          "description": "احصل على درجة كمال في اختبار Akara حول Naima Cosse."
+        },
+        "brazilian": {
+          "name": "Advogado corporativo",
+          "description": "Tire nota máxima no quiz da Akara sobre Naima Cosse."
+        },
+        "czech": {
+          "name": "Firemní právník",
+          "description": "Získejte perfektní skóre v kvízu Akary o Naimě Cosseové."
+        },
+        "danish": {
+          "name": "Erhvervsjurist",
+          "description": "Få en perfekt score i Akaras quiz om Naima Cosse."
+        },
+        "dutch": {
+          "name": "Bedrijfsjurist",
+          "description": "Haal een perfecte score op Akaras quiz over Naima Cosse."
+        },
+        "english": {
+          "name": "Corporate Lawyer",
+          "description": "Got a perfect score on Akara's quiz about Naima Cosse."
+        },
+        "finnish": {
+          "name": "Yritysjuristi",
+          "description": "Saa täydelliset pisteet Akaran visasta Naimasta Cossesta."
+        },
+        "french": {
+          "name": "Avocat d'entreprise",
+          "description": "Obtenez un score parfait au quiz d'Akara sur Naima Cosse."
+        },
+        "german": {
+          "name": "Unternehmensanwalt",
+          "description": "Erreiche eine perfekte Punktzahl in Akaras Quiz über Naima Cosse."
+        },
+        "greek": {
+          "name": "Εταιρικός δικηγόρος",
+          "description": "Πέτυχε τέλεια βαθμολογία στο κουίζ της Akara για τη Naima Cosse."
+        },
+        "hungarian": {
+          "name": "Vállalati jogász",
+          "description": "Ért el tökéletes pontszámot Akarának Naimáról Cosséről szóló kvízén."
+        },
+        "italian": {
+          "name": "Avvocato aziendale",
+          "description": "Ottieni un punteggio perfetto al quiz di Akara su Naima Cosse."
+        },
+        "japanese": {
+          "name": "企業弁護士",
+          "description": "アカラのナイマ・コセに関するクイズで満点を取る。"
+        },
+        "koreana": {
+          "name": "기업 변호사",
+          "description": "아카라의 나이마 코세 퀴즈에서 만점을 받으세요."
+        },
+        "norwegian": {
+          "name": "Næringslivsjurist",
+          "description": "Få perfekt poengsum i Akaras quiz om Naima Cosse."
+        },
+        "polish": {
+          "name": "Prawnik korporacyjny",
+          "description": "Uzyskaj maksymalną liczbę punktów w quizie Akaru o Naimie Cosse."
+        },
+        "portuguese": {
+          "name": "Advogado corporativo",
+          "description": "Obtenha uma pontuação perfeita no questionário da Akara sobre Naima Cosse."
+        },
+        "russian": {
+          "name": "Корпоративный юрист",
+          "description": "Наберите максимальный балл в викторине Акры о Наиме Коссе."
+        },
+        "schinese": {
+          "name": "企业律师",
+          "description": "在阿卡拉关于娜依玛·科塞的问答测试中取得满分。"
+        },
+        "spanish": {
+          "name": "Abogado corporativo",
+          "description": "Consigue una puntuación perfecta en el cuestionario de Akara sobre Naima Cosse."
+        },
+        "swedish": {
+          "name": "Företagsjurist",
+          "description": "Få perfekt poäng i Akaras quiz om Naima Cosse."
+        },
+        "tchinese": {
+          "name": "企業律師",
+          "description": "在阿卡拉關於娜依瑪·科塞的問答測試中取得滿分。"
+        },
+        "turkish": {
+          "name": "Kurumsal avukat",
+          "description": "Akaranın Naima Cosse hakkındaki quizinden tam puan al."
+        }
+      }
+    },
+    "TRSC_ACH_LARISSA_PERFECT_SCORE": {
+      "translations": {
+        "arabic": {
+          "name": "مدير تسويق",
+          "description": "احصل على درجة كمال في اختبار Akara حول Larissa Robillard."
+        },
+        "brazilian": {
+          "name": "Diretor de marketing",
+          "description": "Tire nota máxima no quiz da Akara sobre Larissa Robillard."
+        },
+        "czech": {
+          "name": "Marketingový ředitel",
+          "description": "Získejte perfektní skóre v kvízu Akary o Larissě Robillardové."
+        },
+        "danish": {
+          "name": "Markedsføringsdirektør",
+          "description": "Få en perfekt score i Akaras quiz om Larissa Robillard."
+        },
+        "dutch": {
+          "name": "Marketingdirecteur",
+          "description": "Haal een perfecte score op Akaras quiz over Larissa Robillard."
+        },
+        "english": {
+          "name": "Marketing Director",
+          "description": "Got a perfect score on Akara's quiz about Larissa Robillard."
+        },
+        "finnish": {
+          "name": "Markkinointijohtaja",
+          "description": "Saa täydelliset pisteet Akaran visasta Larissasta Robillardista."
+        },
+        "french": {
+          "name": "Directeur marketing",
+          "description": "Obtenez un score parfait au quiz d'Akara sur Larissa Robillard."
+        },
+        "german": {
+          "name": "Marketingleiter",
+          "description": "Erreiche eine perfekte Punktzahl in Akaras Quiz über Larissa Robillard."
+        },
+        "greek": {
+          "name": "Διευθυντής μάρκετινγκ",
+          "description": "Πέτυχε τέλεια βαθμολογία στο κουίζ της Akara για τη Larissa Robillard."
+        },
+        "hungarian": {
+          "name": "Marketing igazgató",
+          "description": "Ért el tökéletes pontszámot Akarának Larissáról Robillardról szóló kvízén."
+        },
+        "italian": {
+          "name": "Direttore marketing",
+          "description": "Ottieni un punteggio perfetto al quiz di Akara su Larissa Robillard."
+        },
+        "japanese": {
+          "name": "マーケティングディレクター",
+          "description": "アカラのラリッサ・ロビラールに関するクイズで満点を取る。"
+        },
+        "koreana": {
+          "name": "마케팅 디렉터",
+          "description": "아카라의 라리사 로비얄르 퀴즈에서 만점을 받으세요."
+        },
+        "norwegian": {
+          "name": "Markedsføringsdirektør",
+          "description": "Få perfekt poengsum i Akaras quiz om Larissa Robillard."
+        },
+        "polish": {
+          "name": "Dyrektor marketingu",
+          "description": "Uzyskaj maksymalną liczbę punktów w quizie Akaru o Larissie Robillard."
+        },
+        "portuguese": {
+          "name": "Diretor de marketing",
+          "description": "Obtenha uma pontuação perfeita no questionário da Akara sobre Larissa Robillard."
+        },
+        "russian": {
+          "name": "Директор по маркетингу",
+          "description": "Наберите максимальный балл в викторине Акры о Лариссе Робийяр."
+        },
+        "schinese": {
+          "name": "营销总监",
+          "description": "在阿卡拉关于拉瑞莎·罗比亚尔的问答测试中取得满分。"
+        },
+        "spanish": {
+          "name": "Director de marketing",
+          "description": "Consigue una puntuación perfecta en el cuestionario de Akara sobre Larissa Robillard."
+        },
+        "swedish": {
+          "name": "Marknadschef",
+          "description": "Få perfekt poäng i Akaras quiz om Larissa Robillard."
+        },
+        "tchinese": {
+          "name": "行銷總監",
+          "description": "在阿卡拉關於拉瑞莎·羅比亞爾的問答測試中取得滿分。"
+        },
+        "turkish": {
+          "name": "Pazarlama müdürü",
+          "description": "Akaranın Larissa Robillard hakkındaki quizinden tam puan al."
+        }
+      }
+    },
+    "TRSC_ACH_IRVING_GUESSED": {
+      "translations": {
+        "arabic": {
+          "name": "شرب القُصّر",
+          "description": "خمّن عمر Irving."
+        },
+        "brazilian": {
+          "name": "Bebida por menor de idade",
+          "description": "Adivinhe a idade do Irving."
+        },
+        "czech": {
+          "name": "Pití nezletilých",
+          "description": "Uhodněte věk Irvinga."
+        },
+        "danish": {
+          "name": "Mindreårig drikkelse",
+          "description": "Gæt Irvings alder."
+        },
+        "dutch": {
+          "name": "Minderjarig drinken",
+          "description": "Raad Irvings leeftijd."
+        },
+        "english": {
+          "name": "Underage Drinking",
+          "description": "Guessed Irving's age."
+        },
+        "finnish": {
+          "name": "Alaikäisten juominen",
+          "description": "Arvaa Irvingin ikä."
+        },
+        "french": {
+          "name": "Consommation d'alcool par un mineur",
+          "description": "Devinez l'âge d'Irving."
+        },
+        "german": {
+          "name": "Minderjähriger Alkoholkonsum",
+          "description": "Errate Irvings Alter."
+        },
+        "greek": {
+          "name": "Κατανάλωση αλκοόλ από ανήλικο",
+          "description": "Μάντεψε την ηλικία του Irving."
+        },
+        "hungarian": {
+          "name": "Kiskorú alkoholfogyasztás",
+          "description": "Találd ki Irving korát."
+        },
+        "italian": {
+          "name": "Alcol minorile",
+          "description": "Indovina l'età di Irving."
+        },
+        "japanese": {
+          "name": "未成年飲酒",
+          "description": "アーヴィングの年齢を当てる。"
+        },
+        "koreana": {
+          "name": "미성년자 음주",
+          "description": "어빙의 나이를 맞추세요."
+        },
+        "norwegian": {
+          "name": "Mindreårig drikking",
+          "description": "Gjett Irvings alder."
+        },
+        "polish": {
+          "name": "Picie przez nieletnich",
+          "description": "Odgadnij wiek Irvinga."
+        },
+        "portuguese": {
+          "name": "Consumo de álcool por menores",
+          "description": "Adivinhe a idade do Irving."
+        },
+        "russian": {
+          "name": "Несовершеннолетнее пьянство",
+          "description": "Угадайте возраст Ирвинга."
+        },
+        "schinese": {
+          "name": "未成年饮酒",
+          "description": "猜对了欧文的年龄。"
+        },
+        "spanish": {
+          "name": "Consumo de alcohol por menores",
+          "description": "Adivina la edad de Irving."
+        },
+        "swedish": {
+          "name": "Mindreårig dryckande",
+          "description": "Gissa Irvings ålder."
+        },
+        "tchinese": {
+          "name": "未成年飲酒",
+          "description": "猜對了歐文的年齡。"
+        },
+        "turkish": {
+          "name": "Reşit olmayan içki içme",
+          "description": "Irving'in yaşını tahmin et."
+        }
+      }
+    },
+    "TRSC_ACH_RUSSIAN_WON": {
+      "translations": {
+        "arabic": {
+          "name": "أحضرت كوكتيلًا إلى معركة بالبنادق",
+          "description": "افز في لعبة الروليت الروسية."
+        },
+        "brazilian": {
+          "name": "Levou um coquetel para um tiroteio",
+          "description": "Vença na roleta russa."
+        },
+        "czech": {
+          "name": "Přinesl koktejl na přestřelku",
+          "description": "Vyhrajte v ruské ruletě."
+        },
+        "danish": {
+          "name": "Bragte en cocktail til en skudveksling",
+          "description": "Vind spillet russisk roulette."
+        },
+        "dutch": {
+          "name": "Een cocktail meegenomen naar een schietpartij",
+          "description": "Win het spelletje Russisch roulette."
+        },
+        "english": {
+          "name": "Brought a cocktail to a gun fight",
+          "description": "Win the game of Russian Roulette."
+        },
+        "finnish": {
+          "name": "Toi drinkin ampumapeliin",
+          "description": "Voita venäläinen ruletti."
+        },
+        "french": {
+          "name": "Amené un cocktail à une fusillade",
+          "description": "Gagnez la partie de roulette russe."
+        },
+        "german": {
+          "name": "Einen Cocktail zu einer Schießerei mitgebracht",
+          "description": "Gewinne das Spiel Russisches Roulette."
+        },
+        "greek": {
+          "name": "Έφερε κοκτέιλ σε πυροβολισμό",
+          "description": "Κέρδισε το παιχνίδι της ρωσικής ρουλέτας."
+        },
+        "hungarian": {
+          "name": "Koktélhoz hozta a lövöldözést",
+          "description": "Nyerd meg az orosz rulett játékot."
+        },
+        "italian": {
+          "name": "Portato un cocktail a una sparatoria",
+          "description": "Vinci alla roulette russa."
+        },
+        "japanese": {
+          "name": "銃撃戦にカクテルを持っていった",
+          "description": "ロシアンルーレットに勝つ。"
+        },
+        "koreana": {
+          "name": "총격전에 칵테일을 들고 간",
+          "description": "러시안 룰렛 게임에서 이기세요."
+        },
+        "norwegian": {
+          "name": "Brakte en cocktail til en skytterkamp",
+          "description": "Vinn spillet russisk roulette."
+        },
+        "polish": {
+          "name": "Przyniósł koktajl na strzelaninę",
+          "description": "Wygraj w rosyjskiej ruletce."
+        },
+        "portuguese": {
+          "name": "Levou um cocktail para um tiroteio",
+          "description": "Ganhe o jogo de roleta russa."
+        },
+        "russian": {
+          "name": "Пришёл на перестрелку с коктейлем",
+          "description": "Выиграйте в русскую рулетку."
+        },
+        "schinese": {
+          "name": "带着鸡尾酒赴枪战",
+          "description": "赢得俄罗斯轮盘赌。"
+        },
+        "spanish": {
+          "name": "Llevó un cóctel a un tiroteo",
+          "description": "Gana la partida de ruleta rusa."
+        },
+        "swedish": {
+          "name": "Bytte en cocktail till en skottväxling",
+          "description": "Vinn spelet rysk roulette."
+        },
+        "tchinese": {
+          "name": "帶著雞尾酒赴槍戰",
+          "description": "贏得俄羅斯輪盤賭。"
+        },
+        "turkish": {
+          "name": "Silahlı kavgaya kokteyl getirdi",
+          "description": "Rus ruleti oyununu kazan."
+        }
+      }
+    },
+    "TRSC_ACH_CHILL_PULSE": {
+      "translations": {
+        "arabic": {
+          "name": "غسل دماغ",
+          "description": "اجعل Johanna تهدأ باستخدام نصوص مضادة للاكتئاب."
+        },
+        "brazilian": {
+          "name": "Lavagem cerebral",
+          "description": "Deixe a Johanna tranquila com roteiros antidepressivos."
+        },
+        "czech": {
+          "name": "Vymývání mozků",
+          "description": "Uklidněte Johannu pomocí antidepresivních skriptů."
+        },
+        "danish": {
+          "name": "Hjernevask",
+          "description": "Få Johanna til at slappe af med antidepressive scripts."
+        },
+        "dutch": {
+          "name": "Hersenspoeling",
+          "description": "Breng Johanna tot rust met antidepressiva-scripts."
+        },
+        "english": {
+          "name": "Brainwashing",
+          "description": "Made Johanna chill with anti-depressant scripts."
+        },
+        "finnish": {
+          "name": "Aivopesu",
+          "description": "Rauhoita Johanna masennuslääkeskripteillä."
+        },
+        "french": {
+          "name": "Lavage de cerveau",
+          "description": "Apaisez Johanna grâce à des scripts antidépresseurs."
+        },
+        "german": {
+          "name": "Gehirnwäsche",
+          "description": "Bringe Johanna mit Antidepressiva-Skripten zur Ruhe."
+        },
+        "greek": {
+          "name": "Πλυγκέ μυαλό",
+          "description": "Κάλεσε τη Johanna να χαλαρώσει με σενάρια αντικαταθλιπτικών."
+        },
+        "hungarian": {
+          "name": "Agymosás",
+          "description": "Nyugtasd meg Johannát antidepresszáns szkriptekkel."
+        },
+        "italian": {
+          "name": "Lavaggio del cervello",
+          "description": "Rilassa Johanna con delle sceneggiature antidepressive."
+        },
+        "japanese": {
+          "name": "洗脳",
+          "description": "抗うつ薬スクリプトでヨハンナを落ち着かせる。"
+        },
+        "koreana": {
+          "name": "세뇌",
+          "description": "항우울제 스크립트로 요한나를 진정시키세요."
+        },
+        "norwegian": {
+          "name": "Hjernevask",
+          "description": "Få Johanna til å roe seg med antidepressive skript."
+        },
+        "polish": {
+          "name": "Pranie mózgu",
+          "description": "Uspokój Johannę za pomocą skryptów antydepresyjnych."
+        },
+        "portuguese": {
+          "name": "Lavagem cerebral",
+          "description": "Faça a Johanna relaxar com roteiros antidepressivos."
+        },
+        "russian": {
+          "name": "Промывка мозгов",
+          "description": "Успокойте Йоханну с помощью скриптов антидепрессантов."
+        },
+        "schinese": {
+          "name": "洗脑",
+          "description": "用抗抑郁脚本让约翰娜冷静下来。"
+        },
+        "spanish": {
+          "name": "Lavado de cerebro",
+          "description": "Haz que Johanna se relaje con guiones antidepresivos."
+        },
+        "swedish": {
+          "name": "Hjärntvätt",
+          "description": "Få Johanna att lugna sig med antidepressiva skript."
+        },
+        "tchinese": {
+          "name": "洗腦",
+          "description": "用抗抑鬱腳本讓約翰娜冷靜下來。"
+        },
+        "turkish": {
+          "name": "Beyin yıkama",
+          "description": "Antidepresan betikleriyle Johanna'yı sakinleştir."
+        }
+      }
+    },
+    "TRSC_ACH_ARIADNE_KNOWLEDGE": {
+      "translations": {
+        "arabic": {
+          "name": "وريث رقمي",
+          "description": "شارك معرفتك بغرسات PROXYMA مع Johanna."
+        },
+        "brazilian": {
+          "name": "Herdeiro digital",
+          "description": "Compartilhe seu conhecimento sobre os implantes PROXYMA com a Johanna."
+        },
+        "czech": {
+          "name": "Digitální dědic",
+          "description": "Sdílejte své znalosti o implantátech PROXYMA s Johannou."
+        },
+        "danish": {
+          "name": "Digital arving",
+          "description": "Del din viden om PROXYMA-implantater med Johanna."
+        },
+        "dutch": {
+          "name": "Digitale erfgenaam",
+          "description": "Deel je kennis over PROXYMA-implantaten met Johanna."
+        },
+        "english": {
+          "name": "Digital Heir",
+          "description": "Share your knowledge on PROXYMA implants with Johanna."
+        },
+        "finnish": {
+          "name": "Digitaalinen perillinen",
+          "description": "Jaa tietosi PROXYMA-implanteista Johannan kanssa."
+        },
+        "french": {
+          "name": "Héritier numérique",
+          "description": "Partagez vos connaissances sur les implants PROXYMA avec Johanna."
+        },
+        "german": {
+          "name": "Digitaler Erbe",
+          "description": "Teile dein Wissen über PROXYMA-Implantate mit Johanna."
+        },
+        "greek": {
+          "name": "Ψηφιακός κληρονόμος",
+          "description": "Μοίρασε τις γνώσεις σου για τα εμφυτεύματα PROXYMA με τη Johanna."
+        },
+        "hungarian": {
+          "name": "Digitális örökös",
+          "description": "Oszd meg PROXYMA implantátumokkal kapcsolatos ismereteidet Johannával."
+        },
+        "italian": {
+          "name": "Erede digitale",
+          "description": "Condividi le tue conoscenze sugli impianti PROXYMA con Johanna."
+        },
+        "japanese": {
+          "name": "デジタルの後継者",
+          "description": "PROXYMAインプラントに関する知識をヨハンナと共有する。"
+        },
+        "koreana": {
+          "name": "디지털 후계자",
+          "description": "PROXYMA 임플란트에 관한 지식을 요한나와 공유하세요."
+        },
+        "norwegian": {
+          "name": "Digital arving",
+          "description": "Del kunnskapen din om PROXYMA-implantater med Johanna."
+        },
+        "polish": {
+          "name": "Cyfrowy spadkobierca",
+          "description": "Podziel się wiedzą o implantatach PROXYMA z Johanną."
+        },
+        "portuguese": {
+          "name": "Herdeiro digital",
+          "description": "Partilhe o seu conhecimento sobre os implantes PROXYMA com a Johanna."
+        },
+        "russian": {
+          "name": "Цифровой наследник",
+          "description": "Поделитесь своими знаниями об имплантах PROXYMA с Йоханной."
+        },
+        "schinese": {
+          "name": "数字继承者",
+          "description": "与约翰娜分享你关于 PROXYMA 植入体的知识。"
+        },
+        "spanish": {
+          "name": "Heredero digital",
+          "description": "Comparte tu conocimiento sobre los implantes PROXYMA con Johanna."
+        },
+        "swedish": {
+          "name": "Digital arvtagare",
+          "description": "Dela din kunskap om PROXYMA-implantat med Johanna."
+        },
+        "tchinese": {
+          "name": "數字繼承者",
+          "description": "與約翰娜分享你關於 PROXYMA 植入體的知識。"
+        },
+        "turkish": {
+          "name": "Dijital mirasçı",
+          "description": "PROXYMA implantları hakkındaki bilgini Johanna ile paylaş."
+        }
+      }
+    },
+    "TRSC_ACH_PLAYER_MACHINA": {
+      "translations": {
+        "arabic": {
+          "name": "لاعب من الآلة",
+          "description": "اتصل بالدكتور Edgar Coldstream عبر ثلاثة أشخاص مختلفين."
+        },
+        "brazilian": {
+          "name": "Jogador ex machina",
+          "description": "Contate o Dr. Edgar Coldstream através de três pessoas diferentes."
+        },
+        "czech": {
+          "name": "Hráč ex machina",
+          "description": "Kontaktujte Dr. Edgara Coldstreama prostřednictvím tří různých osob."
+        },
+        "danish": {
+          "name": "Spiller ex machina",
+          "description": "Kontakt Dr. Edgar Coldstream gennem tre forskellige personer."
+        },
+        "dutch": {
+          "name": "Speler ex machina",
+          "description": "Neem contact op met Dr. Edgar Coldstream via drie verschillende personen."
+        },
+        "english": {
+          "name": "Player Ex Machina",
+          "description": "Contact Dr. Edgar Coldstream through three different people."
+        },
+        "finnish": {
+          "name": "Pelaaja ex machina",
+          "description": "Ota yhteyttä tohtori Edgar Coldstreamiin kolmen eri henkilön kautta."
+        },
+        "french": {
+          "name": "Joueur ex machina",
+          "description": "Contactez le Dr. Edgar Coldstream via trois personnes différentes."
+        },
+        "german": {
+          "name": "Spieler aus der Maschine",
+          "description": "Kontaktiere Dr. Edgar Coldstream durch drei verschiedene Personen."
+        },
+        "greek": {
+          "name": "Παίκτης ex machina",
+          "description": "Επικοινώνησε με τον Δρ. Edgar Coldstream μέσω τριών διαφορετικών ανθρώπων."
+        },
+        "hungarian": {
+          "name": "Játékos ex machina",
+          "description": "Lépj kapcsolatba Dr. Edgar Coldstreammel három különböző személyen keresztül."
+        },
+        "italian": {
+          "name": "Giocatore ex machina",
+          "description": "Contatta il Dr. Edgar Coldstream tramite tre persone diverse."
+        },
+        "japanese": {
+          "name": "プレイヤー・エクス・マキナ",
+          "description": "3人の異なる人物を通じてエドガー・コールドストリーム博士に連絡する。"
+        },
+        "koreana": {
+          "name": "플레이어 엑스 마키나",
+          "description": "세 명의 다른 사람을 통해 에드거 콜드스트림 박사에게 연락하세요."
+        },
+        "norwegian": {
+          "name": "Spiller ex machina",
+          "description": "Kontakt Dr. Edgar Coldstream gjennom tre forskjellige personer."
+        },
+        "polish": {
+          "name": "Gracz ex machina",
+          "description": "Skontaktuj się z dr. Edgarem Coldstreamem przez trzy różne osoby."
+        },
+        "portuguese": {
+          "name": "Jogador ex machina",
+          "description": "Contacte o Dr. Edgar Coldstream através de três pessoas diferentes."
+        },
+        "russian": {
+          "name": "Игрок из машины",
+          "description": "Свяжитесь с доктором Эдгаром Колдстримом через трёх разных людей."
+        },
+        "schinese": {
+          "name": "机械降神玩家",
+          "description": "通过三个不同的人联系到埃德加·寇德斯特姆博士。"
+        },
+        "spanish": {
+          "name": "Jugador ex machina",
+          "description": "Contacta al Dr. Edgar Coldstream a través de tres personas distintas."
+        },
+        "swedish": {
+          "name": "Spelare ex machina",
+          "description": "Kontakta Dr. Edgar Coldstream genom tre olika personer."
+        },
+        "tchinese": {
+          "name": "機械降神玩家",
+          "description": "透過三個不同的人聯繫到埃德加·寇德斯特姆博士。"
+        },
+        "turkish": {
+          "name": "Oyuncu ex machina",
+          "description": "Dr. Edgar Coldstream ile üç farklı kişi aracılığıyla iletişime geç."
+        }
+      }
+    },
+    "TRSC_ACH_SPILLAGE": {
+      "translations": {
+        "arabic": {
+          "name": "نومين",
+          "description": "قدّم كوكتيلًا دون أن تسقط قطرة واحدة."
+        },
+        "brazilian": {
+          "name": "Numen",
+          "description": "Sirva um coquetel sem derramar uma única gota."
+        },
+        "czech": {
+          "name": "Numen",
+          "description": "Podávejte koktejl, aniž byste rozlili jedinou kapku."
+        },
+        "danish": {
+          "name": "Numen",
+          "description": "Server en cocktail uden at spilde en eneste dråbe."
+        },
+        "dutch": {
+          "name": "Numen",
+          "description": "Serveer een cocktail zonder een druppel te morsen."
+        },
+        "english": {
+          "name": "Numen",
+          "description": "Serve a cocktail without spilling a single drop."
+        },
+        "finnish": {
+          "name": "Numen",
+          "description": "Tarjoile cocktail ei kaada yhtään pisaraa."
+        },
+        "french": {
+          "name": "Numen",
+          "description": "Servez un cocktail sans en renverser une goutte."
+        },
+        "german": {
+          "name": "Numen",
+          "description": "Serviere einen Cocktail, ohne einen Tropfen zu verschütten."
+        },
+        "greek": {
+          "name": "Νούμεν",
+          "description": "Σέρβιρε ένα κοκτέιλ χωρίς να χύσεις ούτε μία σταγόνα."
+        },
+        "hungarian": {
+          "name": "Numen",
+          "description": "Írjál fel egy koktélélt anélkül, hogy egyetlen cseppet is önteszél ki."
+        },
+        "italian": {
+          "name": "Numen",
+          "description": "Servi un cocktail senza versare una sola goccia."
+        },
+        "japanese": {
+          "name": "ヌーメン",
+          "description": "一滴もこぼさずにカクテルを作る。"
+        },
+        "koreana": {
+          "name": "누멘",
+          "description": "한 방울도 흘리지 않고 칵테일을 내놓으세요."
+        },
+        "norwegian": {
+          "name": "Numen",
+          "description": "Server en cocktail uten å søle en eneste dråpe."
+        },
+        "polish": {
+          "name": "Numen",
+          "description": "Podaj koktajl, nie rozlewając ani kropli."
+        },
+        "portuguese": {
+          "name": "Numen",
+          "description": "Sirva um cocktail sem derramar uma única gota."
+        },
+        "russian": {
+          "name": "Нумен",
+          "description": "Подайте коктейль, не пролив ни капли."
+        },
+        "schinese": {
+          "name": "守护神",
+          "description": "调鸡尾酒时一滴不洒。"
+        },
+        "spanish": {
+          "name": "Numen",
+          "description": "Sirve un cóctel sin derramar ni una gota."
+        },
+        "swedish": {
+          "name": "Numen",
+          "description": "Servera en cocktail utan att spillra en enda droppe."
+        },
+        "tchinese": {
+          "name": "守護神",
+          "description": "調雞尾酒時一滴不灑。"
+        },
+        "turkish": {
+          "name": "Numen",
+          "description": "Tek bir damla bile dökmeden kokteyl servis et."
+        }
+      }
+    },
+    "TRSC_ACH_HONEY_POT": {
+      "translations": {
+        "arabic": {
+          "name": "وعاء عسل",
+          "description": "فعّل آلية تدمير Edgar الذاتي."
+        },
+        "brazilian": {
+          "name": "Pote de mel",
+          "description": "Acione o mecanismo de autodestruição do Edgar."
+        },
+        "czech": {
+          "name": "Medový hrnec",
+          "description": "Spusťte Edgarův mechanismus sebezničení."
+        },
+        "danish": {
+          "name": "Honningpotte",
+          "description": "Udløs Edgars selvødelæggelsesmekanisme."
+        },
+        "dutch": {
+          "name": "Honingpot",
+          "description": "Activeer Edgars zelfvernietigingsmechanisme."
+        },
+        "english": {
+          "name": "Honey pot",
+          "description": "Triggered Edgar's self-destruction mechanism."
+        },
+        "finnish": {
+          "name": "Hunajapata",
+          "description": "Aktivoi Edgarin itsetuhoitusmekanismi."
+        },
+        "french": {
+          "name": "Pot de miel",
+          "description": "Déclenchez le mécanisme d'autodestruction d'Edgar."
+        },
+        "german": {
+          "name": "Honigtopf",
+          "description": "Löse Edgars Selbstzerstörungsmechanismus aus."
+        },
+        "greek": {
+          "name": "Κονκάρι μέλιτος",
+          "description": "Ενεργοποίησε τον μηχανισμό αυτοκαταστροφής του Edgar."
+        },
+        "hungarian": {
+          "name": "Mézecső",
+          "description": "Indítsd el Edgar önromlási mechanizmusát."
+        },
+        "italian": {
+          "name": "Vaso di miele",
+          "description": "Attiva il meccanismo di autodistruzione di Edgar."
+        },
+        "japanese": {
+          "name": "ハニーポット",
+          "description": "エドガーの自壊機構を作動させる。"
+        },
+        "koreana": {
+          "name": "허니팟",
+          "description": "에드거의 자폭 기작을 작동시키세요."
+        },
+        "norwegian": {
+          "name": "Honningpotte",
+          "description": "Utløs Edgars selvutslittelsesmekanisme."
+        },
+        "polish": {
+          "name": "Miodownik",
+          "description": "Wyzwól mechanizm samozniszczenia Edgara."
+        },
+        "portuguese": {
+          "name": "Pote de mel",
+          "description": "Ative o mecanismo de autodestruição do Edgar."
+        },
+        "russian": {
+          "name": "Медовый горшок",
+          "description": "Запустите механизм самоуничтожения Эдгара."
+        },
+        "schinese": {
+          "name": "蜜罐",
+          "description": "触发了埃德加的自毁机制。"
+        },
+        "spanish": {
+          "name": "Olla de miel",
+          "description": "Activa el mecanismo de autodestrucción de Edgar."
+        },
+        "swedish": {
+          "name": "Honungskruka",
+          "description": "Utlös Edgars självförstöringsmekanism."
+        },
+        "tchinese": {
+          "name": "蜜罐",
+          "description": "觸發了埃德加的自毀機制。"
+        },
+        "turkish": {
+          "name": "Bal çukuru",
+          "description": "Edgar'ın kendini yok etme mekanizmasını tetikle."
+        }
+      }
+    },
+    "TRSC_ACH_SKIP_PROFILING": {
+      "translations": {
+        "arabic": {
+          "name": "قمت بواجبي",
+          "description": "أكمل ملف Radhika فورًا بفضل معلومات Donovan."
+        },
+        "brazilian": {
+          "name": "Fiz o dever de casa",
+          "description": "Conclua instantaneamente o perfilamento da Radhika graças às informações do Donovan."
+        },
+        "czech": {
+          "name": "Udělal jsem si domácí úkoly",
+          "description": "Okamžitě dokončete profilování Radhiky díky informacím Donovana."
+        },
+        "danish": {
+          "name": "Gjorde min lektie",
+          "description": "Fuldfør Radhikas profilering med det samme takket være Donovans oplysninger."
+        },
+        "dutch": {
+          "name": "Mijn huiswerk gedaan",
+          "description": "Voltooi Radhikas profilering direct dankzij Donovans informatie."
+        },
+        "english": {
+          "name": "Did my homework",
+          "description": "Complete Radhika's profiling instantly because of Donovan's intel."
+        },
+        "finnish": {
+          "name": "Tein kotiläksyt",
+          "description": "Viimeistele Radhikan profilointi heti Donovanin tietojen ansiosta."
+        },
+        "french": {
+          "name": "J'ai fait mes devoirs",
+          "description": "Complétez instantanément le profilage de Radhika grâce aux informations de Donovan."
+        },
+        "german": {
+          "name": "Hausaufgaben gemacht",
+          "description": "Schließe Radhikas Profilierung dank Donovans Informationen sofort ab."
+        },
+        "greek": {
+          "name": "Έκανα την εργασία μου",
+          "description": "Ολοκλήρωσε αμέσως το προφίλ της Radhika χά στις πληροφορίες του Donovan."
+        },
+        "hungarian": {
+          "name": "Megcsináltam a leckémet",
+          "description": "Azonnal teljesítsd Radhika profilozását Donovan információinak köszönhetően."
+        },
+        "italian": {
+          "name": "Ho fatto i compiti",
+          "description": "Completa istantaneamente il profiling di Radhika grazie alle informazioni di Donovan."
+        },
+        "japanese": {
+          "name": "下調べは済んだ",
+          "description": "ドノバンの情報により、ラディカのプロファイリングを即座に完了する。"
+        },
+        "koreana": {
+          "name": "숙제를 다 했다",
+          "description": "도노반의 정보로 라디카의 프로파일링을 즉시 완료하세요."
+        },
+        "norwegian": {
+          "name": "Gjorde leksene mine",
+          "description": "Fullfør Radhikas profilering umiddelbart takket være Donovans informasjon."
+        },
+        "polish": {
+          "name": "Odrobiłem pracę domową",
+          "description": "Natychmiast ukończ profilowanie Radhiki dzięki informacjom Donovana."
+        },
+        "portuguese": {
+          "name": "Fiz o meu trabalho de casa",
+          "description": "Complete instantaneamente o perfilamento da Radhika graças às informações do Donovan."
+        },
+        "russian": {
+          "name": "Выполнил домашнее задание",
+          "description": "Мгновенно завершите профилирование Радхики благодаря информации Донована."
+        },
+        "schinese": {
+          "name": "做足功课",
+          "description": "凭借多诺万的情报瞬间完成拉迪卡的画像。"
+        },
+        "spanish": {
+          "name": "Hice los deberes",
+          "description": "Completa al instante el perfilado de Radhika gracias a la información de Donovan."
+        },
+        "swedish": {
+          "name": "Gjorde mina läxor",
+          "description": "Slutför Radhikas profilering direkt tack vare Donovans information."
+        },
+        "tchinese": {
+          "name": "做足功課",
+          "description": "憑藉多諾萬的情報瞬間完成拉迪卡的畫像。"
+        },
+        "turkish": {
+          "name": "Ödevimi yaptım",
+          "description": "Donovan'ın bilgileri sayesinde Radhika'nın profilini anında tamamla."
+        }
+      }
+    },
+    "TRSC_ACH_ARIADNE_DETERMINATION": {
+      "translations": {
+        "arabic": {
+          "name": "لن أمشي وحيدًا أبدًا",
+          "description": "استعدت هدوءك بفضل Ariadne."
+        },
+        "brazilian": {
+          "name": "Nunca caminharei sozinho",
+          "description": "Recupere a compostura graças à Ariadne."
+        },
+        "czech": {
+          "name": "Nikdy nepůjdu sám",
+          "description": "Získejte zpět svou vyváženost díky Ariadně."
+        },
+        "danish": {
+          "name": "Jeg vil aldrig gå alene",
+          "description": "Genvind din fattning takket være Ariadne."
+        },
+        "dutch": {
+          "name": "Ik zal nooit alleen lopen",
+          "description": "Krijg je rust terug dankzij Ariadne."
+        },
+        "english": {
+          "name": "I'll never walk alone",
+          "description": "Recovered your composure thanks to Ariadne."
+        },
+        "finnish": {
+          "name": "En koskaan käy yksin",
+          "description": "Saa rauhoittumisesi takaisin Ariadnen ansiosta."
+        },
+        "french": {
+          "name": "Je ne marcherai jamais seul",
+          "description": "Récupérez votre sang-froid grâce à Ariadne."
+        },
+        "german": {
+          "name": "Ich werde nie allein gehen",
+          "description": "Gewinne deine Fassung dank Ariadne zurück."
+        },
+        "greek": {
+          "name": "Δεν θα περπατήσω ποτέ μόνος",
+          "description": "Ανάκτησε τη συγκράτηση σου χάρη στην Ariadne."
+        },
+        "hungarian": {
+          "name": "Soha nem megyek egyedül",
+          "description": "Nyere vissza magabiztosságodat Ariadne köszönhetően."
+        },
+        "italian": {
+          "name": "Non camminerò mai solo",
+          "description": "Recupera la compostezza grazie ad Ariadne."
+        },
+        "japanese": {
+          "name": "一人で歩くことは決してない",
+          "description": "アリアドネのおかげで冷静さを取り戻す。"
+        },
+        "koreana": {
+          "name": "나는 절대 혼자 걷지 않아",
+          "description": "아리아드네 덕분에 침착함을 되찾으세요."
+        },
+        "norwegian": {
+          "name": "Jeg vil aldri gå alene",
+          "description": "Gjenvinn fattningen din takket være Ariadne."
+        },
+        "polish": {
+          "name": "Nigdy nie będę szedł sam",
+          "description": "Odzyskaj spokój dzięki Ariadnie."
+        },
+        "portuguese": {
+          "name": "Nunca caminharei sozinho",
+          "description": "Recupere a compostura graças à Ariadne."
+        },
+        "russian": {
+          "name": "Я никогда не буду идти один",
+          "description": "Восстановите самообладание благодаря Ариадне."
+        },
+        "schinese": {
+          "name": "我永不独行",
+          "description": "多亏阿里阿德涅，你恢复了镇定。"
+        },
+        "spanish": {
+          "name": "Nunca caminaré solo",
+          "description": "Recupera la compostura gracias a Ariadne."
+        },
+        "swedish": {
+          "name": "Jag kommer aldrig att gå ensam",
+          "description": "Återfå din fattning tack vare Ariadne."
+        },
+        "tchinese": {
+          "name": "我永不獨行",
+          "description": "多虧阿里阿德涅，你恢復了鎮定。"
+        },
+        "turkish": {
+          "name": "Asla yalnız yürümeyeceğim",
+          "description": "Ariadne sayesinde sakinliğini geri kazan."
+        }
+      }
+    },
+    "TRSC_ACH_ALL_VOICES": {
+      "translations": {
+        "arabic": {
+          "name": "ممثل صوتي رقمي",
+          "description": "احصل على 7 أصوات لجهاز VOMOD."
+        },
+        "brazilian": {
+          "name": "Ventríloquo digital",
+          "description": "Consiga 7 vozes para o VOMOD."
+        },
+        "czech": {
+          "name": "Digitální břišní mluvčí",
+          "description": "Získejte 7 hlasů pro VOMOD."
+        },
+        "danish": {
+          "name": "Digital mavepræst",
+          "description": "Få 7 stemmer til VOMOD."
+        },
+        "dutch": {
+          "name": "Digitale buikspreker",
+          "description": "Krijg 7 stemmen voor de VOMOD."
+        },
+        "english": {
+          "name": "Digital Ventriloquist",
+          "description": "Get 7 voices for the VOMOD."
+        },
+        "finnish": {
+          "name": "Digitaalinen vatsapuhettäjä",
+          "description": "Saa 7 ääntä VOMOD:lle."
+        },
+        "french": {
+          "name": "Ventriloque numérique",
+          "description": "Obtenez 7 voix pour le VOMOD."
+        },
+        "german": {
+          "name": "Digitaler Bauchredner",
+          "description": "Hole 7 Stimmen für das VOMOD."
+        },
+        "greek": {
+          "name": "Ψηφιακός εγκοιλιάρχος",
+          "description": "Πάρε 7 φωνές για το VOMOD."
+        },
+        "hungarian": {
+          "name": "Digitális hasbeszélő",
+          "description": "Szerezz 7 hangot a VOMOD-hoz."
+        },
+        "italian": {
+          "name": "Ventriloquo digitale",
+          "description": "Ottieni 7 voci per il VOMOD."
+        },
+        "japanese": {
+          "name": "デジタル腹話術師",
+          "description": "VOMODの声を7つ集める。"
+        },
+        "koreana": {
+          "name": "디지털 복화술사",
+          "description": "VOMOD의 목소리를 7가지 모으세요."
+        },
+        "norwegian": {
+          "name": "Digital mavepuster",
+          "description": "Få 7 stemmer til VOMOD."
+        },
+        "polish": {
+          "name": "Cyfrowy brzuchomówca",
+          "description": "Zdobądź 7 głosów dla VOMOD."
+        },
+        "portuguese": {
+          "name": "Ventríloquo digital",
+          "description": "Obtenha 7 vozes para o VOMOD."
+        },
+        "russian": {
+          "name": "Цифровой вентрилоук",
+          "description": "Получите 7 голосов для VOMOD."
+        },
+        "schinese": {
+          "name": "数字腹语师",
+          "description": "为 VOMOD 收集 7 种声音。"
+        },
+        "spanish": {
+          "name": "Ventrílocuo digital",
+          "description": "Consigue 7 voces para el VOMOD."
+        },
+        "swedish": {
+          "name": "Digital buktalare",
+          "description": "Få 7 röster till VOMOD."
+        },
+        "tchinese": {
+          "name": "數字腹語師",
+          "description": "為 VOMOD 收集 7 種聲音。"
+        },
+        "turkish": {
+          "name": "Dijital karın sesi sanatçısı",
+          "description": "VOMOD için 7 ses elde et."
+        }
+      }
+    },
+    "TRSC_ACH_GAME_COMPLETE": {
+      "translations": {
+        "arabic": {
+          "name": "The Red Strings Club",
+          "description": "أكمل اللعبة."
+        },
+        "brazilian": {
+          "name": "The Red Strings Club",
+          "description": "Zere o jogo."
+        },
+        "czech": {
+          "name": "The Red Strings Club",
+          "description": "Dokončete hru."
+        },
+        "danish": {
+          "name": "The Red Strings Club",
+          "description": "Gennemfør spillet."
+        },
+        "dutch": {
+          "name": "The Red Strings Club",
+          "description": "Voltooi het spel."
+        },
+        "english": {
+          "name": "The Red Strings Club",
+          "description": "Complete the game."
+        },
+        "finnish": {
+          "name": "The Red Strings Club",
+          "description": "Viimeistele peli."
+        },
+        "french": {
+          "name": "The Red Strings Club",
+          "description": "Terminez le jeu."
+        },
+        "german": {
+          "name": "The Red Strings Club",
+          "description": "Schließe das Spiel ab."
+        },
+        "greek": {
+          "name": "The Red Strings Club",
+          "description": "Ολοκλήρωσε το παιχνίδι."
+        },
+        "hungarian": {
+          "name": "The Red Strings Club",
+          "description": "Fejezd be a játékot."
+        },
+        "italian": {
+          "name": "The Red Strings Club",
+          "description": "Completa il gioco."
+        },
+        "japanese": {
+          "name": "レッド・ストリングス・クラブ",
+          "description": "ゲームをクリアする。"
+        },
+        "koreana": {
+          "name": "레드 스트링스 클럽",
+          "description": "게임을 완료하세요."
+        },
+        "norwegian": {
+          "name": "The Red Strings Club",
+          "description": "Fullfør spillet."
+        },
+        "polish": {
+          "name": "The Red Strings Club",
+          "description": "Ukończ grę."
+        },
+        "portuguese": {
+          "name": "The Red Strings Club",
+          "description": "Complete o jogo."
+        },
+        "russian": {
+          "name": "Красные нити клуба",
+          "description": "Пройдите игру."
+        },
+        "schinese": {
+          "name": "红弦俱乐部",
+          "description": "通关游戏。"
+        },
+        "spanish": {
+          "name": "The Red Strings Club",
+          "description": "Completa el juego."
+        },
+        "swedish": {
+          "name": "The Red Strings Club",
+          "description": "Slutför spelet."
+        },
+        "tchinese": {
+          "name": "紅弦俱樂部",
+          "description": "通關遊戲。"
+        },
+        "turkish": {
+          "name": "The Red Strings Club",
+          "description": "Oyunu tamamla."
+        }
+      }
+    },
+    "TRSC_ACH_THE_SECRET": {
+      "translations": {
+        "arabic": {
+          "name": "نظام الإدخال/الإخراج الأساسي",
+          "description": "انفذ إلى شبكة الفوضى السرية."
+        },
+        "brazilian": {
+          "name": "Sistema básico de entrada/saída",
+          "description": "Acesse a Web secreta do Caos."
+        },
+        "czech": {
+          "name": "Základní vstupně-výstupní systém",
+          "description": "Získejte přístup k tajnému Webu Chaosu."
+        },
+        "danish": {
+          "name": "Basal ind-/outputsystem",
+          "description": "Få adgang til det hemmelige Web of Chaos."
+        },
+        "dutch": {
+          "name": "Basisinvoer-/uitvoersysteem",
+          "description": "Krijg toegang tot het geheime Web van Chaos."
+        },
+        "english": {
+          "name": "Basic Input/Output System",
+          "description": "Access the secret Web of Chaos."
+        },
+        "finnish": {
+          "name": "Perus syöte/tuloste -järjestelmä",
+          "description": "Pääsy salaiseen Chaosin verkkoon."
+        },
+        "french": {
+          "name": "Système basique d'entrée/sortie",
+          "description": "Accédez au Web secret du Chaos."
+        },
+        "german": {
+          "name": "Standard-Eingabe-/Ausgabesystem",
+          "description": "Greife auf das geheime Web des Chaos zu."
+        },
+        "greek": {
+          "name": "Βασικό σύστημα εισόδου/εξόδου",
+          "description": "Πρόσβασε στο μυστικό Web of Chaos."
+        },
+        "hungarian": {
+          "name": "Alapvető bemeneti/kimeneti rendszer",
+          "description": "Hozzáférj a titkos Kaosz webhez."
+        },
+        "italian": {
+          "name": "Sistema base di ingresso/uscita",
+          "description": "Accedi alla Web segreta del Caos."
+        },
+        "japanese": {
+          "name": "基本入出力システム",
+          "description": "秘密のカオスのウェブにアクセスする。"
+        },
+        "koreana": {
+          "name": "기본 입출력 시스템",
+          "description": "비밀의 카오스 웹에 접근하세요."
+        },
+        "norwegian": {
+          "name": "Grunnleggende inngangs-/utgangssystem",
+          "description": "Få tilgang til det hemmelige nettet kaos."
+        },
+        "polish": {
+          "name": "Podstawowy system wejścia-wyjścia",
+          "description": "Uzyskaj dostęp do tajemniczej Sieci Chaosu."
+        },
+        "portuguese": {
+          "name": "Sistema básico de entrada/saída",
+          "description": "Aceda à Web secreta do Caos."
+        },
+        "russian": {
+          "name": "Базовая система ввода-вывода",
+          "description": "Получите доступ к секретной Сети Хаоса."
+        },
+        "schinese": {
+          "name": "基本输入/输出系统",
+          "description": "访问秘密的混沌之网。"
+        },
+        "spanish": {
+          "name": "Sistema básico de entrada/salida",
+          "description": "Accede a la Web secreta del Caos."
+        },
+        "swedish": {
+          "name": "Grundläggande in-/outputsystem",
+          "description": "Få tillgång till det hemliga Web of Chaos."
+        },
+        "tchinese": {
+          "name": "基本輸入/輸出系統",
+          "description": "存取秘密的混沌之網。"
+        },
+        "turkish": {
+          "name": "Temel giriş/çıkış sistemi",
+          "description": "Gizli Kaos Ağına eriş."
+        }
+      }
+    },
+    "TRSC_ACH_PINK_TEQUILA": {
+      "translations": {
+        "arabic": {
+          "name": "تيكيلا وردية",
+          "description": "فعّل مزاج Edgar السري."
+        },
+        "brazilian": {
+          "name": "Tequila rosa",
+          "description": "Acione o humor secreto do Edgar."
+        },
+        "czech": {
+          "name": "Růžová tequila",
+          "description": "Spusťte Edgarovu tajnou náladu."
+        },
+        "danish": {
+          "name": "Pink tequila",
+          "description": "Udløs Edgars hemmelige humør."
+        },
+        "dutch": {
+          "name": "Roze tequila",
+          "description": "Activeer Edgars geheime stemming."
+        },
+        "english": {
+          "name": "Pink Tequila",
+          "description": "Triggered Edgar's secret mood."
+        },
+        "finnish": {
+          "name": "Pinkkki tequila",
+          "description": "Aktivoi Edgarin salaisen mielialan."
+        },
+        "french": {
+          "name": "Tequila rose",
+          "description": "Déclenchez l'humeur secrète d'Edgar."
+        },
+        "german": {
+          "name": "Rosa Tequila",
+          "description": "Löse Edgars geheime Stimmung aus."
+        },
+        "greek": {
+          "name": "Ροζ τεκίλα",
+          "description": "Προκάλεσε τη μυστική διάθεση του Edgar."
+        },
+        "hungarian": {
+          "name": "Rózsaszín tequila",
+          "description": "Indítsd el Edgar titkos hangulatát."
+        },
+        "italian": {
+          "name": "Tequila rosa",
+          "description": "Attiva l'umore segreto di Edgar."
+        },
+        "japanese": {
+          "name": "ピンクテキーラ",
+          "description": "エドガーの秘密の気分を引き出す。"
+        },
+        "koreana": {
+          "name": "핑크 데킬라",
+          "description": "에드거의 비밀 기분을 유발하세요."
+        },
+        "norwegian": {
+          "name": "Rosa tequila",
+          "description": "Utløs Edgars hemmelige humør."
+        },
+        "polish": {
+          "name": "Różowa tequila",
+          "description": "Wyzwól sekretny nastrój Edgara."
+        },
+        "portuguese": {
+          "name": "Tequila rosa",
+          "description": "Ative o humor secreto do Edgar."
+        },
+        "russian": {
+          "name": "Розовая текила",
+          "description": "Вызовите секретное настроение Эдгара."
+        },
+        "schinese": {
+          "name": "粉色龙舌兰",
+          "description": "触发了埃德加的秘密情绪。"
+        },
+        "spanish": {
+          "name": "Tequila rosa",
+          "description": "Activa el estado de ánimo secreto de Edgar."
+        },
+        "swedish": {
+          "name": "Rosa tequila",
+          "description": "Utlös Edgars hemliga humör."
+        },
+        "tchinese": {
+          "name": "粉色龍舌蘭",
+          "description": "觸發了埃德加的秘密情緒。"
+        },
+        "turkish": {
+          "name": "Pembe tekila",
+          "description": "Edgar'ın gizli ruh halini tetikle."
+        }
+      }
+    },
+    "TRSC_ACH_THE_PHOTO": {
+      "translations": {
+        "arabic": {
+          "name": "لا يبدو ذلك غير مهني بالنسبة لي",
+          "description": "اكتشف الصورة."
+        },
+        "brazilian": {
+          "name": "Isso não me parece não profissional",
+          "description": "Descubra a foto."
+        },
+        "czech": {
+          "name": "To mi nepůsobí neprofesionálně",
+          "description": "Objevte fotografii."
+        },
+        "danish": {
+          "name": "Det lyder ikke uprofessionelt for mig",
+          "description": "Opdag fotografiet."
+        },
+        "dutch": {
+          "name": "Dat klinkt mij niet onprofessioneel",
+          "description": "Ontdek de foto."
+        },
+        "english": {
+          "name": "That doesn't sound unprofessional to me.",
+          "description": "Discover the photo."
+        },
+        "finnish": {
+          "name": "Se ei kuulosta epäammattimaiselta",
+          "description": "Löydä valokuva."
+        },
+        "french": {
+          "name": "Ça ne me semble pas non professionnel",
+          "description": "Découvrez la photo."
+        },
+        "german": {
+          "name": "Das klingt für mich nicht unprofessionell",
+          "description": "Entdecke das Foto."
+        },
+        "greek": {
+          "name": "Δεν μου ακούγεται μη επαγγελματικό",
+          "description": "Ανέκαλυψε τη φωτογραφία."
+        },
+        "hungarian": {
+          "name": "Ez nem hangzik nem profinak",
+          "description": "Fedezd fel a fényképet."
+        },
+        "italian": {
+          "name": "Non mi sembra non professionale",
+          "description": "Scopri la foto."
+        },
+        "japanese": {
+          "name": "それは別にプロフェッショナルじゃないとは思わない",
+          "description": "写真を見つける。"
+        },
+        "koreana": {
+          "name": "그건 별로 비전문적으로 들리지 않는데",
+          "description": "사진을 발견하세요."
+        },
+        "norwegian": {
+          "name": "Det høres ikke uprofesjonelt ut for meg",
+          "description": "Oppdag fotografiet."
+        },
+        "polish": {
+          "name": "To nie wydaje mi się nieprofesjonalne",
+          "description": "Odkryj zdjęcie."
+        },
+        "portuguese": {
+          "name": "Isso não me parece pouco profissional",
+          "description": "Descubra a fotografia."
+        },
+        "russian": {
+          "name": "Мне это не кажется непрофессиональным",
+          "description": "Найдите фотографию."
+        },
+        "schinese": {
+          "name": "我觉得这听上去没什么不专业的",
+          "description": "发现那张照片。"
+        },
+        "spanish": {
+          "name": "Eso no me parece poco profesional",
+          "description": "Descubre la foto."
+        },
+        "swedish": {
+          "name": "Det låter inte oprofessionellt för mig",
+          "description": "Upptäck fotot."
+        },
+        "tchinese": {
+          "name": "我覺得這聽上去沒什麼不專業的",
+          "description": "發現那張照片。"
+        },
+        "turkish": {
+          "name": "Bu bana gayri profesyonel gelmedi",
+          "description": "Fotoğrafı keşfet."
+        }
+      }
+    }
+  }
+}
