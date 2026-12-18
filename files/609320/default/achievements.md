@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_609320.json"`
-Source SHA-256: `"a02b35320f849bddf391228e221990fac722d3eec1f8c5dd3c90d8c229d07474"`
+Source SHA-256: `"e0177849e86ce345f4fae1b239346f8bd4c566e5c538e0b422c52c3aa0f14712"`
 Added: 14; Changed: 0; Removed: 0
 
 ## Added: `"ACHIEVEMENT_SET_SAIL"`
@@ -170,4 +170,4 @@ Added: 14; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Rush through the game in less than 99 minutes"`
-- **schinese:** `"在 99 分钟内速通游戏。"`
+- **schinese:** `"用时少于 99 分钟通关游戏。"`
