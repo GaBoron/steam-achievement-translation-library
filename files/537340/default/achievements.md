@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_537340.json"`
-Source SHA-256: `"85a0b7d5c538e6f56c806b595610cc5d491e4437da266c5bf5d2b703889e1afc"`
+Source SHA-256: `"ea836dfcfb0e2e53d88b27f8571a48b965f7e84ae3dd65720498af3cfdcc6910"`
 Added: 30; Changed: 0; Removed: 0
 
 ## Added: `"ACH_CELEBRATE"`
@@ -74,7 +74,7 @@ Added: 30; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"'Accidentally' maim/kill your own child excessively."`
-- **schinese:** `"反复“意外”伤害或撞死自己的孩子。"`
+- **schinese:** `"反复『意外』地使自己的孩子重伤或死亡。"`
 
 ## Added: `"ACH_SAFETY_FIRST"`
 
