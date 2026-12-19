@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_3722330.bin"`
-Source SHA-256: `"dce5c50214a9c0fe1f05cf1cedd8076e73bfb8ca7d4f529d1e27c7c365b9c4c7"`
+Source SHA-256: `"fbb1665c78ba30a2d734de3f1a08793d96bcf64060bb4484a1e8b4c6c55d1413"`
 Added: 1; Changed: 7; Removed: 0
 
 ## Changed: `"ACH_FIRST_BLOOD"`
@@ -67,20 +67,20 @@ Added: 1; Changed: 7; Removed: 0
 
 - **english:** `"Finish a Hunt within 30 seconds"`
 - **schinese / before:** `"30秒内完成一次狩猎击杀"`
-- **schinese / after:** `"30 秒内完成一次狩猎击杀"`
+- **schinese / after:** `"30 秒内完成一次狩猎"`
 
 ## Changed: `"ACH_LOCKED_AND_LOADED"`
 
 ### Name
 
 - **english:** `"Locked And Loaded"`
-- **schinese / before:** `"准备就绪"`
-- **schinese / after:** `"‌准备就绪"`
+- **schinese:** `"准备就绪"`
 
 ### Description
 
 - **english:** `"Purchase all Melee Weapons & Fill out the Weapons Arsenal"`
-- **schinese:** `"收集所有的近战武器并填满你的武器库"`
+- **schinese / before:** `"收集所有的近战武器并填满你的武器库"`
+- **schinese / after:** `"购买所有的近战武器并填满你的武器库"`
 
 ## Changed: `"ACH_GRAVE_DECISION"`
 
