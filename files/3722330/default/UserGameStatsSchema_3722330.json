@@ -2,7 +2,7 @@
   "version": 1,
   "app_id": "3722330",
   "variant_id": "default",
-  "source_sha256": "95e2cac6d840a36d4251456c74bff693ab849e83eb534e88baad1e4d36ab6a3d",
+  "source_sha256": "fbb1665c78ba30a2d734de3f1a08793d96bcf64060bb4484a1e8b4c6c55d1413",
   "languages": [
     "english",
     "schinese"
@@ -16,7 +16,7 @@
         },
         "schinese": {
           "name": "首杀",
-          "description": "杀死你的第一个客户"
+          "description": "杀死你的第一个顾客"
         }
       }
     },
@@ -40,7 +40,7 @@
         },
         "schinese": {
           "name": "沉默",
-          "description": "杀死一只尖叫伪人"
+          "description": "杀死一只尖叫娃娃"
         }
       }
     },
@@ -52,7 +52,7 @@
         },
         "schinese": {
           "name": "解放",
-          "description": "杀死一只痴呆者"
+          "description": "杀死一只精神错乱者"
         }
       }
     },
@@ -64,7 +64,7 @@
         },
         "schinese": {
           "name": "最后的演出",
-          "description": "杀死一只提线木偶"
+          "description": "杀死一只木偶怪"
         }
       }
     },
@@ -76,7 +76,7 @@
         },
         "schinese": {
           "name": "无情",
-          "description": "30秒内完成一次狩猎击杀"
+          "description": "30 秒内完成一次狩猎"
         }
       }
     },
@@ -88,7 +88,7 @@
         },
         "schinese": {
           "name": "准备就绪",
-          "description": "收集所有的近战武器并填满你的武器库"
+          "description": "购买所有的近战武器并填满你的武器库"
         }
       }
     },
@@ -99,7 +99,7 @@
           "description": "Let Clyde die in exchange for your Pet's life"
         },
         "schinese": {
-          "name": "沉重的选择",
+          "name": "沉重的决定",
           "description": "用克莱德的命换你宠物的命"
         }
       }
@@ -125,6 +125,18 @@
         "schinese": {
           "name": "真结局",
           "description": "让克莱德和你的宠物都活下来"
+        }
+      }
+    },
+    "ACH_HAT_HUNTER": {
+      "translations": {
+        "english": {
+          "name": "Hat Hunter",
+          "description": "Collect all hats with the wheel spin "
+        },
+        "schinese": {
+          "name": "帽子猎人",
+          "description": "通过转盘收集所有帽子"
         }
       }
     }
