@@ -1,0 +1,435 @@
+{
+  "version": 1,
+  "app_id": "3959890",
+  "variant_id": "default",
+  "source_sha256": "a28b89c071792c3cbc13da03cf06ab57ed1f92890a87bf92fe8c4805caf87109",
+  "languages": [
+    "english"
+  ],
+  "achievements": {
+    "SELL_ITEM_100": {
+      "translations": {
+        "english": {
+          "name": "Trader 1",
+          "description": "Sell 100 Items"
+        }
+      }
+    },
+    "SELL_ITEM_250": {
+      "translations": {
+        "english": {
+          "name": "Trader 2",
+          "description": "Sell 250 Items"
+        }
+      }
+    },
+    "SELL_ITEM_500": {
+      "translations": {
+        "english": {
+          "name": "Trader 3",
+          "description": "Sell 500 Items"
+        }
+      }
+    },
+    "UPGRADE_ITEM_250": {
+      "translations": {
+        "english": {
+          "name": "Upgrades!",
+          "description": "Upgrade Items 250 times"
+        }
+      }
+    },
+    "UPGRADE_ITEM_500": {
+      "translations": {
+        "english": {
+          "name": "More Upgrades!",
+          "description": "Upgrade Items 500 times"
+        }
+      }
+    },
+    "UPGRADE_ITEM_1000": {
+      "translations": {
+        "english": {
+          "name": "Even more Upgrades!",
+          "description": "Upgrade Items 1000 times"
+        }
+      }
+    },
+    "UNIQUE_ITEMS_50": {
+      "translations": {
+        "english": {
+          "name": "Hoarder 1",
+          "description": "Collect 50 different Items"
+        }
+      }
+    },
+    "UNIQUE_ITEMS_100": {
+      "translations": {
+        "english": {
+          "name": "Hoarder  2",
+          "description": "Collect 100 different Items"
+        }
+      }
+    },
+    "UNIQUE_ITEMS_200": {
+      "translations": {
+        "english": {
+          "name": "Hoarder 3",
+          "description": "Collect 200 different Items"
+        }
+      }
+    },
+    "RARITY_ITEM_EPIC": {
+      "translations": {
+        "english": {
+          "name": "EPIC!",
+          "description": "Find your first Epic Item"
+        }
+      }
+    },
+    "RARITY_ITEM_LEGENDARY": {
+      "translations": {
+        "english": {
+          "name": "LEGENDARY!",
+          "description": "Find your first Legendary Item"
+        }
+      }
+    },
+    "RARITY_ITEM_MYTHIC": {
+      "translations": {
+        "english": {
+          "name": "MYTHIC!",
+          "description": "Find your first Mythic Item"
+        }
+      }
+    },
+    "FULL_EQUIPPED": {
+      "translations": {
+        "english": {
+          "name": "Fully equipped",
+          "description": "Equip an item of every type"
+        }
+      }
+    },
+    "FULL_TRANSMOGGED": {
+      "translations": {
+        "english": {
+          "name": "Reskinned",
+          "description": "Equip a Skin in every slot"
+        }
+      }
+    },
+    "RARITY_LOADOUT_EPIC": {
+      "translations": {
+        "english": {
+          "name": "Epic Loadout",
+          "description": "Have at least 4 items of Epic rarity or above equipped in the same loadout"
+        }
+      }
+    },
+    "RARITY_LOADOUT_LEGENDARY": {
+      "translations": {
+        "english": {
+          "name": "Legendary Loadout",
+          "description": "Have at least 4 items of Legendary rarity or above equipped in the same loadout"
+        }
+      }
+    },
+    "RARITY_LOADOUT_MYTHIC": {
+      "translations": {
+        "english": {
+          "name": "Mythic Loadout",
+          "description": "Have at least 4 items of Mythic rarity or above equipped in the same loadout"
+        }
+      }
+    },
+    "REACH_LV_10": {
+      "translations": {
+        "english": {
+          "name": "It begins",
+          "description": "Reach Level 10"
+        }
+      }
+    },
+    "REACH_LV_100": {
+      "translations": {
+        "english": {
+          "name": "Progress!",
+          "description": "Reach Level 100"
+        }
+      }
+    },
+    "REACH_LV_500": {
+      "translations": {
+        "english": {
+          "name": "More progress!",
+          "description": "Reach Level 500"
+        }
+      }
+    },
+    "REACH_LV_1000": {
+      "translations": {
+        "english": {
+          "name": "Maxed out!",
+          "description": "Reach Level 1000"
+        }
+      }
+    },
+    "BOSS_KILLED_1": {
+      "translations": {
+        "english": {
+          "name": "Smalltime hero",
+          "description": "Defeat 1 Boss"
+        }
+      }
+    },
+    "BOSS_KILLED_10": {
+      "translations": {
+        "english": {
+          "name": "Local Hero",
+          "description": "Defeat 10 Bosses"
+        }
+      }
+    },
+    "BOSS_KILLED_50": {
+      "translations": {
+        "english": {
+          "name": "Traveling Hero",
+          "description": "Defeat 50 Bosses"
+        }
+      }
+    },
+    "BOSS_KILLED_100": {
+      "translations": {
+        "english": {
+          "name": "World's hero",
+          "description": "Defeat 100 Bosses"
+        }
+      }
+    },
+    "ENEMIES_KILLED_500": {
+      "translations": {
+        "english": {
+          "name": "New adventurer",
+          "description": "Defeat 500 Enemies"
+        }
+      }
+    },
+    "ENEMIES_KILLED_20k": {
+      "translations": {
+        "english": {
+          "name": "Experienced adventurer",
+          "description": "Defeat 20k Enemies"
+        }
+      }
+    },
+    "ENEMIES_KILLED_70k": {
+      "translations": {
+        "english": {
+          "name": "Seasoned Adventurer",
+          "description": "Defeat 70k Enemies"
+        }
+      }
+    },
+    "PARTY_TWO": {
+      "translations": {
+        "english": {
+          "name": "Adventuring together",
+          "description": "Team up with a friend in multiplayer"
+        }
+      }
+    },
+    "PARTY_FOUR": {
+      "translations": {
+        "english": {
+          "name": "Full Party",
+          "description": "Team up with 3 other players"
+        }
+      }
+    },
+    "MULTIPLAYER_BOSS_10": {
+      "translations": {
+        "english": {
+          "name": "We're stronger together",
+          "description": "Defeat 10 Bosses in multiplayer"
+        }
+      }
+    },
+    "FIRST_SKIN": {
+      "translations": {
+        "english": {
+          "name": "Who's this?",
+          "description": "Find your first Character skin"
+        }
+      }
+    },
+    "CLICKS_10k": {
+      "translations": {
+        "english": {
+          "name": "Tap",
+          "description": "Tap a total number of 10k times"
+        }
+      }
+    },
+    "CLICKS_100k": {
+      "translations": {
+        "english": {
+          "name": "Tap, Tap",
+          "description": "Tap a total number of 100k times"
+        }
+      }
+    },
+    "CLICKS_1kk": {
+      "translations": {
+        "english": {
+          "name": "Tap, Tap, Tap",
+          "description": "Tap a total number of 1m times"
+        }
+      }
+    },
+    "SPAMMER": {
+      "translations": {
+        "english": {
+          "name": "Spammer",
+          "description": "Reach 1000 Taps per minute"
+        }
+      }
+    },
+    "STAGES_DEFEATED_100": {
+      "translations": {
+        "english": {
+          "name": "Traveler 1",
+          "description": "Clear 100 Stages"
+        }
+      }
+    },
+    "STAGES_DEFEATED_500": {
+      "translations": {
+        "english": {
+          "name": "Traveler 2",
+          "description": "Clear 500 Stages"
+        }
+      }
+    },
+    "STAGES_DEFEATED_1000": {
+      "translations": {
+        "english": {
+          "name": "Traveler 3",
+          "description": "Clear 1000 Stages"
+        }
+      }
+    },
+    "BIGGEST_DMG": {
+      "translations": {
+        "english": {
+          "name": "BIG HIT!",
+          "description": "Hit an enemy for 10k dmg in a single non-critical melee attack"
+        }
+      }
+    },
+    "BIGGEST_CRIT": {
+      "translations": {
+        "english": {
+          "name": "BIG CRIT!",
+          "description": "Hit an enemy for 30k dmg with a critical hit"
+        }
+      }
+    },
+    "DODGED_ATTACKS": {
+      "translations": {
+        "english": {
+          "name": "Evasive",
+          "description": "Dodge 1000 attacks"
+        }
+      }
+    },
+    "LIFESTEAL": {
+      "translations": {
+        "english": {
+          "name": "Vampire",
+          "description": "Steal a total of 1m HP"
+        }
+      }
+    },
+    "COLLECTION_HELMET": {
+      "translations": {
+        "english": {
+          "name": "Collector of Helmets",
+          "description": "Discover all base game helmets"
+        }
+      }
+    },
+    "COLLECTION_1H": {
+      "translations": {
+        "english": {
+          "name": "Collector of 1 handed Weapons",
+          "description": "Discover all base game 1 handed weapons"
+        }
+      }
+    },
+    "COLLECTION_2H": {
+      "translations": {
+        "english": {
+          "name": "Collector of 2 handed Weapons",
+          "description": "Discover all base game 2 handed weapons"
+        }
+      }
+    },
+    "COLLECTION_BELT": {
+      "translations": {
+        "english": {
+          "name": "Collector of Belts",
+          "description": "Discover all base game belts"
+        }
+      }
+    },
+    "COLLECTION_CHEST": {
+      "translations": {
+        "english": {
+          "name": "Collector of Armor",
+          "description": "Discover all base game armor"
+        }
+      }
+    },
+    "COLLECTION_RING": {
+      "translations": {
+        "english": {
+          "name": "Collector of Rings",
+          "description": "Discover all base game rings"
+        }
+      }
+    },
+    "COLLECTION_SHIELD": {
+      "translations": {
+        "english": {
+          "name": "Collector of Shields",
+          "description": "Discover all base game shields"
+        }
+      }
+    },
+    "COLLECTION_SKIN": {
+      "translations": {
+        "english": {
+          "name": "Collector of Skins",
+          "description": "Discover all base game skins"
+        }
+      }
+    },
+    "COLLECTION_SPELLS": {
+      "translations": {
+        "english": {
+          "name": "Collector of Spells",
+          "description": "Discover all base game spells"
+        }
+      }
+    },
+    "COLLECTION_ALL": {
+      "translations": {
+        "english": {
+          "name": "Collection Completed",
+          "description": "Discover all base game items"
+        }
+      }
+    }
+  }
+}
