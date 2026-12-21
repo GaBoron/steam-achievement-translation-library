@@ -1,0 +1,860 @@
+{
+  "version": 2,
+  "app_id": "1198090",
+  "variant_id": "default",
+  "languages": [
+    "english",
+    "japanese",
+    "schinese"
+  ],
+  "achievements": {
+    "TROPHY4_PLATINUM": {
+      "translations": {
+        "english": {
+          "name": "Divine Blade",
+          "description": "Mastered Trails of Cold Steel IV and earned every achievement."
+        },
+        "japanese": {
+          "name": "THE LEGEND OF HEROES",
+          "description": "全ての実績を獲得した。"
+        },
+        "schinese": {
+          "name": "THE LEGEND OF HEROES",
+          "description": "获得了所有成就。"
+        }
+      }
+    },
+    "TROPHY4_MAX_APRANK": {
+      "translations": {
+        "english": {
+          "name": "The Magnificent Class VII",
+          "description": "Achieved a Special Ops rank of A0."
+        },
+        "japanese": {
+          "name": "伝説のⅦ組",
+          "description": "特務科ランクが「甲零級」になった。"
+        },
+        "schinese": {
+          "name": "传说级Ⅶ班",
+          "description": "特务科阶级晋升至「甲零级」。"
+        }
+      }
+    },
+    "TROPHY4_DECORATION": {
+      "translations": {
+        "english": {
+          "name": "Pride of the Horned Lions",
+          "description": "Achieved a Unity Grade of Unbreakable."
+        },
+        "japanese": {
+          "name": "熾煌なる翼",
+          "description": "再起グレードが「回天」になった。"
+        },
+        "schinese": {
+          "name": "炽煌之翼",
+          "description": "复兴等级晋升至「回天」。"
+        }
+      }
+    },
+    "TROPHY4_CLEAR_NIHGTMARE": {
+      "translations": {
+        "english": {
+          "name": "Slayer of Nightmares",
+          "description": "Completed the game on nightmare difficulty."
+        },
+        "japanese": {
+          "name": "地獄の栄冠",
+          "description": "難易度ナイトメアでゲームをクリアした。"
+        },
+        "schinese": {
+          "name": "地狱之荣冠",
+          "description": "以 NIGHTMARE 难度通关游戏。"
+        }
+      }
+    },
+    "TROPHY4_COMP_QUEST": {
+      "translations": {
+        "english": {
+          "name": "Wings of Hope",
+          "description": "Completed all quests."
+        },
+        "japanese": {
+          "name": "クエストマスター",
+          "description": "全てのクエスト（依頼）を達成した。"
+        },
+        "schinese": {
+          "name": "委托大师",
+          "description": "所有委托均成功达成。"
+        }
+      }
+    },
+    "TROPHY4_GETALL_TREASURE": {
+      "translations": {
+        "english": {
+          "name": "Empty Chest-er",
+          "description": "Opened every treasure chest."
+        },
+        "japanese": {
+          "name": "トレジャーハンター",
+          "description": "全ての宝箱を開けた。"
+        },
+        "schinese": {
+          "name": "宝藏猎人",
+          "description": "开启所有宝箱。"
+        }
+      }
+    },
+    "TROPHY4_COMP_BATTLENOTE": {
+      "translations": {
+        "english": {
+          "name": "Chronicle of Battle",
+          "description": "Completely filled the battle section in the notebook. (Besides the Extra category)"
+        },
+        "japanese": {
+          "name": "バトルマスター",
+          "description": "戦闘ノートの全情報を埋めた。（ＥＸＴＲＡ以外）"
+        },
+        "schinese": {
+          "name": "战斗大师",
+          "description": "收集战斗笔记中的所有信息（EXTRA 除外）。"
+        }
+      }
+    },
+    "TROPHY4_COMP_CHARANOTE": {
+      "translations": {
+        "english": {
+          "name": "Ally Almanac",
+          "description": "Completely filled the character section in the notebook."
+        },
+        "japanese": {
+          "name": "人物マスター",
+          "description": "人物ノートの全情報を埋めた。"
+        },
+        "schinese": {
+          "name": "人物大师",
+          "description": "收集人物笔记中的所有信息。"
+        }
+      }
+    },
+    "TROPHY4_COMP_VMCARDNOTE": {
+      "translations": {
+        "english": {
+          "name": "Mr. Suitcase",
+          "description": "Completely filled the cards section in the notebook."
+        },
+        "japanese": {
+          "name": "ＶＭコレクター",
+          "description": "カードノートの全情報を埋めた。"
+        },
+        "schinese": {
+          "name": "VM 收藏家",
+          "description": "收集卡片笔记中的所有信息。"
+        }
+      }
+    },
+    "TROPHY4_COMP_BOOKNOTE": {
+      "translations": {
+        "english": {
+          "name": "Keeper of the Records",
+          "description": "Completely filled the books section in the notebook."
+        },
+        "japanese": {
+          "name": "ブックマニア",
+          "description": "書物ノートの全情報を埋めた。"
+        },
+        "schinese": {
+          "name": "爱书成痴",
+          "description": "收集书籍笔记中的所有信息。"
+        }
+      }
+    },
+    "TROPHY4_COMP_COOKINGNOTE": {
+      "translations": {
+        "english": {
+          "name": "Ashen Chef-alier",
+          "description": "Completely filled the recipe section in the notebook."
+        },
+        "japanese": {
+          "name": "炎の料理人",
+          "description": "料理ノートの全情報を埋めた。"
+        },
+        "schinese": {
+          "name": "炎之料理人",
+          "description": "收集料理笔记中的所有信息。"
+        }
+      }
+    },
+    "TROPHY4_COMP_FISHINGNOTE": {
+      "translations": {
+        "english": {
+          "name": "Angler God, Master of the Aqueous Realm",
+          "description": "Completely filled the fishing section in the notebook. (All 30 types of fish + Rod Lv. Max)"
+        },
+        "japanese": {
+          "name": "水界の釣神",
+          "description": "釣りノートの全情報を埋めた。（魚全３０種＋ロッドＬＶ最大）。"
+        },
+        "schinese": {
+          "name": "水界钓神",
+          "description": "填满钓鱼笔记（钓齐 30 种鱼，并将钓竿升至最高等级）。"
+        }
+      }
+    },
+    "TROPHY4_POMTTP_MASTER": {
+      "translations": {
+        "english": {
+          "name": "Pom! Pom! Pro!",
+          "description": "Won against all opponents in Pom! Pom! Party!"
+        },
+        "japanese": {
+          "name": "ポムっとマスター",
+          "description": "《ポムっと》で全ての対戦者に勝利した。"
+        },
+        "schinese": {
+          "name": "波姆碰大师",
+          "description": "《波姆碰》中战胜所有对战者。"
+        }
+      }
+    },
+    "TROPHY4_COMP_PHOTO": {
+      "translations": {
+        "english": {
+          "name": "Shutterbug",
+          "description": "Took all landscape photos and reported them to Rex."
+        },
+        "japanese": {
+          "name": "ブロマイドコレクター",
+          "description": "全ての風景写真を撮影し、レックスに報告した。"
+        },
+        "schinese": {
+          "name": "照片收藏家",
+          "description": "拍摄所有风景照并向雷克斯回报。"
+        }
+      }
+    },
+    "TROPHY4_GETALL_MQUARTZ": {
+      "translations": {
+        "english": {
+          "name": "The Legendary Rean QUARTZ-er",
+          "description": "Gathered all 31 varieties of master quartz."
+        },
+        "japanese": {
+          "name": "Ｍクオーツコレクター",
+          "description": "マスタークオーツを全て集めた（全３１種）。"
+        },
+        "schinese": {
+          "name": "核心回路收藏家",
+          "description": "收集所有核心回路（共 31 种）。"
+        }
+      }
+    },
+    "TROPHY4_GETALL_LOSTARTS": {
+      "translations": {
+        "english": {
+          "name": "Raiders of the Lost Arts",
+          "description": "Gathered all 5 lost arts quartz."
+        },
+        "japanese": {
+          "name": "ロストアーツコレクター",
+          "description": "ロストアーツクオーツを全て集めた（全５種）。"
+        },
+        "schinese": {
+          "name": "失落魔法收藏家",
+          "description": "收集所有失落魔法结晶回路（共 5 种）。"
+        }
+      }
+    },
+    "TROPHY4_CHALLENGE_BOX": {
+      "translations": {
+        "english": {
+          "name": "Trials in the Chest",
+          "description": "Opened every trial chest."
+        },
+        "japanese": {
+          "name": "試練を越えし者",
+          "description": "全ての試練の箱を開けた。"
+        },
+        "schinese": {
+          "name": "跨越考验者",
+          "description": "开启所有考验箱。"
+        }
+      }
+    },
+    "TROPHY4_HIGH_MIRA": {
+      "translations": {
+        "english": {
+          "name": "War Coffers",
+          "description": "Acquired over a million mira."
+        },
+        "japanese": {
+          "name": "百万長者",
+          "description": "所持金が１００万ミラ以上になった。"
+        },
+        "schinese": {
+          "name": "百万富翁",
+          "description": "持有至少 100 万米拉。"
+        }
+      }
+    },
+    "TROPHY4_MAX_MQUARTZ": {
+      "translations": {
+        "english": {
+          "name": "Heavenly Jewel",
+          "description": "Raised a master quartz to level 10."
+        },
+        "japanese": {
+          "name": "至境の珠",
+          "description": "いずれかのマスタークオーツをＬＶ１０にした。"
+        },
+        "schinese": {
+          "name": "至境之珠",
+          "description": "将任何一个核心回路的等级提升至 10 级。"
+        }
+      }
+    },
+    "TROPHY4_BATTLECOUNT_A": {
+      "translations": {
+        "english": {
+          "name": "Clashing Steel",
+          "description": "Won 100 battles."
+        },
+        "japanese": {
+          "name": "力戦の勇士",
+          "description": "戦闘勝利回数１００回達成。"
+        },
+        "schinese": {
+          "name": "力战之勇士",
+          "description": "战斗胜利次数达到 100 次。"
+        }
+      }
+    },
+    "TROPHY4_BATTLECOUNT_C": {
+      "translations": {
+        "english": {
+          "name": "Fully-charged Rivalry",
+          "description": "Won 700 battles."
+        },
+        "japanese": {
+          "name": "歴戦の猛者",
+          "description": "戦闘勝利回数７００回達成。"
+        },
+        "schinese": {
+          "name": "历战之猛者",
+          "description": "战斗胜利次数达到 700 次。"
+        }
+      }
+    },
+    "TROPHY4_FASTATTACK": {
+      "translations": {
+        "english": {
+          "name": "The Early Bird Gets the Win",
+          "description": "Initiated 300 advantage encounters. (Including double and triple advantage)"
+        },
+        "japanese": {
+          "name": "雷光一閃",
+          "description": "先制／優勢／奇襲攻撃を計３００回発生させた。"
+        },
+        "schinese": {
+          "name": "雷光一闪",
+          "description": "发动先制／优势／奇袭攻击的次数总计达到 300 次。"
+        }
+      }
+    },
+    "TROPHY4_SCRAFT": {
+      "translations": {
+        "english": {
+          "name": "Hit the S-Breaks",
+          "description": "Used 100 S-Crafts in battle."
+        },
+        "japanese": {
+          "name": "超絶秘技",
+          "description": "Ｓクラフトを１００回発動した。"
+        },
+        "schinese": {
+          "name": "超绝秘技",
+          "description": "发动 100 次 S 战技。"
+        }
+      }
+    },
+    "TROPHY4_TBONUS": {
+      "translations": {
+        "english": {
+          "name": "Master Strategist",
+          "description": "Won a battle with a tactical bonus of x3.0 or greater."
+        },
+        "japanese": {
+          "name": "絢爛攻守",
+          "description": "タクティカルボーナスを×３．０以上にした。"
+        },
+        "schinese": {
+          "name": "绚烂攻守",
+          "description": "以至少 ×3.0 的战术奖励赢得一场战斗。"
+        }
+      }
+    },
+    "TROPHY4_MASTER_BREAK": {
+      "translations": {
+        "english": {
+          "name": "All Broken Up About It",
+          "description": "Inflicted Break over 800 times."
+        },
+        "japanese": {
+          "name": "ブレイクマスター",
+          "description": "ブレイクを８００回以上行った。"
+        },
+        "schinese": {
+          "name": "破防大师",
+          "description": "成功发动 800 次以上的破防。"
+        }
+      }
+    },
+    "TROPHY4_MASTER_LINK": {
+      "translations": {
+        "english": {
+          "name": "Unbreakable Bonds",
+          "description": "Raised any two characters to Link Level 7."
+        },
+        "japanese": {
+          "name": "リンクマスター",
+          "description": "誰かと誰かのリンクレベルが７になった。"
+        },
+        "schinese": {
+          "name": "连结大师",
+          "description": "任意两名角色间的连结等级达到 7。"
+        }
+      }
+    },
+    "TROPHY4_MASTER_CHASE": {
+      "translations": {
+        "english": {
+          "name": "Tag-team Trouncing",
+          "description": "Used over 500 follow-up attacks in battle."
+        },
+        "japanese": {
+          "name": "追撃マスター",
+          "description": "追撃を５００回以上行った。"
+        },
+        "schinese": {
+          "name": "追击大师",
+          "description": "成功发动 500 次以上的追击。"
+        }
+      }
+    },
+    "TROPHY4_MASTER_RUSH": {
+      "translations": {
+        "english": {
+          "name": "Dynamic Duo",
+          "description": "Used Rush in battle 100 times."
+        },
+        "japanese": {
+          "name": "ラッシュマスター",
+          "description": "ラッシュを１００回以上行った。"
+        },
+        "schinese": {
+          "name": "连续猛攻大师",
+          "description": "成功发动 100 次以上的连续猛攻。"
+        }
+      }
+    },
+    "TROPHY4_MASTER_BURST": {
+      "translations": {
+        "english": {
+          "name": "Teamwork Makes the Fiends Hurt",
+          "description": "Used Burst in battle 50 times."
+        },
+        "japanese": {
+          "name": "バーストマスター",
+          "description": "バーストを５０回以上行った。"
+        },
+        "schinese": {
+          "name": "爆裂猛攻大师",
+          "description": "成功发动 50 次以上的爆裂猛攻。"
+        }
+      }
+    },
+    "TROPHY4_MASTER_ORDER": {
+      "translations": {
+        "english": {
+          "name": "Order Up",
+          "description": "Used Brave Order in battle over 100 times."
+        },
+        "japanese": {
+          "name": "オーダーマスター",
+          "description": "ブレイブオーダーを１００回以上行った。"
+        },
+        "schinese": {
+          "name": "勇气指令大师",
+          "description": "成功发动 100 次以上的勇气指令。"
+        }
+      }
+    },
+    "TROPHY4_REPORT_SRANK": {
+      "translations": {
+        "english": {
+          "name": "Extra Special Operations",
+          "description": "Earned an S-Rank on any act."
+        },
+        "japanese": {
+          "name": "華麗なる特務科",
+          "description": "いずれかのパートで、評価Ｓを取った。"
+        },
+        "schinese": {
+          "name": "华丽的特务科",
+          "description": "在任何一部中获得 S 级评价。"
+        }
+      }
+    },
+    "TROPHY4_KIZUNA_JUNA": {
+      "translations": {
+        "english": {
+          "name": "Juna-versal Feelings",
+          "description": "Spent the evening before the final battle with Juna."
+        },
+        "japanese": {
+          "name": "特別な絆・ユウナ",
+          "description": "ユウナと特別な時間を過ごした。"
+        },
+        "schinese": {
+          "name": "特别的羁绊·悠娜",
+          "description": "在最终决战前夜和悠娜度过一段特别的时光。"
+        }
+      }
+    },
+    "TROPHY4_KIZUNA_ALTINA": {
+      "translations": {
+        "english": {
+          "name": "Bunny Love",
+          "description": "Spent the evening before the final battle with Altina."
+        },
+        "japanese": {
+          "name": "特別な絆・アルティナ",
+          "description": "アルティナと特別な時間を過ごした。"
+        },
+        "schinese": {
+          "name": "特别的羁绊·亚尔缇娜",
+          "description": "在最终决战前夜和亚尔缇娜度过一段特别的时光。"
+        }
+      }
+    },
+    "TROPHY4_KIZUNA_MUSSE": {
+      "translations": {
+        "english": {
+          "name": "Musse to My Ears",
+          "description": "Spent the evening before the final battle with Musse."
+        },
+        "japanese": {
+          "name": "特別な絆・ミュゼ",
+          "description": "ミュゼと特別な時間を過ごした。"
+        },
+        "schinese": {
+          "name": "特别的羁绊·妙婕",
+          "description": "在最终决战前夜和妙婕度过一段特别的时光。"
+        }
+      }
+    },
+    "TROPHY4_KIZUNA_ALISA": {
+      "translations": {
+        "english": {
+          "name": "Orbal Beau",
+          "description": "Spent the evening before the final battle with Alisa."
+        },
+        "japanese": {
+          "name": "特別な絆・アリサ",
+          "description": "アリサと特別な時間を過ごした。"
+        },
+        "schinese": {
+          "name": "特别的羁绊·亚莉莎",
+          "description": "在最终决战前夜和亚莉莎度过一段特别的时光。"
+        }
+      }
+    },
+    "TROPHY4_KIZUNA_LAURA": {
+      "translations": {
+        "english": {
+          "name": "Sword-crossed Lovers",
+          "description": "Spent the evening before the final battle with Laura."
+        },
+        "japanese": {
+          "name": "特別な絆・ラウラ",
+          "description": "ラウラと特別な時間を過ごした。"
+        },
+        "schinese": {
+          "name": "特别的羁绊·劳拉",
+          "description": "在最终决战前夜和劳拉度过一段特别的时光。"
+        }
+      }
+    },
+    "TROPHY4_KIZUNA_EMMA": {
+      "translations": {
+        "english": {
+          "name": "Spellbound",
+          "description": "Spent the evening before the final battle with Emma."
+        },
+        "japanese": {
+          "name": "特別な絆・エマ",
+          "description": "エマと特別な時間を過ごした。"
+        },
+        "schinese": {
+          "name": "特别的羁绊·艾玛",
+          "description": "在最终决战前夜和艾玛度过一段特别的时光。"
+        }
+      }
+    },
+    "TROPHY4_KIZUNA_FIE": {
+      "translations": {
+        "english": {
+          "name": "Fairy Tale Ending",
+          "description": "Spent the evening before the final battle with Fie."
+        },
+        "japanese": {
+          "name": "特別な絆・フィー",
+          "description": "フィーと特別な時間を過ごした。"
+        },
+        "schinese": {
+          "name": "特别的羁绊·菲",
+          "description": "在最终决战前夜和菲度过一段特别的时光。"
+        }
+      }
+    },
+    "TROPHY4_KIZUNA_SARA": {
+      "translations": {
+        "english": {
+          "name": "Lifelong Drinking Partner",
+          "description": "Spent the evening before the final battle with Sara."
+        },
+        "japanese": {
+          "name": "特別な絆・サラ",
+          "description": "サラと特別な時間を過ごした。"
+        },
+        "schinese": {
+          "name": "特别的羁绊·莎拉",
+          "description": "在最终决战前夜和莎拉度过一段特别的时光。"
+        }
+      }
+    },
+    "TROPHY4_KIZUNA_TOWA": {
+      "translations": {
+        "english": {
+          "name": "Him & Herschel",
+          "description": "Spent the evening before the final battle with Towa."
+        },
+        "japanese": {
+          "name": "特別な絆・トワ",
+          "description": "トワと特別な時間を過ごした。"
+        },
+        "schinese": {
+          "name": "特别的羁绊·托娃",
+          "description": "在最终决战前夜和托娃度过一段特别的时光。"
+        }
+      }
+    },
+    "TROPHY4_KIZUNA_ELISE": {
+      "translations": {
+        "english": {
+          "name": "Family Ties",
+          "description": "Spent the evening before the final battle with Elise."
+        },
+        "japanese": {
+          "name": "特別な絆・エリゼ",
+          "description": "エリゼと特別な時間を過ごした。"
+        },
+        "schinese": {
+          "name": "特别的羁绊·爱丽榭",
+          "description": "在最终决战前夜和爱丽榭度过一段特别的时光。"
+        }
+      }
+    },
+    "TROPHY4_KIZUNA_ALFIN": {
+      "translations": {
+        "english": {
+          "name": "Arnor Ardor",
+          "description": "Spent the evening before the final battle with Alfin."
+        },
+        "japanese": {
+          "name": "特別な絆・アルフィン",
+          "description": "アルフィンと特別な時間を過ごした。"
+        },
+        "schinese": {
+          "name": "特别的羁绊·艾尔芬",
+          "description": "在最终决战前夜和艾尔芬度过一段特别的时光。"
+        }
+      }
+    },
+    "TROPHY4_KIZUNA_FRIENDS": {
+      "translations": {
+        "english": {
+          "name": "Tsunderbolts and Lightning",
+          "description": "Forged a strong bond with Celine and Duvalie."
+        },
+        "japanese": {
+          "name": "協力者たちとの絆",
+          "description": "セリーヌとデュバリィとの絆を深めた。"
+        },
+        "schinese": {
+          "name": "和协力者的羁绊",
+          "description": "和瑟蕾奴及杜巴莉培养出深厚的羁绊。"
+        }
+      }
+    },
+    "TROPHY4_KIZUNA_BOYS": {
+      "translations": {
+        "english": {
+          "name": "Playing with the Boys",
+          "description": "Forged a strong bond with Kurt, Ash, Elliot, Machias, Jusis, Gaius, and Crow."
+        },
+        "japanese": {
+          "name": "男たちの絆",
+          "description": "クルト、アッシュ、エリオット、マキアス、ユーシス、ガイウス、クロウとの絆を深めた。"
+        },
+        "schinese": {
+          "name": "男人们的羁绊",
+          "description": "和库尔特、亚修、艾略特、马奇亚斯、尤西斯、盖乌斯、克洛培养出深厚的羁绊。"
+        }
+      }
+    },
+    "TROPHY4_SCENARIO_START": {
+      "translations": {
+        "english": {
+          "name": "Joint Operation",
+          "description": "Infiltrated Orchis Tower."
+        },
+        "japanese": {
+          "name": "オルキスタワー潜入",
+          "description": "オルキスタワーに潜入した。"
+        },
+        "schinese": {
+          "name": "潜入兰花塔",
+          "description": "潜入兰花塔。"
+        }
+      }
+    },
+    "TROPHY4_SCENARIO_00": {
+      "translations": {
+        "english": {
+          "name": "Nightfall",
+          "description": "Completed the prologue."
+        },
+        "japanese": {
+          "name": "変わる世界 ～闇の底から～",
+          "description": "序「変わる世界 ～闇の底から～」をクリアした。"
+        },
+        "schinese": {
+          "name": "变化的世界～来自黑暗深渊～",
+          "description": "完成序幕「变化的世界～来自黑暗深渊～」。"
+        }
+      }
+    },
+    "TROPHY4_SCENARIO_01": {
+      "translations": {
+        "english": {
+          "name": "The Trials of Class VII",
+          "description": "Completed Act 1."
+        },
+        "japanese": {
+          "name": "Ⅶ組の試練",
+          "description": "第Ⅰ部「Ⅶ組の試練」をクリアした。"
+        },
+        "schinese": {
+          "name": "Ⅶ班的考验",
+          "description": "完成第Ⅰ部「Ⅶ班的考验」。"
+        }
+      }
+    },
+    "TROPHY4_SCENARIO_02": {
+      "translations": {
+        "english": {
+          "name": "A Shattered Blade",
+          "description": "Completed Fragments."
+        },
+        "japanese": {
+          "name": "折れたる剣、そして──",
+          "description": "断章「折れたる剣、そして──」をクリアした。"
+        },
+        "schinese": {
+          "name": "剑断之后──",
+          "description": "完成断章「剑断之后──」。"
+        }
+      }
+    },
+    "TROPHY4_SCENARIO_03": {
+      "translations": {
+        "english": {
+          "name": "Guiding Starlight",
+          "description": "Completed Act 2."
+        },
+        "japanese": {
+          "name": "宿命の星たち",
+          "description": "第Ⅱ部「宿命の星たち」をクリアした。"
+        },
+        "schinese": {
+          "name": "宿命的繁星",
+          "description": "完成第Ⅱ部「宿命的繁星」。"
+        }
+      }
+    },
+    "TROPHY4_SCENARIO_04": {
+      "translations": {
+        "english": {
+          "name": "Seekers of the Dawn",
+          "description": "Completed Act 3."
+        },
+        "japanese": {
+          "name": "獅子ノ刻～閃光の行方～",
+          "description": "第Ⅲ部「獅子ノ刻～閃光の行方～」をクリアした。"
+        },
+        "schinese": {
+          "name": "狮子时刻～闪光的行踪～",
+          "description": "完成第Ⅲ部「狮子时刻～闪光的行踪～」。"
+        }
+      }
+    },
+    "TROPHY4_SCENARIO_05": {
+      "translations": {
+        "english": {
+          "name": "Night of Promises",
+          "description": "Completed Eventide."
+        },
+        "japanese": {
+          "name": "せめてこの夜に誓って",
+          "description": "前日譚「せめてこの夜に誓って」をクリアした。"
+        },
+        "schinese": {
+          "name": "至少对这个夜晚发誓",
+          "description": "完成前日谭「至少对这个夜晚发誓」。"
+        }
+      }
+    },
+    "TROPHY4_SCENARIO_06": {
+      "translations": {
+        "english": {
+          "name": "Scattered Petals, Dying Flames",
+          "description": "Completed the finale."
+        },
+        "japanese": {
+          "name": "散り行く花、焔の果てに",
+          "description": "最終幕「散り行く花、焔の果てに」をクリアした。"
+        },
+        "schinese": {
+          "name": "花逝于火焰彼方",
+          "description": "完成最终幕「花逝于火焰彼方」。"
+        }
+      }
+    },
+    "TROPHY4_SCENARIO_07": {
+      "translations": {
+        "english": {
+          "name": "A New Dawn",
+          "description": "Reached the true ending."
+        },
+        "japanese": {
+          "name": "未来へ。",
+          "description": "大団円「未来へ。」をクリアした。"
+        },
+        "schinese": {
+          "name": "迈向未来。",
+          "description": "完成大团圆「迈向未来。」。"
+        }
+      }
+    }
+  }
+}

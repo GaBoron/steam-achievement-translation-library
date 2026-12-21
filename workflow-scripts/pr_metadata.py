@@ -142,7 +142,7 @@ def split_languages(value: str) -> list[str]:
 
 
 def linked_game_name(value: str) -> str:
-    match = re.fullmatch(r"\[([^]]+)]\([^)]+\)", value.strip())
+    match = re.fullmatch(r"\[(.+)]\([^)]+\)", value.strip())
     return match.group(1).strip() if match else value.strip()
 
 
