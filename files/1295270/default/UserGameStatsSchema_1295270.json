@@ -1,0 +1,748 @@
+{
+  "version": 2,
+  "app_id": "1295270",
+  "variant_id": "default",
+  "languages": [
+    "english",
+    "japanese",
+    "schinese"
+  ],
+  "achievements": {
+    "ClearAll": {
+      "translations": {
+        "english": {
+          "name": "Eight Tales Told",
+          "description": "Completed the story lines of all eight protagonists."
+        },
+        "japanese": {
+          "name": "8つの物語",
+          "description": "8人の主人公を使用しクリアした"
+        },
+        "schinese": {
+          "name": "8 个故事",
+          "description": "用 8 名主角通关游戏"
+        }
+      }
+    },
+    "ClearRyuto": {
+      "translations": {
+        "english": {
+          "name": "We'll Get Through It",
+          "description": "Viewed Lute's ending."
+        },
+        "japanese": {
+          "name": "なんとかなるさ！",
+          "description": "リュートでエンディングを見た"
+        },
+        "schinese": {
+          "name": "总会有办法的！",
+          "description": "以刘特欣赏完结局"
+        }
+      }
+    },
+    "ClearKoon": {
+      "translations": {
+        "english": {
+          "name": "Goodbye, Margmel",
+          "description": "Viewed Riki's ending."
+        },
+        "japanese": {
+          "name": "さよならマーグメル",
+          "description": "クーンでエンディングを見た"
+        },
+        "schinese": {
+          "name": "再见了，玛古梅尔",
+          "description": "以肯欣赏完结局"
+        }
+      }
+    },
+    "ClearBlueRouge": {
+      "translations": {
+        "english": {
+          "name": "Destined Twins",
+          "description": "Viewed Blue or Rouge's ending."
+        },
+        "japanese": {
+          "name": "宿命の双子",
+          "description": "ブルーorルージュでエンディングを見た"
+        },
+        "schinese": {
+          "name": "命定的双胞胎",
+          "description": "以苍蓝或露朱欣赏完结局"
+        }
+      }
+    },
+    "ClearT260G": {
+      "translations": {
+        "english": {
+          "name": "Hello, Sir Thyme!",
+          "description": "Viewed T260G's ending."
+        },
+        "japanese": {
+          "name": "ただいまタイム隊長",
+          "description": "T260Gでエンディングを見た"
+        },
+        "schinese": {
+          "name": "我回来了，泰姆队长",
+          "description": "以 T260G 欣赏完结局"
+        }
+      }
+    },
+    "ClearRed": {
+      "translations": {
+        "english": {
+          "name": "Agent of Justice",
+          "description": "Viewed Red's ending."
+        },
+        "japanese": {
+          "name": "正義の使者",
+          "description": "レッドでエンディングを見た"
+        },
+        "schinese": {
+          "name": "正义使者",
+          "description": "以烈红欣赏完结局"
+        }
+      }
+    },
+    "ClearEmilia": {
+      "translations": {
+        "english": {
+          "name": "Beneath the Chapel",
+          "description": "Viewed Emilia's ending."
+        },
+        "japanese": {
+          "name": "チャペルの下で",
+          "description": "エミリアでエンディングを見た"
+        },
+        "schinese": {
+          "name": "于圣堂之下",
+          "description": "以艾米丽亚欣赏完结局"
+        }
+      }
+    },
+    "ClearAselus": {
+      "translations": {
+        "english": {
+          "name": "A Strange Fate",
+          "description": "Viewed Asellus's ending."
+        },
+        "japanese": {
+          "name": "数奇な運命",
+          "description": "アセルスでエンディングを見た"
+        },
+        "schinese": {
+          "name": "多舛的命运",
+          "description": "以雅赛尔丝欣赏完结局"
+        }
+      }
+    },
+    "ClearFuse": {
+      "translations": {
+        "english": {
+          "name": "Investigator Extraordinaire",
+          "description": "Viewed Fuse's ending."
+        },
+        "japanese": {
+          "name": "捜査官",
+          "description": "ヒューズでエンディングを見た"
+        },
+        "schinese": {
+          "name": "侦查官",
+          "description": "以休斯欣赏完结局"
+        }
+      }
+    },
+    "PartyAll": {
+      "translations": {
+        "english": {
+          "name": "Charismatic",
+          "description": "Had all recruitable characters join your party."
+        },
+        "japanese": {
+          "name": "カリスマ",
+          "description": "仲間にできるすべての者を仲間にした"
+        },
+        "schinese": {
+          "name": "魅力非凡",
+          "description": "让所有能成为伙伴的人成为伙伴"
+        }
+      }
+    },
+    "PartyFrontier": {
+      "translations": {
+        "english": {
+          "name": "The Frontier",
+          "description": "Had Red, Blue, Emilia, Riki, T260, Asellus, Lute, and Fuse join your party."
+        },
+        "japanese": {
+          "name": "フロンティア",
+          "description": "レッド・ブルー・エミリア・クーン・T260・アセルス・リュート・ヒューズを仲間にした"
+        },
+        "schinese": {
+          "name": "未拓领域",
+          "description": "让烈红、苍蓝、艾米丽亚、肯、T260、雅赛尔丝、刘特、休斯成为伙伴"
+        }
+      }
+    },
+    "PartyIRPO": {
+      "translations": {
+        "english": {
+          "name": "IRPO Agent",
+          "description": "Had Ren, Doll, Rabbit, Silence, and Cotton join your party."
+        },
+        "japanese": {
+          "name": "IRPO隊員",
+          "description": "レン・ドール・ラビット・サイレンス・コットンを仲間にした"
+        },
+        "schinese": {
+          "name": "IRPO 队员",
+          "description": "让连恩、朵尔、兔子、赛雷斯、柯顿成为伙伴"
+        }
+      }
+    },
+    "PartyGradius": {
+      "translations": {
+        "english": {
+          "name": "Secret Organization",
+          "description": "Had Roufas, Annie, and Liza join your party."
+        },
+        "japanese": {
+          "name": "秘密組織",
+          "description": "ルーファス・アニー・ライザを仲間にした"
+        },
+        "schinese": {
+          "name": "秘密组织",
+          "description": "让鲁法斯、亚妮、莱莎成为伙伴"
+        }
+      }
+    },
+    "PartyMystics": {
+      "translations": {
+        "english": {
+          "name": "Beautiful Days",
+          "description": "Had Zozma, White Rose, Ildon, Rei, Mesarthim, Time Lord, Nusakan, and Silence join your party."
+        },
+        "japanese": {
+          "name": "華麗なる妖魔の日々",
+          "description": "ゾズマ・白薔薇・イルドゥン・零・メサルティム・時の君・ヌサカーン・サイレンスを仲間にした"
+        },
+        "schinese": {
+          "name": "妖魔的华丽生活",
+          "description": "让佐兹马、白蔷薇、伊鲁敦、零、梅萨辛、时之君、努萨坎、赛雷斯成为伙伴"
+        }
+      }
+    },
+    "PartyMeka": {
+      "translations": {
+        "english": {
+          "name": "Technological Comrades",
+          "description": "Had Leonard, ZEKE, BJ&K, Engineer Car, pzkwN, T260, and Rabbit join your party."
+        },
+        "japanese": {
+          "name": "機械仕掛けの仲間たち",
+          "description": "レオナルド・ナカジマ零式・BJ&K・特殊工作車・pzkwV・T260・ラビットを仲間にした"
+        },
+        "schinese": {
+          "name": "机器装置伙伴们",
+          "description": "让李奥纳多、中岛零式、BJ&K、特殊工作车、pzkwV、T260、兔子成为伙伴"
+        }
+      }
+    },
+    "PartyMonster": {
+      "translations": {
+        "english": {
+          "name": "Monsters",
+          "description": "Had Thunder, Suzaku, Slime, Kylin, Red Turnip, Sei, Riki, and Cotton join your party."
+        },
+        "japanese": {
+          "name": "モンスター",
+          "description": "サンダー・朱雀・スライム・麒麟・赤カブ・済王・クーン・コットンを仲間にした"
+        },
+        "schinese": {
+          "name": "怪物",
+          "description": "让桑达、朱雀、史莱姆、麒麟、红芜菁、济王、肯、柯顿成为伙伴"
+        }
+      }
+    },
+    "PartyFeionMeiren": {
+      "translations": {
+        "english": {
+          "name": "Red Threads",
+          "description": "Had Fei-on and Mei-ling join your party."
+        },
+        "japanese": {
+          "name": "赤い糸",
+          "description": "フェイオン・メイレンを仲間にした"
+        },
+        "schinese": {
+          "name": "红丝线",
+          "description": "让斐翁、美莲成为伙伴"
+        }
+      }
+    },
+    "PartyCaptHamilton": {
+      "translations": {
+        "english": {
+          "name": "Special Operative",
+          "description": "Had Capt. Hamilton join your party."
+        },
+        "japanese": {
+          "name": "特別戦闘任務艦",
+          "description": "艦長を仲間にした"
+        },
+        "schinese": {
+          "name": "特别战斗任务舰",
+          "description": "让舰长成为伙伴"
+        }
+      }
+    },
+    "PartyRouge": {
+      "translations": {
+        "english": {
+          "name": "The Chosen One",
+          "description": "Had Rouge join your party."
+        },
+        "japanese": {
+          "name": "宿命を背負いし者",
+          "description": "ルージュを仲間にした"
+        },
+        "schinese": {
+          "name": "背负宿命之人",
+          "description": "让露朱成为伙伴"
+        }
+      }
+    },
+    "RegionAll": {
+      "translations": {
+        "english": {
+          "name": "Pathfinder",
+          "description": "Visited all regions."
+        },
+        "japanese": {
+          "name": "領域を知る者",
+          "description": "すべてのリージョンに訪れた"
+        },
+        "schinese": {
+          "name": "知晓领域之人",
+          "description": "造访所有地区"
+        }
+      }
+    },
+    "Renkei5First": {
+      "translations": {
+        "english": {
+          "name": "Combo Artist",
+          "description": "Performed a five-technique combo for the first time."
+        },
+        "japanese": {
+          "name": "技術点",
+          "description": "初めて連携技で5連携した"
+        },
+        "schinese": {
+          "name": "技术点",
+          "description": "第一次发动 5 连携技"
+        }
+      }
+    },
+    "Tenbai": {
+      "translations": {
+        "english": {
+          "name": "Goldsmith",
+          "description": "Sold gold for a certain amount of credits or more."
+        },
+        "japanese": {
+          "name": "転売屋",
+          "description": "金の売却で一定額以上儲けた"
+        },
+        "schinese": {
+          "name": "转卖商",
+          "description": "出售金块赚取至少一定金额的金钱"
+        }
+      }
+    },
+    "HyouiSwordGun": {
+      "translations": {
+        "english": {
+          "name": "Indiscriminate Master",
+          "description": "Be possessed by Living Sword or Living Musket."
+        },
+        "japanese": {
+          "name": "無差別憑依",
+          "description": "グリランドリーor魔銃に憑依された"
+        },
+        "schinese": {
+          "name": "随机附身",
+          "description": "被葛里兰多利或魔枪附身"
+        }
+      }
+    },
+    "Hirameki": {
+      "translations": {
+        "english": {
+          "name": "Glimmer Maven",
+          "description": "Glimmered a technique for the first time."
+        },
+        "japanese": {
+          "name": "閃き",
+          "description": "初めて技を閃いた"
+        },
+        "schinese": {
+          "name": "闪悟",
+          "description": "第一次闪悟习得技能"
+        }
+      }
+    },
+    "ChangeFirst": {
+      "translations": {
+        "english": {
+          "name": "First Transformation",
+          "description": "Transformed into a monster for the first time."
+        },
+        "japanese": {
+          "name": "初吸収",
+          "description": "初めてモンスターに変身した"
+        },
+        "schinese": {
+          "name": "初次吸收",
+          "description": "第一次变身成怪物"
+        }
+      }
+    },
+    "MysticItemFirst": {
+      "translations": {
+        "english": {
+          "name": "First Learner",
+          "description": "Infused a monster into a piece of equipment for the first time."
+        },
+        "japanese": {
+          "name": "初憑依",
+          "description": "初めて妖魔武具にモンスターを憑依させた"
+        },
+        "schinese": {
+          "name": "初次附身",
+          "description": "第一次让怪物附身在妖魔装备上"
+        }
+      }
+    },
+    "WPMaster": {
+      "translations": {
+        "english": {
+          "name": "WP Maester",
+          "description": "Mastered a technique for the first time."
+        },
+        "japanese": {
+          "name": "WP達人",
+          "description": "技王冠が初めてついた"
+        },
+        "schinese": {
+          "name": "WP 高手",
+          "description": "第一次戴上技能王冠"
+        }
+      }
+    },
+    "JPMaster": {
+      "translations": {
+        "english": {
+          "name": "JP Maester",
+          "description": "Mastered a spell for the first time."
+        },
+        "japanese": {
+          "name": "JP達人",
+          "description": "術王冠が初めてついた"
+        },
+        "schinese": {
+          "name": "JP 高手",
+          "description": "第一次戴上法术王冠"
+        }
+      }
+    },
+    "TanzerFirst": {
+      "translations": {
+        "english": {
+          "name": "Swallowed Whole",
+          "description": "Swallowed by Tanzer for the first time."
+        },
+        "japanese": {
+          "name": "飲み込まれし者",
+          "description": "初めてタンザーに飲み込まれた"
+        },
+        "schinese": {
+          "name": "遭吞没之人",
+          "description": "第一次被坦瑟吞没"
+        }
+      }
+    },
+    "BattleMania": {
+      "translations": {
+        "english": {
+          "name": "Battle Maniac",
+          "description": "Defeated the masked fiend in Dev 2."
+        },
+        "japanese": {
+          "name": "バトルマニア",
+          "description": "開発2部で仮面の魔神を倒した"
+        },
+        "schinese": {
+          "name": "战斗爱好者",
+          "description": "于第 2 开发部打倒了假面魔神"
+        }
+      }
+    },
+    "Millionaire": {
+      "translations": {
+        "english": {
+          "name": "Moneybags",
+          "description": "Had at least 100,000 credits."
+        },
+        "japanese": {
+          "name": "大富豪",
+          "description": "所持金10万クレジット越えた"
+        },
+        "schinese": {
+          "name": "大富豪",
+          "description": "持有金额达到 10 万克帝以上"
+        }
+      }
+    },
+    "Waza100": {
+      "translations": {
+        "english": {
+          "name": "Technique Performer",
+          "description": "Used techniques 100 times."
+        },
+        "japanese": {
+          "name": "技を極めし者",
+          "description": "100回、技を使った"
+        },
+        "schinese": {
+          "name": "穷究技能之人",
+          "description": "使用了 100 次技能"
+        }
+      }
+    },
+    "Jyutsu100": {
+      "translations": {
+        "english": {
+          "name": "Spellcaster",
+          "description": "Used spells 100 times."
+        },
+        "japanese": {
+          "name": "術を極めし者",
+          "description": "100回、術を使った"
+        },
+        "schinese": {
+          "name": "穷究法术之人",
+          "description": "使用了 100 次法术"
+        }
+      }
+    },
+    "CardAll": {
+      "translations": {
+        "english": {
+          "name": "Arcana Specialist",
+          "description": "Received the gift of Arcane Magic."
+        },
+        "japanese": {
+          "name": "アルカナ・タロー",
+          "description": "秘術の資質を入手した"
+        },
+        "schinese": {
+          "name": "阿尔克那塔罗牌",
+          "description": "获得秘术的资质"
+        }
+      }
+    },
+    "RuneAll": {
+      "translations": {
+        "english": {
+          "name": "Rune Collector",
+          "description": "Received the gift of Rune Magic."
+        },
+        "japanese": {
+          "name": "ルーンの石",
+          "description": "印術の資質を入手した"
+        },
+        "schinese": {
+          "name": "符文石",
+          "description": "获得印术的资质"
+        }
+      }
+    },
+    "MekaBodyAll": {
+      "translations": {
+        "english": {
+          "name": "Mech Fan",
+          "description": "Switched to all mech chassis types."
+        },
+        "japanese": {
+          "name": "ボディマニア",
+          "description": "メカボディタイプすべてに変更した"
+        },
+        "schinese": {
+          "name": "机身狂热者",
+          "description": "更换所有机身种类"
+        }
+      }
+    },
+    "Mariche": {
+      "translations": {
+        "english": {
+          "name": "Unknown Entity",
+          "description": "Transformed into a monster and became Mariche."
+        },
+        "japanese": {
+          "name": "不可知生命体",
+          "description": "モンスター変身にて、マリーチにした"
+        },
+        "schinese": {
+          "name": "未知的生命体",
+          "description": "让怪物变身成摩利支天"
+        }
+      }
+    },
+    "BlackDragon": {
+      "translations": {
+        "english": {
+          "name": "Mountain Guardian",
+          "description": "Transformed into a monster and became a black dragon."
+        },
+        "japanese": {
+          "name": "雪山のガーディアン",
+          "description": "モンスター変身にて、黒竜にした"
+        },
+        "schinese": {
+          "name": "雪山守卫者",
+          "description": "让怪物变身成黑龙"
+        }
+      }
+    },
+    "Abyssbat": {
+      "translations": {
+        "english": {
+          "name": "Ancient Fiend",
+          "description": "Defeated Abyssbat."
+        },
+        "japanese": {
+          "name": "古の魔物",
+          "description": "イクストルを撃破した"
+        },
+        "schinese": {
+          "name": "古老的魔物",
+          "description": "击败依克斯托耳"
+        }
+      }
+    },
+    "LPItemAll": {
+      "translations": {
+        "english": {
+          "name": "Sacrificer",
+          "description": "Purchased all items that can be purchased in exchange for LP."
+        },
+        "japanese": {
+          "name": "生命を捧げし者",
+          "description": "LPを消費して入手できるアイテムをすべて購入した"
+        },
+        "schinese": {
+          "name": "奉献生命之人",
+          "description": "消耗 LP 购买了所有能取得的道具"
+        }
+      }
+    },
+    "BuyAll": {
+      "translations": {
+        "english": {
+          "name": "Shopaholic",
+          "description": "Purchased all types of items sold at shops."
+        },
+        "japanese": {
+          "name": "ショッピング王",
+          "description": "店売りアイテムを全種類購入した"
+        },
+        "schinese": {
+          "name": "购物王",
+          "description": "购买店铺中贩卖的所有种类道具"
+        }
+      }
+    },
+    "Virgil": {
+      "translations": {
+        "english": {
+          "name": "Virgil Bester",
+          "description": "Defeated Virgil in two turns or fewer."
+        },
+        "japanese": {
+          "name": "ヴァジュイールご満悦",
+          "description": "ヴァジュイール戦2ターンクリアした"
+        },
+        "schinese": {
+          "name": "巴朱伊尔大感满足",
+          "description": "在 2 回合以内打败巴朱伊尔"
+        }
+      }
+    },
+    "ShadowAll": {
+      "translations": {
+        "english": {
+          "name": "Shadow Mage",
+          "description": "Received the gift of Shadow Magic."
+        },
+        "japanese": {
+          "name": "影法師",
+          "description": "陰術の資質を入手した"
+        },
+        "schinese": {
+          "name": "影子法师",
+          "description": "获得阴术的资质"
+        }
+      }
+    },
+    "LightAll": {
+      "translations": {
+        "english": {
+          "name": "The Light's Guidance",
+          "description": "Received the gift of Light Magic."
+        },
+        "japanese": {
+          "name": "光の線",
+          "description": "陽術の資質を入手した"
+        },
+        "schinese": {
+          "name": "光线",
+          "description": "获得阳术的资质"
+        }
+      }
+    },
+    "BossBattleChain": {
+      "translations": {
+        "english": {
+          "name": "Pushing Limits",
+          "description": "Defeated the ultimate version of the boss battle chain."
+        },
+        "japanese": {
+          "name": "限界バトル",
+          "description": "ボスバトルチェーンで最強状態を撃破した"
+        },
+        "schinese": {
+          "name": "极限战斗",
+          "description": "在首领连锁战斗中击破最强状态的首领"
+        }
+      }
+    },
+    "Dullahan": {
+      "translations": {
+        "english": {
+          "name": "The Undying",
+          "description": "Transformed into a monster and became a Dullahan."
+        },
+        "japanese": {
+          "name": "不死族の長",
+          "description": "モンスター変身にて、デュラハンにした"
+        },
+        "schinese": {
+          "name": "不死族之首",
+          "description": "让怪物变身成无头骑士"
+        }
+      }
+    }
+  }
+}
