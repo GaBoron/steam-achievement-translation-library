@@ -1,0 +1,764 @@
+{
+  "version": 2,
+  "app_id": "2085000",
+  "variant_id": "default",
+  "languages": [
+    "english",
+    "japanese",
+    "schinese"
+  ],
+  "achievements": {
+    "ACHIEVEMENT_01": {
+      "translations": {
+        "english": {
+          "name": "Tsunanori's Journey",
+          "description": "Finish the game as Tsunanori."
+        },
+        "japanese": {
+          "name": "御堂の旅の終わり",
+          "description": "御堂でクリアした。"
+        },
+        "schinese": {
+          "name": "御堂的旅程终了",
+          "description": "使用御堂通关。"
+        }
+      }
+    },
+    "ACHIEVEMENT_02": {
+      "translations": {
+        "english": {
+          "name": "Ameya's Journey",
+          "description": "Finish the game as Ameya."
+        },
+        "japanese": {
+          "name": "アメイヤの旅の終わり",
+          "description": "アメイヤでクリアした。"
+        },
+        "schinese": {
+          "name": "艾梅亚的旅程终了",
+          "description": "使用艾梅亚通关。"
+        }
+      }
+    },
+    "ACHIEVEMENT_03": {
+      "translations": {
+        "english": {
+          "name": "Siugnas's Journey",
+          "description": "Finish the game as Siugnas."
+        },
+        "japanese": {
+          "name": "シウグナスの旅の終わり",
+          "description": "シウグナスでクリアした。"
+        },
+        "schinese": {
+          "name": "修格纳斯的旅程终了",
+          "description": "使用修格纳斯通关。"
+        }
+      }
+    },
+    "ACHIEVEMENT_04": {
+      "translations": {
+        "english": {
+          "name": "Bonnie and Formina's Journey",
+          "description": "Finish the game as Bonnie and Formina."
+        },
+        "japanese": {
+          "name": "ボーニーとフォルミナの旅の終わり",
+          "description": "ボーニーとフォルミナでクリアした。"
+        },
+        "schinese": {
+          "name": "波妮与弗米娜的旅程终了",
+          "description": "使用波妮与弗米娜通关。"
+        }
+      }
+    },
+    "ACHIEVEMENT_05": {
+      "translations": {
+        "english": {
+          "name": "Diva No. 5's journey",
+          "description": "Finish the game as Diva No. 5."
+        },
+        "japanese": {
+          "name": "ディーヴァ ナンバー５の旅の終わり",
+          "description": "ディーヴァ ナンバー５でクリアした。"
+        },
+        "schinese": {
+          "name": "迪娃编号 5 的旅程终了",
+          "description": "使用迪娃编号 5 通关。"
+        }
+      }
+    },
+    "ACHIEVEMENT_06": {
+      "translations": {
+        "english": {
+          "name": "A New Ally",
+          "description": "Have someone join your retinue for the first time."
+        },
+        "japanese": {
+          "name": "新たなる出会い",
+          "description": "初めて仲間がパーティに参加した。"
+        },
+        "schinese": {
+          "name": "新的际遇",
+          "description": "首次有成员加入队伍。"
+        }
+      }
+    },
+    "ACHIEVEMENT_07": {
+      "translations": {
+        "english": {
+          "name": "Where to Next?",
+          "description": "Visit all places the world has to offer."
+        },
+        "japanese": {
+          "name": "もっと歩きたかった",
+          "description": "この世界を歩き切った。"
+        },
+        "schinese": {
+          "name": "探索意犹未尽",
+          "description": "完全探索了这个世界。"
+        }
+      }
+    },
+    "ACHIEVEMENT_08": {
+      "translations": {
+        "english": {
+          "name": "Miyako City Passport Stamp",
+          "description": "Figure out Matsu's hobby."
+        },
+        "japanese": {
+          "name": "ミヤコ市での旅の証",
+          "description": "ミヤコ鉄道三姉妹の全員と話した。"
+        },
+        "schinese": {
+          "name": "到京市一游的证明",
+          "description": "在京铁道和三姐妹都进行了对话（得知阿松的爱好）。"
+        }
+      }
+    },
+    "ACHIEVEMENT_09": {
+      "translations": {
+        "english": {
+          "name": "Witchdom Pulchra Passport Stamp",
+          "description": "Obtain the Calamity Shard."
+        },
+        "japanese": {
+          "name": "プールクーラでの旅の証",
+          "description": "災厄の欠片を手に入れた。"
+        },
+        "schinese": {
+          "name": "到普尔库拉一游的证明",
+          "description": "获得灾厄的碎片。"
+        }
+      }
+    },
+    "ACHIEVEMENT_10": {
+      "translations": {
+        "english": {
+          "name": "Yomi Passport Stamp",
+          "description": "Save the Dismal King."
+        },
+        "japanese": {
+          "name": "ヨミでの旅の証",
+          "description": "闇の王を救った。"
+        },
+        "schinese": {
+          "name": "到黄泉一游的证明",
+          "description": "拯救了暗之王。"
+        }
+      }
+    },
+    "ACHIEVEMENT_11": {
+      "translations": {
+        "english": {
+          "name": "Mare Nostrum Passport Stamp",
+          "description": "Acquire a sailboat."
+        },
+        "japanese": {
+          "name": "マーレ・ノストラムでの旅の証",
+          "description": "帆船を手に入れた。"
+        },
+        "schinese": {
+          "name": "到玛雷诺斯托拉姆一游的证明",
+          "description": "获得帆船。"
+        }
+      }
+    },
+    "ACHIEVEMENT_12": {
+      "translations": {
+        "english": {
+          "name": "Kosmos Passport Stamp",
+          "description": "Restore peace to the Kosmos."
+        },
+        "japanese": {
+          "name": "コスモスでの旅の証",
+          "description": "コスモスの平和を取り戻した。"
+        },
+        "schinese": {
+          "name": "到克斯摩斯一游的证明",
+          "description": "恢复了克斯摩斯的和平。"
+        }
+      }
+    },
+    "ACHIEVEMENT_13": {
+      "translations": {
+        "english": {
+          "name": "Cinq Passport Stamp",
+          "description": "Assist a single tribe to the bitter end."
+        },
+        "japanese": {
+          "name": "サンクでの旅の証",
+          "description": "最後まで同じ民族に手を貸した。"
+        },
+        "schinese": {
+          "name": "到桑库一游的证明",
+          "description": "直到最后都只帮助同一支民族。"
+        }
+      }
+    },
+    "ACHIEVEMENT_14": {
+      "translations": {
+        "english": {
+          "name": "Cordycep Passport Stamp",
+          "description": "Save Cordycep."
+        },
+        "japanese": {
+          "name": "コルディセップでの旅の証",
+          "description": "コルディセップを救った。"
+        },
+        "schinese": {
+          "name": "到寇尔迪赛普一游的证明",
+          "description": "拯救了寇尔迪赛普。"
+        }
+      }
+    },
+    "ACHIEVEMENT_15": {
+      "translations": {
+        "english": {
+          "name": "Avalon Passport Stamp",
+          "description": "Travel by tram, coach, and motorcar."
+        },
+        "japanese": {
+          "name": "アヴァロンでの旅の証",
+          "description": "路電、馬車、車の三種類全ての乗り物に乗って移動した。"
+        },
+        "schinese": {
+          "name": "到阿瓦隆一游的证明",
+          "description": "搭乘路面电车、马车、汽车三种交通工具移动。"
+        }
+      }
+    },
+    "ACHIEVEMENT_16": {
+      "translations": {
+        "english": {
+          "name": "Delta Base Passport Stamp",
+          "description": "Unlock all routes on the bottom level."
+        },
+        "japanese": {
+          "name": "デルタベースでの旅の証",
+          "description": "下層全ルートを解放した。"
+        },
+        "schinese": {
+          "name": "到三角基地一游的证明",
+          "description": "开启下层全路线。"
+        }
+      }
+    },
+    "ACHIEVEMENT_17": {
+      "translations": {
+        "english": {
+          "name": "Kamala Passport Stamp",
+          "description": "Make the Epuyke bloom."
+        },
+        "japanese": {
+          "name": "カマラでの旅の証",
+          "description": "エプイケの花を咲かせた。"
+        },
+        "schinese": {
+          "name": "到卡玛拉一游的证明",
+          "description": "让艾普伊可的花绽放。"
+        }
+      }
+    },
+    "ACHIEVEMENT_18": {
+      "translations": {
+        "english": {
+          "name": "Grelon Passport Stamp",
+          "description": "Meet Alexandre."
+        },
+        "japanese": {
+          "name": "グレロンでの旅の証",
+          "description": "アレクサンドルに会った。"
+        },
+        "schinese": {
+          "name": "到古雷隆一游的证明",
+          "description": "遇见亚历山大。"
+        }
+      }
+    },
+    "ACHIEVEMENT_19": {
+      "translations": {
+        "english": {
+          "name": "Crowrealm Passport Stamp",
+          "description": "Stop Pandora."
+        },
+        "japanese": {
+          "name": "クロウレルムでの旅の証",
+          "description": "パンドラを停止させた。"
+        },
+        "schinese": {
+          "name": "到克鲁乌王国一游的证明",
+          "description": "终止潘朵拉。"
+        }
+      }
+    },
+    "ACHIEVEMENT_20": {
+      "translations": {
+        "english": {
+          "name": "Providence Passport Stamp",
+          "description": "Save everyone's souls."
+        },
+        "japanese": {
+          "name": "プロヴィデンスでの旅の証",
+          "description": "全ての人の運命を救った。"
+        },
+        "schinese": {
+          "name": "到普罗维登斯一游的证明",
+          "description": "拯救了所有人的命运。"
+        }
+      }
+    },
+    "ACHIEVEMENT_21": {
+      "translations": {
+        "english": {
+          "name": "Vermiglio Passport Stamp",
+          "description": "Purify all the triangle engines and beautify the world."
+        },
+        "japanese": {
+          "name": "ヴェルミーリオでの旅の証",
+          "description": "全ての三角機関を浄化して世界を綺麗にした。"
+        },
+        "schinese": {
+          "name": "到维尔密里欧一游的证明",
+          "description": "净化所有三角形机关让世界变干净。"
+        }
+      }
+    },
+    "ACHIEVEMENT_22": {
+      "translations": {
+        "english": {
+          "name": "Brighthome Passport Stamp",
+          "description": "Seal the cleft overflowing with fiends."
+        },
+        "japanese": {
+          "name": "ブライトホームでの旅の証",
+          "description": "混沌の者が溢れ出てくる穴を塞いだ。"
+        },
+        "schinese": {
+          "name": "到布莱特霍姆一游的证明",
+          "description": "堵住混沌者涌出的洞穴。"
+        }
+      }
+    },
+    "ACHIEVEMENT_23": {
+      "translations": {
+        "english": {
+          "name": "Capitol City Passport Stamp",
+          "description": "Discover Jessica's identity."
+        },
+        "japanese": {
+          "name": "キャピトルシティでの旅の証",
+          "description": "ジェシカの正体を知った。"
+        },
+        "schinese": {
+          "name": "到中心都市一游的证明",
+          "description": "得知洁西卡的真实身份。"
+        }
+      }
+    },
+    "ACHIEVEMENT_24": {
+      "translations": {
+        "english": {
+          "name": "Great Tree Passport Stamp",
+          "description": "Call the eagle five times."
+        },
+        "japanese": {
+          "name": "グレートツリーでの旅の証",
+          "description": "ワシを5回呼んだ。"
+        },
+        "schinese": {
+          "name": "到雄伟巨树一游的证明",
+          "description": "呼唤老鹰五次。"
+        }
+      }
+    },
+    "ACHIEVEMENT_25": {
+      "translations": {
+        "english": {
+          "name": "Junction Passport Stamp",
+          "description": "Travel to ten worlds via the Junction."
+        },
+        "japanese": {
+          "name": "連接領域での旅の証",
+          "description": "連接領域から10個の世界へ移動した。"
+        },
+        "schinese": {
+          "name": "到连接领域一游的证明",
+          "description": "从连接领域动身前往 10 个世界。"
+        }
+      }
+    },
+    "ACHIEVEMENT_26": {
+      "translations": {
+        "english": {
+          "name": "Witness to the Ultimate",
+          "description": "Defeat the ultimate foe."
+        },
+        "japanese": {
+          "name": "真の究極を知る者よ",
+          "description": "究極の敵を倒した。"
+        },
+        "schinese": {
+          "name": "见证究极真谛之人啊",
+          "description": "战胜最终的敌人。"
+        }
+      }
+    },
+    "ACHIEVEMENT_27": {
+      "translations": {
+        "english": {
+          "name": "Thrill Seeker",
+          "description": "Defeat agony incarnate."
+        },
+        "japanese": {
+          "name": "究極を明かし者よ",
+          "description": "生まれし苦悩を倒した。"
+        },
+        "schinese": {
+          "name": "揭示究极之人啊",
+          "description": "战胜诞生的苦恼。"
+        }
+      }
+    },
+    "ACHIEVEMENT_28": {
+      "translations": {
+        "english": {
+          "name": "From the Hip",
+          "description": "Glimmer a tech for the first time."
+        },
+        "japanese": {
+          "name": "初めてのひらめき",
+          "description": "初めて技をひらめいた。"
+        },
+        "schinese": {
+          "name": "初次闪现",
+          "description": "首次闪现技能。"
+        }
+      }
+    },
+    "ACHIEVEMENT_29": {
+      "translations": {
+        "english": {
+          "name": "A Person of Many Hats",
+          "description": "Change roles for the first time."
+        },
+        "japanese": {
+          "name": "ロールが変わった！",
+          "description": "初めてロール変化した。"
+        },
+        "schinese": {
+          "name": "变更头衔！",
+          "description": "首次变更头衔。"
+        }
+      }
+    },
+    "ACHIEVEMENT_30": {
+      "translations": {
+        "english": {
+          "name": "Lifelong Learner",
+          "description": "Learn a role for the first time."
+        },
+        "japanese": {
+          "name": "ロールをおぼえた！",
+          "description": "初めてロールを習得した。"
+        },
+        "schinese": {
+          "name": "习得头衔！",
+          "description": "首次习得头衔。"
+        }
+      }
+    },
+    "ACHIEVEMENT_31": {
+      "translations": {
+        "english": {
+          "name": "All for One",
+          "description": "Perform a United Attack for the first time."
+        },
+        "japanese": {
+          "name": "心を一つに",
+          "description": "初めて連携を発動した。"
+        },
+        "schinese": {
+          "name": "团结一心",
+          "description": "首次发动连携。"
+        }
+      }
+    },
+    "ACHIEVEMENT_32": {
+      "translations": {
+        "english": {
+          "name": "Kick It into Overdrive",
+          "description": "Activate overdrive for the first time."
+        },
+        "japanese": {
+          "name": "初めてのオーバードライブ",
+          "description": "初めてオーバードライブが発動した。"
+        },
+        "schinese": {
+          "name": "初次超速传动",
+          "description": "首次发动超速传动。"
+        }
+      }
+    },
+    "ACHIEVEMENT_33": {
+      "translations": {
+        "english": {
+          "name": "All Eyes on Me",
+          "description": "Perform a showstopper for the first time."
+        },
+        "japanese": {
+          "name": "初めての独壇場",
+          "description": "初めて独壇場が発動した。"
+        },
+        "schinese": {
+          "name": "初次无可匹敌",
+          "description": "首次发动无可匹敌。"
+        }
+      }
+    },
+    "ACHIEVEMENT_34": {
+      "translations": {
+        "english": {
+          "name": "No Mountain Too High",
+          "description": "Complete your first trial."
+        },
+        "japanese": {
+          "name": "初めての試練",
+          "description": "初めて試練を達成した。"
+        },
+        "schinese": {
+          "name": "初次试炼",
+          "description": "首次达成试炼。"
+        }
+      }
+    },
+    "ACHIEVEMENT_35": {
+      "translations": {
+        "english": {
+          "name": "Teacher Knows Best",
+          "description": "Be tutored for the first time."
+        },
+        "japanese": {
+          "name": "初めての修行",
+          "description": "初めて修行した。"
+        },
+        "schinese": {
+          "name": "初次修炼",
+          "description": "首次进行修炼。"
+        }
+      }
+    },
+    "ACHIEVEMENT_36": {
+      "translations": {
+        "english": {
+          "name": "Encyclopedia Monstrua",
+          "description": "Best 100 types of foes."
+        },
+        "japanese": {
+          "name": "歴戦の勇者",
+          "description": "100種の敵に勝利した。"
+        },
+        "schinese": {
+          "name": "身经百战的勇者",
+          "description": "战胜 100 种敌人。"
+        }
+      }
+    },
+    "ACHIEVEMENT_37": {
+      "translations": {
+        "english": {
+          "name": "United We Stand",
+          "description": "Perform 100 United Attacks."
+        },
+        "japanese": {
+          "name": "絆を力に",
+          "description": "100回連携が発動した。"
+        },
+        "schinese": {
+          "name": "化羁绊为力量",
+          "description": "发动 100 次连携。"
+        }
+      }
+    },
+    "ACHIEVEMENT_38": {
+      "translations": {
+        "english": {
+          "name": "Overdrive Virtuoso",
+          "description": "Activate overdrive 100 times."
+        },
+        "japanese": {
+          "name": "再連携の達人",
+          "description": "100回オーバードライブが発動した。"
+        },
+        "schinese": {
+          "name": "一再连携的高手",
+          "description": "发动 100 次超速传动。"
+        }
+      }
+    },
+    "ACHIEVEMENT_39": {
+      "translations": {
+        "english": {
+          "name": "One Among Many",
+          "description": "Raise one tech to max rank."
+        },
+        "japanese": {
+          "name": "まだ一つ目だ",
+          "description": "一つの技を究めた。"
+        },
+        "schinese": {
+          "name": "一技到底",
+          "description": "将 1 项技能修炼至最高等级。"
+        }
+      }
+    },
+    "ACHIEVEMENT_40": {
+      "translations": {
+        "english": {
+          "name": "Barter Master",
+          "description": "Make 100 trades."
+        },
+        "japanese": {
+          "name": "交換の達人",
+          "description": "トレードを100回した。"
+        },
+        "schinese": {
+          "name": "交易高手",
+          "description": "交易 100 次。"
+        }
+      }
+    },
+    "ACHIEVEMENT_41": {
+      "translations": {
+        "english": {
+          "name": "Indomitable",
+          "description": "Max out your Trial Rank."
+        },
+        "japanese": {
+          "name": "試練の達人",
+          "description": "試練ランクが最高になった。"
+        },
+        "schinese": {
+          "name": "试炼高手",
+          "description": "达到最高试炼等级。"
+        }
+      }
+    },
+    "ACHIEVEMENT_42": {
+      "translations": {
+        "english": {
+          "name": "The Pursuit of Perfection",
+          "description": "Raise any attribute to 99."
+        },
+        "japanese": {
+          "name": "やったね極めたよ",
+          "description": "いずれかの能力値が99になった。"
+        },
+        "schinese": {
+          "name": "登峰造极",
+          "description": "任意能力值达到 99。"
+        }
+      }
+    },
+    "ACHIEVEMENT_43": {
+      "translations": {
+        "english": {
+          "name": "No Tech Left Behind",
+          "description": "Use all glimmered techs."
+        },
+        "japanese": {
+          "name": "技の達人",
+          "description": "全てのひらめき技を使った。"
+        },
+        "schinese": {
+          "name": "技能高手",
+          "description": "使用过所有闪现技能。"
+        }
+      }
+    },
+    "ACHIEVEMENT_44": {
+      "translations": {
+        "english": {
+          "name": "Tactics SaGa",
+          "description": "Emerge victorious with all formations."
+        },
+        "japanese": {
+          "name": "最高の戦術家",
+          "description": "全ての陣形で戦って勝利した。"
+        },
+        "schinese": {
+          "name": "最强战略家",
+          "description": "使用过所有的阵形对战并赢得胜利。"
+        }
+      }
+    },
+    "ACHIEVEMENT_45": {
+      "translations": {
+        "english": {
+          "name": "R&D",
+          "description": "Acquire 100 different types of armaments."
+        },
+        "japanese": {
+          "name": "壮大なる道草",
+          "description": "100種の装備品を手に入れた。"
+        },
+        "schinese": {
+          "name": "壮大的歧路",
+          "description": "获得 100 种装备。"
+        }
+      }
+    },
+    "ACHIEVEMENT_46": {
+      "translations": {
+        "english": {
+          "name": "Triangular World",
+          "description": "Do a ritgram puzzle for the first time."
+        },
+        "japanese": {
+          "name": "三角形の世界",
+          "description": "初めてのリトグラムを遊んだ。"
+        },
+        "schinese": {
+          "name": "三角形的世界",
+          "description": "首次游玩石版拼图。"
+        }
+      }
+    },
+    "ACHIEVEMENT_47": {
+      "translations": {
+        "english": {
+          "name": "Triangular World Redux",
+          "description": "Solve a designated placements ritgram puzzle for the first time."
+        },
+        "japanese": {
+          "name": "続・三角形の世界",
+          "description": "リトグラムで初めて特定配置の問題を解いた。"
+        },
+        "schinese": {
+          "name": "（续）三角形的世界",
+          "description": "首次用石版拼图解决特定配置问题。"
+        }
+      }
+    }
+  }
+}
