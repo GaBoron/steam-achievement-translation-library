@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_1088710.json"`
-Source SHA-256: `"a46bbd14ede6a351251fd5d0c52e0219753362313761de7931d6ec831e370d2a"`
+Source SHA-256: `"788316d1484d739a648c0f1688a3ec78fe813a3524f531107f42990d378cf5af"`
 Added: 50; Changed: 0; Removed: 0
 
 ## Added: `"ACHIEVEMENT_0"`
@@ -685,7 +685,7 @@ Added: 50; Changed: 0; Removed: 0
 - **english:** `"Hit 2 panels with one ball in the Hard Game at the batting cage."`
 - **japanese:** `"バッティングセンター、ハードコースで二枚抜きをきめた。"`
 - **koreana:** `"배팅 센터의 하드 코스에서 2개 제거를 달성했다."`
-- **schinese:** `"在打击练习中心的 HARD 赛程中同时命中相邻靶心"`
+- **schinese:** `"在打击练习中心的 HARD 赛程中，用一球同时击中两块靶板"`
 - **tchinese:** `"在打擊練習中心的HARD賽程中同時命中相鄰靶心"`
 
 ## Added: `"ACHIEVEMENT_38"`
