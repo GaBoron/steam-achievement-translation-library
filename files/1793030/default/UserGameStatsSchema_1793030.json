@@ -1,0 +1,748 @@
+{
+  "version": 2,
+  "app_id": "1793030",
+  "variant_id": "default",
+  "languages": [
+    "english",
+    "japanese",
+    "schinese"
+  ],
+  "achievements": {
+    "ClearWithAllDS": {
+      "translations": {
+        "english": {
+          "name": "True Power",
+          "description": "Defeated Saruin after proffering up all the Fatestones."
+        },
+        "japanese": {
+          "name": "真の力を超えた者",
+          "description": "ディステニィストーンを全て捧げた状態でサルーインを撃破した"
+        },
+        "schinese": {
+          "name": "超越真正力量者",
+          "description": "在献出所有命运石的状态下击败了沙鲁因"
+        }
+      }
+    },
+    "Clear": {
+      "translations": {
+        "english": {
+          "name": "A Hero's Path",
+          "description": "Completed the game with one of the eight protagonists."
+        },
+        "japanese": {
+          "name": "それぞれの英雄譚",
+          "description": "8人の主人公のうち、1人をクリアした"
+        },
+        "schinese": {
+          "name": "各自的英雄传说",
+          "description": "通关 8 名主角当中的其中 1 人"
+        }
+      }
+    },
+    "ClearSaruin": {
+      "translations": {
+        "english": {
+          "name": "Bester of Destruction",
+          "description": "Defeated Saruin."
+        },
+        "japanese": {
+          "name": "破壊の神を討つ者",
+          "description": "サルーインを撃破した"
+        },
+        "schinese": {
+          "name": "讨伐破坏之神者",
+          "description": "击败了沙鲁因"
+        }
+      }
+    },
+    "ClearDes": {
+      "translations": {
+        "english": {
+          "name": "Cheater of Death",
+          "description": "Defeated Death."
+        },
+        "japanese": {
+          "name": "死者の王を討つ者",
+          "description": "デスを撃破した"
+        },
+        "schinese": {
+          "name": "讨伐死者之王者",
+          "description": "击败了死魍"
+        }
+      }
+    },
+    "ClearSherah": {
+      "translations": {
+        "english": {
+          "name": "Conqueror of Darkness",
+          "description": "Defeated Schirach."
+        },
+        "japanese": {
+          "name": "闇の女王を討つ者",
+          "description": "シェラハを撃破した"
+        },
+        "schinese": {
+          "name": "讨伐暗之女王者",
+          "description": "击败了雪拉哈"
+        }
+      }
+    },
+    "PartyDarkAldra": {
+      "translations": {
+        "english": {
+          "name": "The Heartbroken Mage",
+          "description": "Had Aldora join the party."
+        },
+        "japanese": {
+          "name": "悲恋の魔術士",
+          "description": "アルドラを仲間にした"
+        },
+        "schinese": {
+          "name": "悲恋的魔术师",
+          "description": "阿尔多菈成为了同伴"
+        }
+      }
+    },
+    "PartyMonica": {
+      "translations": {
+        "english": {
+          "name": "Knight of the Imperial Guard",
+          "description": "Had Monica join the party."
+        },
+        "japanese": {
+          "name": "帝国親衛隊の騎士",
+          "description": "モニカを仲間にした"
+        },
+        "schinese": {
+          "name": "帝国亲卫队的骑士",
+          "description": "莫妮卡成为了同伴"
+        }
+      }
+    },
+    "PartyFlamma": {
+      "translations": {
+        "english": {
+          "name": "Knights' Advisor",
+          "description": "Had Flammar join the party."
+        },
+        "japanese": {
+          "name": "騎士団の術法顧問",
+          "description": "フラーマを仲間にした"
+        },
+        "schinese": {
+          "name": "骑士团的法术顾问",
+          "description": "芙拉玛成为了同伴"
+        }
+      }
+    },
+    "PartyMarine": {
+      "translations": {
+        "english": {
+          "name": "Maiden of Yucomb",
+          "description": "Had Marina join the party."
+        },
+        "japanese": {
+          "name": "ウコムのしもべ",
+          "description": "マリーンを仲間にした"
+        },
+        "schinese": {
+          "name": "尤科姆的仆人",
+          "description": "玛琳成为了同伴"
+        }
+      }
+    },
+    "PartySheryl": {
+      "translations": {
+        "english": {
+          "name": "Avatar of Despair",
+          "description": "Had Schiele join the party."
+        },
+        "japanese": {
+          "name": "不幸を呼ぶ女",
+          "description": "シェリルを仲間にした"
+        },
+        "schinese": {
+          "name": "招致不幸的女人",
+          "description": "谢丽尔成为了同伴"
+        }
+      }
+    },
+    "PartySilver": {
+      "translations": {
+        "english": {
+          "name": "The Legendary Pirate",
+          "description": "Had Captain Silver join the party."
+        },
+        "japanese": {
+          "name": "伝説の海賊",
+          "description": "海賊シルバーを仲間にした"
+        },
+        "schinese": {
+          "name": "传说的海盗",
+          "description": "海盗希洛瓦成为了同伴"
+        }
+      }
+    },
+    "ClearRg": {
+      "translations": {
+        "english": {
+          "name": "A Thousand Floors Later...",
+          "description": "Reached the 1000th level of Purgatory."
+        },
+        "japanese": {
+          "name": "煉獄・回廊1000階到達",
+          "description": "煉獄の1000階に辿り着いた"
+        },
+        "schinese": {
+          "name": "到达炼狱·回廊 1000 层",
+          "description": "到达炼狱的第 1000 层"
+        }
+      }
+    },
+    "Haolahn": {
+      "translations": {
+        "english": {
+          "name": "Will This Be on the Test?",
+          "description": "Listened to all the Minstrel's stories."
+        },
+        "japanese": {
+          "name": "語り尽くしました！",
+          "description": "詩人の語りを全部聞いた"
+        },
+        "schinese": {
+          "name": "说完了！",
+          "description": "听完了诗人的全部讲述"
+        }
+      }
+    },
+    "Oberon": {
+      "translations": {
+        "english": {
+          "name": "Fae Blessing",
+          "description": "Placed all the spirits on the throne in Faerie's Groves."
+        },
+        "japanese": {
+          "name": "妖精王の祝福",
+          "description": "妖精の森の玉座にすべての精霊珠を捧げた"
+        },
+        "schinese": {
+          "name": "妖精王的祝福",
+          "description": "已将所有精灵珠献给妖精森林的宝座"
+        }
+      }
+    },
+    "ClassLevel6": {
+      "translations": {
+        "english": {
+          "name": "Class Is Now In Session",
+          "description": "Reached class level 6 for the first time."
+        },
+        "japanese": {
+          "name": "修練の極み",
+          "description": "初めてクラスレベル6に到達した"
+        },
+        "schinese": {
+          "name": "修炼的最高境界",
+          "description": "第一次达到职业等级 6"
+        }
+      }
+    },
+    "AlbeltBusin": {
+      "translations": {
+        "english": {
+          "name": "Relics of Mirsa",
+          "description": "Received Mirsa's armor."
+        },
+        "japanese": {
+          "name": "ミルザの遺品",
+          "description": "武神の鎧を入手した"
+        },
+        "schinese": {
+          "name": "米尔札的遗物",
+          "description": "已取得武神之铠"
+        }
+      }
+    },
+    "ClearMummy": {
+      "translations": {
+        "english": {
+          "name": "Valiant Rescuer",
+          "description": "Ushered all passengers to safety."
+        },
+        "japanese": {
+          "name": "全員避難！",
+          "description": "全ての乗客を避難させた"
+        },
+        "schinese": {
+          "name": "全员疏散！",
+          "description": "已疏散所有乘客"
+        }
+      }
+    },
+    "ClearSoulDrain": {
+      "translations": {
+        "english": {
+          "name": "I'm So Gutted",
+          "description": "Expelled Soulgutter."
+        },
+        "japanese": {
+          "name": "魂の冒涜は許さない",
+          "description": "ソウルドレインを追放した"
+        },
+        "schinese": {
+          "name": "绝不容许亵渎灵魂",
+          "description": "已放逐灵魂抽取"
+        }
+      }
+    },
+    "ClearJewelBeast": {
+      "translations": {
+        "english": {
+          "name": "A Girl's Worst Friend",
+          "description": "Defeated the Jewel Beast."
+        },
+        "japanese": {
+          "name": "宝石獣を討つ者",
+          "description": "ジュエルビーストを撃破した"
+        },
+        "schinese": {
+          "name": "讨伐宝石兽者",
+          "description": "击败了宝石兽"
+        }
+      }
+    },
+    "PartyStatus70": {
+      "translations": {
+        "english": {
+          "name": "Overachiever",
+          "description": "Increased one of a party member's attributes to 70 or greater."
+        },
+        "japanese": {
+          "name": "実力者",
+          "description": "パーティメンバーのステータスパラメータの一つを70以上にした"
+        },
+        "schinese": {
+          "name": "实力高强者",
+          "description": "已将队员的任意一种能力值提升至至少 70"
+        }
+      }
+    },
+    "IceSword": {
+      "translations": {
+        "english": {
+          "name": "On Thin Ice",
+          "description": "Obtained the Ice Sword."
+        },
+        "japanese": {
+          "name": "ねんがんの　アイスソードをてにいれたぞ！",
+          "description": "アイスソードを入手した"
+        },
+        "schinese": {
+          "name": "得到梦寐以求的冰剑了！",
+          "description": "已取得冰剑"
+        }
+      }
+    },
+    "Renkei5": {
+      "translations": {
+        "english": {
+          "name": "All Together Now!",
+          "description": "Performed a five-person combination."
+        },
+        "japanese": {
+          "name": "美しい連携がいま、はじまる！",
+          "description": "メンバー5人による連携を発生させた"
+        },
+        "schinese": {
+          "name": "现在开始美丽的连携！",
+          "description": "已发动队员 5 人连携"
+        }
+      }
+    },
+    "SplFusion": {
+      "translations": {
+        "english": {
+          "name": "Spell Synthesizer",
+          "description": "Synthesized a spell."
+        },
+        "japanese": {
+          "name": "術研究の徒",
+          "description": "合成術を1つ作り出した"
+        },
+        "schinese": {
+          "name": "法术研究之徒",
+          "description": "已创造出 1 种合成法术"
+        }
+      }
+    },
+    "SoubiCustomize": {
+      "translations": {
+        "english": {
+          "name": "Upgrade Complete",
+          "description": "Upgraded or enhanced a weapon or piece of armor."
+        },
+        "japanese": {
+          "name": "改造はじめました！",
+          "description": "武器や防具の補強や強化等をした"
+        },
+        "schinese": {
+          "name": "开始改造了！",
+          "description": "已强化武器或防具"
+        }
+      }
+    },
+    "RgCharaAll": {
+      "translations": {
+        "english": {
+          "name": "Hey, I Remember You",
+          "description": "Met a character in the Netherworld."
+        },
+        "japanese": {
+          "name": "彼岸の先に…",
+          "description": "冥府で姿を見せるキャラクターを登場させた"
+        },
+        "schinese": {
+          "name": "在彼岸的另一头……",
+          "description": "已让在冥府现身的角色登场"
+        }
+      }
+    },
+    "DesDeal": {
+      "translations": {
+        "english": {
+          "name": "I Didn't Need It Anyway",
+          "description": "Received something from Death at a terrible price."
+        },
+        "japanese": {
+          "name": "命の取り引き",
+          "description": "デスから代償と引き換えに何かを得た"
+        },
+        "schinese": {
+          "name": "交换生命",
+          "description": "已付出代价从死魍那边取得某种东西"
+        }
+      }
+    },
+    "FormationAll": {
+      "translations": {
+        "english": {
+          "name": "Form Ranks!",
+          "description": "Activated all vortices."
+        },
+        "japanese": {
+          "name": "神々との親交",
+          "description": "すべての陣を発生させた"
+        },
+        "schinese": {
+          "name": "与诸神的深厚交情",
+          "description": "已发动所有的阵"
+        }
+      }
+    },
+    "LegendClass": {
+      "translations": {
+        "english": {
+          "name": "I'm Kind of a Big Deal",
+          "description": "Earned the right to call yourself a legendary class."
+        },
+        "japanese": {
+          "name": "受け継がれし職能",
+          "description": "いずれかの伝説クラスを名乗った"
+        },
+        "schinese": {
+          "name": "继承的职业能力",
+          "description": "已取得其中一种传说职业的头衔"
+        }
+      }
+    },
+    "ShopLevelMax": {
+      "translations": {
+        "english": {
+          "name": "Shopping Spree",
+          "description": "Increased three shop levels to their maximum."
+        },
+        "japanese": {
+          "name": "買物王",
+          "description": "３つのショップレベルを最大にした"
+        },
+        "schinese": {
+          "name": "购物王",
+          "description": "已将 3 个商店提升至最高等级"
+        }
+      }
+    },
+    "ClearKajuen": {
+      "translations": {
+        "english": {
+          "name": "The Apple of Mine Eye",
+          "description": "Completed the orchard event in Altours."
+        },
+        "japanese": {
+          "name": "今年は大豊作だ！",
+          "description": "アルツール果樹園イベントをクリアした"
+        },
+        "schinese": {
+          "name": "今年大丰收！",
+          "description": "阿鲁兹尔果树园事件成功通关"
+        }
+      }
+    },
+    "Ruby": {
+      "translations": {
+        "english": {
+          "name": "Ruby Guardian",
+          "description": "Received the Ruby of Fire."
+        },
+        "japanese": {
+          "name": "ルビーの守護者",
+          "description": "火のルビーを入手した"
+        },
+        "schinese": {
+          "name": "红宝石的守护者",
+          "description": "已取得火之红宝石"
+        }
+      }
+    },
+    "Aquamarine": {
+      "translations": {
+        "english": {
+          "name": "Aquamarine Guardian",
+          "description": "Received the Aquamarine."
+        },
+        "japanese": {
+          "name": "アクアマリンの守護者",
+          "description": "水のアクアマリンを入手した"
+        },
+        "schinese": {
+          "name": "海蓝宝石的守护者",
+          "description": "已取得水之海蓝宝石"
+        }
+      }
+    },
+    "Topaz": {
+      "translations": {
+        "english": {
+          "name": "Topaz Guardian",
+          "description": "Received the Topaz of Earth."
+        },
+        "japanese": {
+          "name": "トパーズの守護者",
+          "description": "土のトパーズを入手した"
+        },
+        "schinese": {
+          "name": "黄玉的守护者",
+          "description": "已取得土之黄玉"
+        }
+      }
+    },
+    "Opal": {
+      "translations": {
+        "english": {
+          "name": "Opal Guardian",
+          "description": "Received the Opal of Wind."
+        },
+        "japanese": {
+          "name": "オパールの守護者",
+          "description": "風のオパールを入手した"
+        },
+        "schinese": {
+          "name": "蛋白石的守护者",
+          "description": "已取得风之蛋白石"
+        }
+      }
+    },
+    "Diamond": {
+      "translations": {
+        "english": {
+          "name": "Diamond Guardian",
+          "description": "Received the Diamond of Light."
+        },
+        "japanese": {
+          "name": "ダイアモンドの守護者",
+          "description": "光のダイアモンドを入手した"
+        },
+        "schinese": {
+          "name": "钻石的守护者",
+          "description": "已取得光之钻石"
+        }
+      }
+    },
+    "Blackdiamond": {
+      "translations": {
+        "english": {
+          "name": "Black Diamond Guardian",
+          "description": "Received the Diamond of Darkness."
+        },
+        "japanese": {
+          "name": "ブラックダイアの守護者",
+          "description": "闇のブラックダイアを入手した"
+        },
+        "schinese": {
+          "name": "黑钻的守护者",
+          "description": "已取得暗之黑钻"
+        }
+      }
+    },
+    "Moonstone": {
+      "translations": {
+        "english": {
+          "name": "Moonstone Guardian",
+          "description": "Received the Moonstone."
+        },
+        "japanese": {
+          "name": "ムーンストーンの守護者",
+          "description": "気のムーンストーンを入手した"
+        },
+        "schinese": {
+          "name": "月光石的守护者",
+          "description": "已取得气之月光石"
+        }
+      }
+    },
+    "Obsidian": {
+      "translations": {
+        "english": {
+          "name": "Obsidian Guardian",
+          "description": "Received the Obsidian Sword."
+        },
+        "japanese": {
+          "name": "オブシダンの守護者",
+          "description": "邪のオブシダンソードを入手した"
+        },
+        "schinese": {
+          "name": "黑曜石的守护者",
+          "description": "已取得邪之黑曜石之剑"
+        }
+      }
+    },
+    "Emerald": {
+      "translations": {
+        "english": {
+          "name": "Emerald Guardian",
+          "description": "Received the Emerald of Evil."
+        },
+        "japanese": {
+          "name": "エメラルドの守護者",
+          "description": "魔のエメラルドを入手した"
+        },
+        "schinese": {
+          "name": "绿宝石的守护者",
+          "description": "已取得魔之绿宝石"
+        }
+      }
+    },
+    "Amethyst": {
+      "translations": {
+        "english": {
+          "name": "Amethyst Guardian",
+          "description": "Received the Amethyst of Visions."
+        },
+        "japanese": {
+          "name": "アメジストの守護者",
+          "description": "幻のアメジストを入手した"
+        },
+        "schinese": {
+          "name": "紫水晶的守护者",
+          "description": "已取得幻之紫水晶"
+        }
+      }
+    },
+    "ClearGoldMine": {
+      "translations": {
+        "english": {
+          "name": "Savior of the Mines",
+          "description": "Rescued all people fleeing from the Aurefont mines."
+        },
+        "japanese": {
+          "name": "全員救出！",
+          "description": "ゴールドマイン鉱山で逃げ遅れた人々を全員助けた"
+        },
+        "schinese": {
+          "name": "救出所有人！",
+          "description": "已救出所有受困于金矿山来不及逃生的人"
+        }
+      }
+    },
+    "DeclineHonorDecoration": {
+      "translations": {
+        "english": {
+          "name": "Money Before Fame",
+          "description": "Declined the title of Honorary Knight."
+        },
+        "japanese": {
+          "name": "名誉より金",
+          "description": "名誉騎士の称号を辞退した"
+        },
+        "schinese": {
+          "name": "黄金大于名誉",
+          "description": "已辞掉名誉骑士的称号"
+        }
+      }
+    },
+    "ClearDknWithNeidhart": {
+      "translations": {
+        "english": {
+          "name": "Kayakith Lebita",
+          "description": "Defeated the dragon knight with Neidhart."
+        },
+        "japanese": {
+          "name": "カヤキス レビタ",
+          "description": "ナイトハルトで竜騎士を倒した"
+        },
+        "schinese": {
+          "name": "卡雅基斯·雷比塔",
+          "description": "靠奈德哈特打倒了龙骑士"
+        }
+      }
+    },
+    "WarriorOfNieca": {
+      "translations": {
+        "english": {
+          "name": "Scion of Nisa",
+          "description": "All characters were referred to as \"Warriors of Nisa\" in Nisa Cavern."
+        },
+        "japanese": {
+          "name": "ニーサの戦士",
+          "description": "ニーサの洞窟で全員に「ニーサの戦士」と呼ばれた"
+        },
+        "schinese": {
+          "name": "妮莎的战士",
+          "description": "在妮莎的洞窟被所有人称为「妮莎的战士」"
+        }
+      }
+    },
+    "Treasure": {
+      "translations": {
+        "english": {
+          "name": "Treasure Taker",
+          "description": "Found the treasure."
+        },
+        "japanese": {
+          "name": "お宝発見！",
+          "description": "財宝を入手した"
+        },
+        "schinese": {
+          "name": "发现宝藏！",
+          "description": "已取得财宝"
+        }
+      }
+    },
+    "GameOverNeville": {
+      "translations": {
+        "english": {
+          "name": "Liar, Liar, Pants on Fire",
+          "description": "Said the wrong password and met with the Game Over screen."
+        },
+        "japanese": {
+          "name": "嘘つきって大嫌いなの",
+          "description": "合言葉を間違えてゲームオーバーになった"
+        },
+        "schinese": {
+          "name": "最讨厌骗子了",
+          "description": "弄错暗号而导致游戏结束"
+        }
+      }
+    }
+  }
+}
