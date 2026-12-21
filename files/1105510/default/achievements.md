@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_1105510.json"`
-Source SHA-256: `"d13a737adf4772a47a9330e864950bf0df1db0678ddf14608ca7dfd61a59c60e"`
+Source SHA-256: `"e0f4fd47d492b1c6cd22b96697f47f7f9ad97c946aec8c5cedb5136792baeb83"`
 Added: 56; Changed: 0; Removed: 0
 
 ## Added: `"ACHIEVEMENT_0"`
@@ -757,7 +757,7 @@ Added: 56; Changed: 0; Removed: 0
 - **english:** `"Defeat 50 enemies with My Meteor Tackle."`
 - **japanese:** `"俺流　流星タックルを５０回きめた"`
 - **koreana:** `"시나다류 유성 태클을 50회 적중시켰다"`
-- **schinese:** `"使用自创流星擒抱打倒 50 人"`
+- **schinese:** `"成功使出 50 次自创流星擒抱"`
 - **tchinese:** `"使用自創流星擒抱打倒５０人"`
 
 ## Added: `"ACHIEVEMENT_42"`
