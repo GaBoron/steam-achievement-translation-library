@@ -1,0 +1,647 @@
+{
+  "version": 2,
+  "app_id": "1668540",
+  "variant_id": "default",
+  "languages": [
+    "english",
+    "schinese"
+  ],
+  "achievements": {
+    "TROPHY5_PLATINUM": {
+      "translations": {
+        "english": {
+          "name": "The Trails We Walked",
+          "description": "Obtained all achievements."
+        },
+        "schinese": {
+          "name": "THE LEGEND OF HEROES",
+          "description": "获得了所有成就。"
+        }
+      }
+    },
+    "TROPHY5_CLEAR_ALLMISSION": {
+      "translations": {
+        "english": {
+          "name": "Lover of Reverie",
+          "description": "Accomplished all Master Missions and received compensation. (Excludes Coda Content)"
+        },
+        "schinese": {
+          "name": "创始探求者",
+          "description": "完成所有主要任务，并领取报酬（EX 除外）。"
+        }
+      }
+    },
+    "TROPHY5_MAX_APRANK": {
+      "translations": {
+        "english": {
+          "name": "Indomitable Liberator",
+          "description": "Reached Liberation Rank S."
+        },
+        "schinese": {
+          "name": "不屈的解放者",
+          "description": "解放阶级达到「S」。"
+        }
+      }
+    },
+    "TROPHY5_CLEAR_NIGHTMARE": {
+      "translations": {
+        "english": {
+          "name": "Your Worst Nightmare",
+          "description": "Cleared the game on Nightmare difficulty."
+        },
+        "schinese": {
+          "name": "地狱之荣冠",
+          "description": "以「NIGHTMARE」以上难度完成游戏。"
+        }
+      }
+    },
+    "TROPHY5_COMP_QUEST": {
+      "translations": {
+        "english": {
+          "name": "I Dream of You",
+          "description": "Had all daydreams. (Excludes Coda Content/DLC Episodes)"
+        },
+        "schinese": {
+          "name": "额外篇章观测者",
+          "description": "观看所有额外篇章（EX/DLC 额外篇章除外）。"
+        }
+      }
+    },
+    "TROPHY5_COMP_BATTLENOTE": {
+      "translations": {
+        "english": {
+          "name": "Encyclopedia Battalica",
+          "description": "Completely filled the battle section of the notebook. (Excludes Coda Content)"
+        },
+        "schinese": {
+          "name": "战斗大师",
+          "description": "收集战斗笔记中的所有信息（EX 除外）。"
+        }
+      }
+    },
+    "TROPHY5_GETALL_TREASURE": {
+      "translations": {
+        "english": {
+          "name": "Coffer Chaser",
+          "description": "Opened all treasure chests. (Excludes Reverie Corridor Daydreams)"
+        },
+        "schinese": {
+          "name": "宝藏猎人",
+          "description": "打开所有宝箱（梦幻回廊和额外篇章除外）。"
+        }
+      }
+    },
+    "TROPHY5_COMP_CHARANOTE": {
+      "translations": {
+        "english": {
+          "name": "Chatterbox",
+          "description": "Completely filled the character section of the notebook. (Excludes Coda Content)"
+        },
+        "schinese": {
+          "name": "人物大师",
+          "description": "收集人物笔记中的所有信息（EXTRA 除外）。"
+        }
+      }
+    },
+    "TROPHY5_COMP_COOKINGNOTE": {
+      "translations": {
+        "english": {
+          "name": "Grill Master",
+          "description": "Completely filled the recipe section of the notebook. (Excludes Coda Content)"
+        },
+        "schinese": {
+          "name": "炎之料理人",
+          "description": "收集料理笔记中所有信息（EX 除外）。"
+        }
+      }
+    },
+    "TROPHY5_COMP_FISHINGNOTE": {
+      "translations": {
+        "english": {
+          "name": "Fish Fear Me",
+          "description": "Completely filled the fishing section of the notebook. (All 26 Species of Fish + Rod Lv. Max)"
+        },
+        "schinese": {
+          "name": "真·爆钓王",
+          "description": "填满钓鱼笔记（钓齐 26 种鱼，并将钓竿升至最高等级）。"
+        }
+      }
+    },
+    "TROPHY5_COMP_BOOKNOTE": {
+      "translations": {
+        "english": {
+          "name": "Page Turner",
+          "description": "Completely filled the books section of the notebook. (Excludes Marksman of the Moonless Morn)"
+        },
+        "schinese": {
+          "name": "狂热书虫",
+          "description": "收集书籍笔记中所有信息（《晓暗射手春岚》除外）。"
+        }
+      }
+    },
+    "TROPHY5_POMTTO_MASTER": {
+      "translations": {
+        "english": {
+          "name": "PPP! Powerhouse",
+          "description": "Won against all opponents in Pom! Pom! Party!"
+        },
+        "schinese": {
+          "name": "波姆碰大师",
+          "description": "在《波姆碰》中赢过所有人（EX 角色除外）。"
+        }
+      }
+    },
+    "TROPHY5_COMP_VMDEFEAT": {
+      "translations": {
+        "english": {
+          "name": "Advantage Masters",
+          "description": "Won against all opponents in Vantage Masters. (Excludes Gold Sealing Stone and VM Dojo Characters)"
+        },
+        "schinese": {
+          "name": "VM 冠军",
+          "description": "在《VM》中赢过所有人（金色封印石与炎之 VM 道场的角色除外）。"
+        }
+      }
+    },
+    "TROPHY5_GETALL_MQUARTZ": {
+      "translations": {
+        "english": {
+          "name": "The LRC Quartz Consortium",
+          "description": "Collected 55 types of master quartz."
+        },
+        "schinese": {
+          "name": "核心回路收藏家",
+          "description": "收集 55 种核心回路。"
+        }
+      }
+    },
+    "TROPHY5_GETALL_LOSTARTS": {
+      "translations": {
+        "english": {
+          "name": "Patron of the Lost Arts",
+          "description": "Collected 6 types of Lost Arts quartz."
+        },
+        "schinese": {
+          "name": "失落魔法收藏家",
+          "description": "收集 6 种失落魔法结晶回路。"
+        }
+      }
+    },
+    "TROPHY5_HIGH_MIRA": {
+      "translations": {
+        "english": {
+          "name": "Multi-Mirannaire",
+          "description": "Earned 2,000,000+ mira."
+        },
+        "schinese": {
+          "name": "两百万富翁",
+          "description": "持有至少 200 万米拉。"
+        }
+      }
+    },
+    "TROPHY5_THREE_WEAPON": {
+      "translations": {
+        "english": {
+          "name": "Zemurian Core",
+          "description": "Forged 3 types of weapons with Black Zemurian Ore."
+        },
+        "schinese": {
+          "name": "三种神器",
+          "description": "用黑塞姆利亚矿制作 3 种武器。"
+        }
+      }
+    },
+    "TROPHY5_MAX_MQUARTZ": {
+      "translations": {
+        "english": {
+          "name": "What a Gem!",
+          "description": "Raised any master quartz to level 15."
+        },
+        "schinese": {
+          "name": "至境之珠",
+          "description": "将任一核心回路的等级提升至 15。"
+        }
+      }
+    },
+    "TROPHY5_BATTLECOUNT_A": {
+      "translations": {
+        "english": {
+          "name": "Out For Blood",
+          "description": "Achieved 100 victories in battle."
+        },
+        "schinese": {
+          "name": "力战之勇士",
+          "description": "战斗胜利次数达到 100 次。"
+        }
+      }
+    },
+    "TROPHY5_BATTLECOUNT_B": {
+      "translations": {
+        "english": {
+          "name": "Out For Bloodier",
+          "description": "Achieved 500 victories in battle."
+        },
+        "schinese": {
+          "name": "奋战之猛者",
+          "description": "战斗胜利次数达到 500 次。"
+        }
+      }
+    },
+    "TROPHY5_BATTLECOUNT_C": {
+      "translations": {
+        "english": {
+          "name": "Out For Bloodiest",
+          "description": "Achieved 1500 victories in battle."
+        },
+        "schinese": {
+          "name": "历战之王者",
+          "description": "战斗胜利次数达到 1500 次。"
+        }
+      }
+    },
+    "TROPHY5_FASTATTACK": {
+      "translations": {
+        "english": {
+          "name": "Sudden Swooper",
+          "description": "Initiated 300 advantageous encounters. (Includes Double and Triple Advantage)"
+        },
+        "schinese": {
+          "name": "雷光一闪",
+          "description": "发动先制／优势／奇袭攻击的次数总计达 300 次。"
+        }
+      }
+    },
+    "TROPHY5_SCRAFT": {
+      "translations": {
+        "english": {
+          "name": "Just Crafty Enough",
+          "description": "Performed 100 S-Crafts."
+        },
+        "schinese": {
+          "name": "超绝秘技",
+          "description": "累计发动 100 次 S 战技。"
+        }
+      }
+    },
+    "TROPHY5_TBONUS": {
+      "translations": {
+        "english": {
+          "name": "Adamantite",
+          "description": "Won a battle with a tactical bonus of x3.0 or greater."
+        },
+        "schinese": {
+          "name": "绚烂攻守",
+          "description": "以至少 ×3.0 的战术奖励赢得一场战斗。"
+        }
+      }
+    },
+    "TROPHY5_EIGHT_DEFEAT": {
+      "translations": {
+        "english": {
+          "name": "Everywhere at Once",
+          "description": "Defeated 8 enemies at once."
+        },
+        "schinese": {
+          "name": "八头击灭",
+          "description": "一次同时击败 8 名敌人。"
+        }
+      }
+    },
+    "TROPHY5_MASTER_BREAK": {
+      "translations": {
+        "english": {
+          "name": "Breaking the Mold",
+          "description": "Induced 800 break states."
+        },
+        "schinese": {
+          "name": "破防大师",
+          "description": "发动破防 800 次以上。"
+        }
+      }
+    },
+    "TROPHY5_MASTER_LINK": {
+      "translations": {
+        "english": {
+          "name": "Befriended Sevenfold",
+          "description": "Raised any two characters to Link Level 7."
+        },
+        "schinese": {
+          "name": "连结大师",
+          "description": "任意两名角色间的连结等级达到 7。"
+        }
+      }
+    },
+    "TROPHY5_MASTER_CHASE": {
+      "translations": {
+        "english": {
+          "name": "Assistant Assassin",
+          "description": "Performed 500 assists."
+        },
+        "schinese": {
+          "name": "追击大师",
+          "description": "发动追击 500 次以上。"
+        }
+      }
+    },
+    "TROPHY5_MASTER_RUSH": {
+      "translations": {
+        "english": {
+          "name": "Rushing to Victory",
+          "description": "Performed 100 Rushes."
+        },
+        "schinese": {
+          "name": "连续猛攻大师",
+          "description": "发动连续猛攻 100 次以上。"
+        }
+      }
+    },
+    "TROPHY5_MASTER_BURST": {
+      "translations": {
+        "english": {
+          "name": "Versed in Burst",
+          "description": "Performed 50 Bursts."
+        },
+        "schinese": {
+          "name": "爆裂猛攻大师",
+          "description": "发动爆裂猛攻 50 次以上。"
+        }
+      }
+    },
+    "TROPHY5_MASTER_ORDER": {
+      "translations": {
+        "english": {
+          "name": "All in Order",
+          "description": "Enacted 100 Brave Orders."
+        },
+        "schinese": {
+          "name": "勇气指令大师",
+          "description": "发动勇气指令 100 次以上。"
+        }
+      }
+    },
+    "TROPHY5_VARIANT_ATTACK": {
+      "translations": {
+        "english": {
+          "name": "United Warriors",
+          "description": "Enacted 100 United Front Attacks."
+        },
+        "schinese": {
+          "name": "英勇战士",
+          "description": "发动英勇攻击 100 次以上。"
+        }
+      }
+    },
+    "TROPHY5_VARIANT_ARTZ": {
+      "translations": {
+        "english": {
+          "name": "United Sorcerers",
+          "description": "Cast 100 United Front Arts."
+        },
+        "schinese": {
+          "name": "英勇术师",
+          "description": "发动英勇魔法 100 次以上。"
+        }
+      }
+    },
+    "TROPHY5_VARIANT_HEAL": {
+      "translations": {
+        "english": {
+          "name": "United Menders",
+          "description": "Performed 50 United Front Heals."
+        },
+        "schinese": {
+          "name": "英勇治疗师",
+          "description": "发动英勇治疗 50 次以上。"
+        }
+      }
+    },
+    "TROPHY5_WEAK_ARTS": {
+      "translations": {
+        "english": {
+          "name": "Arcane Artisan",
+          "description": "Used arts that target an enemy's weak point 100 times."
+        },
+        "schinese": {
+          "name": "元素大师",
+          "description": "针对敌人弱点属性使用魔法 100 次以上。"
+        }
+      }
+    },
+    "TROPHY5_CHALLENGE_DOOR": {
+      "translations": {
+        "english": {
+          "name": "Trials in Trails",
+          "description": "Conquered 9 Trial Doors."
+        },
+        "schinese": {
+          "name": "克服试炼者",
+          "description": "称霸 9 道试炼之门。"
+        }
+      }
+    },
+    "TROPHY5_FUN_VACATION": {
+      "translations": {
+        "english": {
+          "name": "Beachside Vay-Cay",
+          "description": "Enjoyed all activities in the Beachside Vay-Cay Daydream."
+        },
+        "schinese": {
+          "name": "快乐度假",
+          "description": "在额外篇章「海滩 DE 度假」中跟所有人玩过所有小游戏。"
+        }
+      }
+    },
+    "TROPHY5_SCENARIO_00": {
+      "translations": {
+        "english": {
+          "name": "Commence the Operation",
+          "description": "Began the operation to liberate Crossbell."
+        },
+        "schinese": {
+          "name": "解放作战开始",
+          "description": "开始执行克洛斯贝尔解放作战。"
+        }
+      }
+    },
+    "TROPHY5_SCENARIO_01": {
+      "translations": {
+        "english": {
+          "name": "Operation: Liberate Crossbell",
+          "description": "Cleared Prologue - Operation: Liberate Crossbell."
+        },
+        "schinese": {
+          "name": "克洛斯贝尔解放作战",
+          "description": "完成序章「克洛斯贝尔解放作战」。"
+        }
+      }
+    },
+    "TROPHY5_SCENARIO_02": {
+      "translations": {
+        "english": {
+          "name": "Signing Ceremony",
+          "description": "Cleared Lloyd's Route: Act I - Signing Ceremony."
+        },
+        "schinese": {
+          "name": "再次独立之日",
+          "description": "完成罗伊德路线第一章「再次独立之日」。"
+        }
+      }
+    },
+    "TROPHY5_SCENARIO_03": {
+      "translations": {
+        "english": {
+          "name": "As the Snow Thaws",
+          "description": "Cleared Rean's Route: Act I - As the Snow Thaws."
+        },
+        "schinese": {
+          "name": "雪融时的归乡",
+          "description": "完成黎恩路线第一章「雪融时的归乡」。"
+        }
+      }
+    },
+    "TROPHY5_SCENARIO_04": {
+      "translations": {
+        "english": {
+          "name": "Evening of Encounters",
+          "description": "Cleared ???'s Route: Act I - Evening of Encounters."
+        },
+        "schinese": {
+          "name": "邂逅之夜",
+          "description": "完成？？？路线第一章「邂逅之夜」。"
+        }
+      }
+    },
+    "TROPHY5_SCENARIO_05": {
+      "translations": {
+        "english": {
+          "name": "Lost Heroes",
+          "description": "Cleared Lloyd's Route: Act II - Lost Heroes."
+        },
+        "schinese": {
+          "name": "失落之魂",
+          "description": "完成罗伊德路线第二章「失落之魂」。"
+        }
+      }
+    },
+    "TROPHY5_SCENARIO_06": {
+      "translations": {
+        "english": {
+          "name": "Slinking in Muck and Mire",
+          "description": "Cleared Rean/C's Route: Act II - Vermillion Muck and Mire/Slinking in the Shadows."
+        },
+        "schinese": {
+          "name": "绯红之都的影子／《C》-黑暗蠢动-",
+          "description": "完成黎恩／《C》路线第二章。"
+        }
+      }
+    },
+    "TROPHY5_SCENARIO_07": {
+      "translations": {
+        "english": {
+          "name": "Illusions Shattered",
+          "description": "Cleared Lloyd's Route: Act III - Illusions Shattered."
+        },
+        "schinese": {
+          "name": "超越幻想",
+          "description": "完成罗伊德路线第三章「超越幻想」。"
+        }
+      }
+    },
+    "TROPHY5_SCENARIO_08": {
+      "translations": {
+        "english": {
+          "name": "Cruel Blue Skies",
+          "description": "Cleared Rean's Route: Act III - Cruel Blue Skies."
+        },
+        "schinese": {
+          "name": "被揭露的苍穹",
+          "description": "完成黎恩路线第三章「被揭露的苍穹」。"
+        }
+      }
+    },
+    "TROPHY5_SCENARIO_09": {
+      "translations": {
+        "english": {
+          "name": "Light in the Dark",
+          "description": "Cleared C's Route: Act III - Light in the Dark."
+        },
+        "schinese": {
+          "name": "追忆～抓住的光辉",
+          "description": "完成《C》路线第三章「追忆～抓住的光辉」。"
+        }
+      }
+    },
+    "TROPHY5_SCENARIO_10": {
+      "translations": {
+        "english": {
+          "name": "Will, Tempered by Dusk",
+          "description": "Cleared Lloyd's Route: Act IV - Will, Tempered by Dusk."
+        },
+        "schinese": {
+          "name": "苏醒的意志-黑色包围战-",
+          "description": "完成罗伊德路线第四章「苏醒的意志-黑色包围战-」。"
+        }
+      }
+    },
+    "TROPHY5_SCENARIO_11": {
+      "translations": {
+        "english": {
+          "name": "Zeroth Hour",
+          "description": "Cleared Rean's Route: Act IV - Zeroth Hour."
+        },
+        "schinese": {
+          "name": "零之邂逅",
+          "description": "完成黎恩路线第四章「零之邂逅」。"
+        }
+      }
+    },
+    "TROPHY5_SCENARIO_12": {
+      "translations": {
+        "english": {
+          "name": "Elysium",
+          "description": "Cleared C's Route: Act IV - Elysium."
+        },
+        "schinese": {
+          "name": "极乐世界",
+          "description": "完成《C》路线第四章「极乐世界」。"
+        }
+      }
+    },
+    "TROPHY5_SCENARIO_13": {
+      "translations": {
+        "english": {
+          "name": "Hope in Reverie",
+          "description": "Cleared Finale - Hope in Reverie."
+        },
+        "schinese": {
+          "name": "终焉，以及创始",
+          "description": "完成最终章「终焉，以及创始」。"
+        }
+      }
+    },
+    "TROPHY5_SCENARIO_14": {
+      "translations": {
+        "english": {
+          "name": "Burden of Proof",
+          "description": "Went into the final battle equipped with evidence needed to discern the truth."
+        },
+        "schinese": {
+          "name": "查明真相者",
+          "description": "收集足以查明「真相」的证据后进行最终决战。"
+        }
+      }
+    },
+    "TROPHY5_SCENARIO_15": {
+      "translations": {
+        "english": {
+          "name": "Look Back to Look Forward",
+          "description": "Bore witness to a certain conversation."
+        },
+        "schinese": {
+          "name": "猜猜我是谁",
+          "description": "目击了特定人物之间的对话。"
+        }
+      }
+    }
+  }
+}
