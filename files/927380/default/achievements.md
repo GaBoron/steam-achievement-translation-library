@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_927380.json"`
-Source SHA-256: `"d95bc57edf15a459c31f6d3aad9c0f62e567a41b1fc09ddf5d7cecd6be97587e"`
+Source SHA-256: `"a558e92d8acce37c6dabc1a3a64c6874ec654a08c2ef94be11f8c3e82b3388cd"`
 Added: 59; Changed: 0; Removed: 0
 
 ## Added: `"LEXUS2_PLATINUM"`
@@ -955,7 +955,7 @@ Added: 59; Changed: 0; Removed: 0
 - **english:** `"Opened all coin lockers."`
 - **japanese:** `"全てのコインロッカーを開けた"`
 - **koreana:** `"모든 물품 보관함을 열었다"`
-- **schinese:** `"查看所有的寄存箱"`
+- **schinese:** `"打开所有投币式寄存箱"`
 - **tchinese:** `"打開所有投幣式置物櫃"`
 
 ## Added: `"LEXUS2_GURUME_REPORTER"`
