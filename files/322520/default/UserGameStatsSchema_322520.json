@@ -1,0 +1,973 @@
+{
+  "version": 2,
+  "app_id": "322520",
+  "variant_id": "default",
+  "languages": [
+    "english",
+    "japanese",
+    "schinese",
+    "tchinese"
+  ],
+  "achievements": {
+    "COMPLETE": {
+      "translations": {
+        "english": {
+          "name": "Completionist",
+          "description": "Accomplish all of the achievements in the game."
+        },
+        "japanese": {
+          "name": "Empires",
+          "description": "すべての実績を獲得した"
+        },
+        "schinese": {
+          "name": "Empires",
+          "description": "获得全部成就。"
+        },
+        "tchinese": {
+          "name": "Empires",
+          "description": "獲得所有的獎盃。"
+        }
+      }
+    },
+    "SHURASEIHA": {
+      "translations": {
+        "english": {
+          "name": "King of Chaos",
+          "description": "Clear any scenario on the \"Chaos\" difficulty."
+        },
+        "japanese": {
+          "name": "修羅制覇",
+          "description": "難易度「修羅」でいずれかのシナリオをクリアした"
+        },
+        "schinese": {
+          "name": "称霸修罗",
+          "description": "以「修罗」难度通关任意剧本。"
+        },
+        "tchinese": {
+          "name": "稱霸修羅",
+          "description": "於難易度「修羅」通過任一劇本。"
+        }
+      }
+    },
+    "AMATANOJINSEIWOHETE": {
+      "translations": {
+        "english": {
+          "name": "Many Ways To Live",
+          "description": "Complete all lifestyles."
+        },
+        "japanese": {
+          "name": "数多の人生を経て",
+          "description": "すべての生き様を達成した"
+        },
+        "schinese": {
+          "name": "历经人生百态",
+          "description": "达成所有的人生态度。"
+        },
+        "tchinese": {
+          "name": "歷經人生百態",
+          "description": "達成所有的人生態度。"
+        }
+      }
+    },
+    "JINSEINOSENPAI": {
+      "translations": {
+        "english": {
+          "name": "Decorated Veteran",
+          "description": "Achieve all titles."
+        },
+        "japanese": {
+          "name": "人生の大先輩",
+          "description": "すべての称号を獲得した"
+        },
+        "schinese": {
+          "name": "人生的大前辈",
+          "description": "获得全部称号。"
+        },
+        "tchinese": {
+          "name": "人生的大前輩",
+          "description": "獲得全部稱號。"
+        }
+      }
+    },
+    "BUKIHOUKO": {
+      "translations": {
+        "english": {
+          "name": "Weapons Locker",
+          "description": "Obtain at least 100 weapons."
+        },
+        "japanese": {
+          "name": "武器宝庫",
+          "description": "武器を100種以上購入した"
+        },
+        "schinese": {
+          "name": "武器宝库",
+          "description": "购买至少 100 种武器。"
+        },
+        "tchinese": {
+          "name": "武器寶庫",
+          "description": "購買100種以上的武器。"
+        }
+      }
+    },
+    "JYUNBIBANTAN": {
+      "translations": {
+        "english": {
+          "name": "Battle Ready",
+          "description": "Obtain at least 30 items."
+        },
+        "japanese": {
+          "name": "準備万端",
+          "description": "装備アイテムを30種以上所有した"
+        },
+        "schinese": {
+          "name": "准备齐全",
+          "description": "拥有至少 30 种装备道具。"
+        },
+        "tchinese": {
+          "name": "準備齊全",
+          "description": "擁有30種以上的裝備道具。"
+        }
+      }
+    },
+    "MUSOUNOSAKIHE": {
+      "translations": {
+        "english": {
+          "name": "Beyond Invincible",
+          "description": "Use any custom character to defeat all of the famous officers."
+        },
+        "japanese": {
+          "name": "無双の先へ",
+          "description": "エディット武将を操作して、すべての無双武将を撃破した"
+        },
+        "schinese": {
+          "name": "超越无双",
+          "description": "以编辑武将击破所有的无双武将。"
+        },
+        "tchinese": {
+          "name": "超越無雙",
+          "description": "以編輯武將擊破所有的無雙武將。"
+        }
+      }
+    },
+    "CHIBOUBANMETSU": {
+      "translations": {
+        "english": {
+          "name": "Intellectual Victory",
+          "description": "Defeat more than 10,000 enemies using just Stratagems."
+        },
+        "japanese": {
+          "name": "知謀万滅",
+          "description": "秘計のみでの累計撃破数が10000以上になった"
+        },
+        "schinese": {
+          "name": "智取万敌",
+          "description": "仅使用秘计累计击破至少 10000 名敌人。"
+        },
+        "tchinese": {
+          "name": "智取萬敵",
+          "description": "僅靠秘計讓累計擊破數達到10000以上。"
+        }
+      }
+    },
+    "GUNRYAKUMOURA": {
+      "translations": {
+        "english": {
+          "name": "Master of Strategy",
+          "description": "Execute all Strategy Commands at least once."
+        },
+        "japanese": {
+          "name": "軍略網羅",
+          "description": "すべての軍略コマンドを1回以上実行した"
+        },
+        "schinese": {
+          "name": "网罗军略",
+          "description": "每种军略指令至少执行 1 次。"
+        },
+        "tchinese": {
+          "name": "網羅軍略",
+          "description": "全部的軍略指令都執行1次以上。"
+        }
+      }
+    },
+    "KODAKUSAN": {
+      "translations": {
+        "english": {
+          "name": "The Sound of Tiny Feet",
+          "description": "Have a total of at least 5 children."
+        },
+        "japanese": {
+          "name": "子だくさん",
+          "description": "子供の累計人数が5人以上になった"
+        },
+        "schinese": {
+          "name": "儿孙成堂",
+          "description": "累计有至少 5 个孩子出生。"
+        },
+        "tchinese": {
+          "name": "兒孫成堂",
+          "description": "小孩的累計人數達到5人以上。"
+        }
+      }
+    },
+    "MUSOUDAIKOKKA": {
+      "translations": {
+        "english": {
+          "name": "Ultimate Nation",
+          "description": "Make all famous officers into your subordinate officers."
+        },
+        "japanese": {
+          "name": "無双大国家",
+          "description": "プレイヤーの地位が君主、または放浪軍頭領のときに、すべての無双武将を配下にした"
+        },
+        "schinese": {
+          "name": "无双大国",
+          "description": "担任君主或放浪军首领时，将所有无双武将收归麾下。"
+        },
+        "tchinese": {
+          "name": "無雙大國",
+          "description": "將全部的無雙武將都收為麾下。"
+        }
+      }
+    },
+    "TAKINIWATARUJINSEI": {
+      "translations": {
+        "english": {
+          "name": "Many Crossroads",
+          "description": "View all of the events that can be watched in the Gallery."
+        },
+        "japanese": {
+          "name": "多岐にわたる人生",
+          "description": "ギャラリーで鑑賞できるすべてのイベントを見た"
+        },
+        "schinese": {
+          "name": "人生如戏",
+          "description": "观赏能在鉴赏室观看的所有事件。"
+        },
+        "tchinese": {
+          "name": "人生如戲",
+          "description": "觀賞能在鑑賞室觀看的所有事件。"
+        }
+      }
+    },
+    "CYAKUSHITANJYOU": {
+      "translations": {
+        "english": {
+          "name": "The Next Generation",
+          "description": "Have a child for the first time."
+        },
+        "japanese": {
+          "name": "嫡子誕生",
+          "description": "初めて子供が生まれた"
+        },
+        "schinese": {
+          "name": "嫡子诞生",
+          "description": "第一个孩子出生。"
+        },
+        "tchinese": {
+          "name": "嫡子誕生",
+          "description": "第一個小孩誕生。"
+        }
+      }
+    },
+    "ARATANARUEIYUU": {
+      "translations": {
+        "english": {
+          "name": "A New Hero",
+          "description": "View any of the endings using a custom character."
+        },
+        "japanese": {
+          "name": "新たなる英雄",
+          "description": "エディット武将でいずれかのエンディングを見た"
+        },
+        "schinese": {
+          "name": "新的英雄",
+          "description": "以编辑武将观赏任一结局。"
+        },
+        "tchinese": {
+          "name": "新的英雄",
+          "description": "以編輯武將觀賞任一結局。"
+        }
+      }
+    },
+    "IROKOIZATA": {
+      "translations": {
+        "english": {
+          "name": "Blossoming Love",
+          "description": "Profess your love for someone or have someone confess their love for you for the first time."
+        },
+        "japanese": {
+          "name": "色恋沙汰",
+          "description": "初めて告白された、または告白した"
+        },
+        "schinese": {
+          "name": "风流佳事",
+          "description": "首次向他人告白或被他人告白。"
+        },
+        "tchinese": {
+          "name": "風流佳事",
+          "description": "第一次被告白或第一次告白。"
+        }
+      }
+    },
+    "TOUENNOCHIKAI": {
+      "translations": {
+        "english": {
+          "name": "Oath Beneath Peach Trees",
+          "description": "Swear a sworn sibling oath for the first time."
+        },
+        "japanese": {
+          "name": "桃園の誓い",
+          "description": "初めて義兄弟ができた"
+        },
+        "schinese": {
+          "name": "桃园结义",
+          "description": "第一次结拜兄弟。"
+        },
+        "tchinese": {
+          "name": "桃園結義",
+          "description": "第一次結拜兄弟。"
+        }
+      }
+    },
+    "HIYOKURENRI": {
+      "translations": {
+        "english": {
+          "name": "Till Death Do Us Part",
+          "description": "Get married for the first time."
+        },
+        "japanese": {
+          "name": "比翼連理",
+          "description": "初めて結婚した"
+        },
+        "schinese": {
+          "name": "比翼连理",
+          "description": "第一次结婚。"
+        },
+        "tchinese": {
+          "name": "比翼連理",
+          "description": "第一次結婚。"
+        }
+      }
+    },
+    "KEISYOUSYA": {
+      "translations": {
+        "english": {
+          "name": "Successor",
+          "description": "Succeed your superior's position for the first time."
+        },
+        "japanese": {
+          "name": "継承者",
+          "description": "初めて君主の地位を継承した"
+        },
+        "schinese": {
+          "name": "继承者",
+          "description": "第一次继承君主的地位。"
+        },
+        "tchinese": {
+          "name": "繼承者",
+          "description": "第一次繼承君主的地位。"
+        }
+      }
+    },
+    "KANKOKUNOKI": {
+      "translations": {
+        "english": {
+          "name": "Prove Your Quality",
+          "description": "Became a Ruler for the first time."
+        },
+        "japanese": {
+          "name": "幹国之器",
+          "description": "初めて君主になった"
+        },
+        "schinese": {
+          "name": "干国之器",
+          "description": "第一次成为君主。"
+        },
+        "tchinese": {
+          "name": "幹國之器",
+          "description": "第一次成為君主。"
+        }
+      }
+    },
+    "DAIBATTEKI": {
+      "translations": {
+        "english": {
+          "name": "Jumping Ahead",
+          "description": "Get recruited as a Marshal or Strategist from being a Free Officer."
+        },
+        "japanese": {
+          "name": "大抜擢",
+          "description": "在野から大将軍/軍師として登用された"
+        },
+        "schinese": {
+          "name": "平步青云",
+          "description": "从在野武将被直接任命为大将军或军师。"
+        },
+        "tchinese": {
+          "name": "平步青雲",
+          "description": "從在野身份被登庸為大將軍/軍師。"
+        }
+      }
+    },
+    "MUHONNIN": {
+      "translations": {
+        "english": {
+          "name": "Rebel",
+          "description": "Rise in rebellion and become Ruler."
+        },
+        "japanese": {
+          "name": "謀反人",
+          "description": "謀反を起こして君主の座に就いた"
+        },
+        "schinese": {
+          "name": "谋反人",
+          "description": "谋反并坐上君主之位。"
+        },
+        "tchinese": {
+          "name": "謀反人",
+          "description": "謀反並坐上君主之位。"
+        }
+      }
+    },
+    "YABOUNOHAJIMARI": {
+      "translations": {
+        "english": {
+          "name": "Beginnings of Ambition",
+          "description": "Raise the banner of your own Kingdom for the first time."
+        },
+        "japanese": {
+          "name": "野望の始まり",
+          "description": "初めて勢力を旗揚げした"
+        },
+        "schinese": {
+          "name": "野心的起始",
+          "description": "第一次举事建立势力。"
+        },
+        "tchinese": {
+          "name": "野心的起始",
+          "description": "第一次舉事建立勢力。"
+        }
+      }
+    },
+    "MIUCHIKOKKA": {
+      "translations": {
+        "english": {
+          "name": "Nepotism Rules",
+          "description": "Create a Kingdom comprised entirely of your sworn siblings, spouses and children."
+        },
+        "japanese": {
+          "name": "身内国家",
+          "description": "義兄弟、配偶者、子供だけから成る勢力を形成した"
+        },
+        "schinese": {
+          "name": "一族之国",
+          "description": "建立仅由义兄弟、配偶和子女组成的势力。"
+        },
+        "tchinese": {
+          "name": "一族之國",
+          "description": "形成僅由義兄弟、配偶、小孩所構成的勢力。"
+        }
+      }
+    },
+    "HANKOTSUNOSOU": {
+      "translations": {
+        "english": {
+          "name": "Aim For The Back",
+          "description": "Perform a betrayal for the first time."
+        },
+        "japanese": {
+          "name": "反骨の相",
+          "description": "軍略コマンド「裏切り」を実行した"
+        },
+        "schinese": {
+          "name": "反骨之相",
+          "description": "实行军略指令「背叛」。"
+        },
+        "tchinese": {
+          "name": "反骨之相",
+          "description": "實行軍略指令「背叛」。"
+        }
+      }
+    },
+    "KENCHIKUKA": {
+      "translations": {
+        "english": {
+          "name": "Architect",
+          "description": "Build a facility for the first time."
+        },
+        "japanese": {
+          "name": "建築家",
+          "description": "初めて施設を建築した"
+        },
+        "schinese": {
+          "name": "建筑家",
+          "description": "第一次建筑设施。"
+        },
+        "tchinese": {
+          "name": "建築家",
+          "description": "第一次建築設施。"
+        }
+      }
+    },
+    "HIKEISOSHI": {
+      "translations": {
+        "english": {
+          "name": "Strategy Stopper",
+          "description": "Stop a Large Scale Stratagem being prepared by the enemy."
+        },
+        "japanese": {
+          "name": "大秘計阻止",
+          "description": "敵の準備中の大規模秘計を阻止した"
+        },
+        "schinese": {
+          "name": "阻止大秘计",
+          "description": "阻止敌方正在准备的大规模秘计。"
+        },
+        "tchinese": {
+          "name": "阻止大秘計",
+          "description": "阻止敵方正在大規模準備中的秘計。"
+        }
+      }
+    },
+    "SHIKITANNOU": {
+      "translations": {
+        "english": {
+          "name": "Well Seasoned",
+          "description": "Fight and win a stage in spring, summer, fall and winter."
+        },
+        "japanese": {
+          "name": "四季堪能",
+          "description": "春、夏、秋、冬それぞれのステージで戦い、勝利した"
+        },
+        "schinese": {
+          "name": "享受四季",
+          "description": "在春、夏、秋、冬四个季节的关卡中各取得胜利。"
+        },
+        "tchinese": {
+          "name": "享受四季",
+          "description": "在以春、夏、秋、冬為背景的關卡作戰，並取得勝利。"
+        }
+      }
+    },
+    "MENJYUUHUKUHAI": {
+      "translations": {
+        "english": {
+          "name": "Doesn't Play Well With Others",
+          "description": "Have a subordinate officer abandon you for the first time."
+        },
+        "japanese": {
+          "name": "面従腹背",
+          "description": "初めて配下武将に転籍された"
+        },
+        "schinese": {
+          "name": "阳奉阴违",
+          "description": "首次有麾下武将转投其他势力。"
+        },
+        "tchinese": {
+          "name": "陽奉陰違",
+          "description": "第一次有麾下武將背叛。"
+        }
+      }
+    },
+    "MOKUHYOUTASSEISYA": {
+      "translations": {
+        "english": {
+          "name": "Goal Orientated Leader",
+          "description": "Complete four Battle Objectives in a single battle."
+        },
+        "japanese": {
+          "name": "目標達成者",
+          "description": "一度の戦闘で4つの戦功目標を達成した"
+        },
+        "schinese": {
+          "name": "目标达成者",
+          "description": "在一次战斗中，达成 4 个以上的战功目标。"
+        },
+        "tchinese": {
+          "name": "目標達成者",
+          "description": "在一次戰鬥中，達成4個以上的戰功目標。"
+        }
+      }
+    },
+    "GAISHUUISSYOKU": {
+      "translations": {
+        "english": {
+          "name": "Crushing Victory",
+          "description": "Win a battle with more than 90% of your total forces remaining."
+        },
+        "japanese": {
+          "name": "鎧袖一触",
+          "description": "総兵力の9割以上を残して戦闘に勝利した"
+        },
+        "schinese": {
+          "name": "轻而易举",
+          "description": "以剩余总兵力至少为 90% 的状态赢得一场战斗。"
+        },
+        "tchinese": {
+          "name": "輕而易舉",
+          "description": "在戰鬥中以總兵力尚有九成以上的狀態下取得勝利。"
+        }
+      }
+    },
+    "HAJIMETENOIRAI": {
+      "translations": {
+        "english": {
+          "name": "First Mission",
+          "description": "Complete your first mission."
+        },
+        "japanese": {
+          "name": "初めての依頼",
+          "description": "初めて依頼をクリアした"
+        },
+        "schinese": {
+          "name": "第一个委托",
+          "description": "第一次完成委托。"
+        },
+        "tchinese": {
+          "name": "第一個委託",
+          "description": "第一次完成委託。"
+        }
+      }
+    },
+    "DAITANHUTEKI": {
+      "translations": {
+        "english": {
+          "name": "Brave and Bold",
+          "description": "Fight your way into enemy territory alone and defeat an officer."
+        },
+        "japanese": {
+          "name": "大胆不敵",
+          "description": "単身で敵地に乗り込んで武将を撃破した"
+        },
+        "schinese": {
+          "name": "大胆无畏",
+          "description": "独自闯入敌方领地并击破敌将。"
+        },
+        "tchinese": {
+          "name": "大膽無畏",
+          "description": "單身闖進敵地並擊破武將。"
+        }
+      }
+    },
+    "TENKOUHENKA": {
+      "translations": {
+        "english": {
+          "name": "Weather Master",
+          "description": "Use a Stratagem to change the weather."
+        },
+        "japanese": {
+          "name": "天候変化",
+          "description": "秘計を使って、天候を変化させた"
+        },
+        "schinese": {
+          "name": "天气变化",
+          "description": "使用秘计让天气产生变化。"
+        },
+        "tchinese": {
+          "name": "天氣變化",
+          "description": "使用秘計讓天氣產生變化。"
+        }
+      }
+    },
+    "JISAKUSYUUKETSU": {
+      "translations": {
+        "english": {
+          "name": "Collected Works",
+          "description": "In Edit Mode, create at least one officer, banner, warhorse and soldier."
+        },
+        "japanese": {
+          "name": "自作集結",
+          "description": "エディットモードで、武将、軍旗、軍馬、兵士をそれぞれ1つ以上作成した"
+        },
+        "schinese": {
+          "name": "自创集结",
+          "description": "在编辑模式中分别创建至少一名武将、一面军旗、一匹军马和一名士兵。"
+        },
+        "tchinese": {
+          "name": "自創集結",
+          "description": "在編輯模式當中，將武將、軍旗、軍馬、士兵各創作一個以上。"
+        }
+      }
+    },
+    "SAKURYAKUKA": {
+      "translations": {
+        "english": {
+          "name": "Unrivaled Strategist",
+          "description": "Use at least 100 Stratagems."
+        },
+        "japanese": {
+          "name": "策略家",
+          "description": "秘計を100回以上使用した"
+        },
+        "schinese": {
+          "name": "策略家",
+          "description": "使用秘计达到 100 次以上。"
+        },
+        "tchinese": {
+          "name": "策略家",
+          "description": "使用秘計達到100次以上。"
+        }
+      }
+    },
+    "GUNSHISYUUNIN": {
+      "translations": {
+        "english": {
+          "name": "Appointed Strategist",
+          "description": "Be appointed as a Strategist for the first time."
+        },
+        "japanese": {
+          "name": "軍師就任",
+          "description": "初めて軍師に就任した"
+        },
+        "schinese": {
+          "name": "就任军师",
+          "description": "第一次就任军师。"
+        },
+        "tchinese": {
+          "name": "就任軍師",
+          "description": "第一次就任軍師。"
+        }
+      }
+    },
+    "DAISYOUGUNSYUUNIN": {
+      "translations": {
+        "english": {
+          "name": "Appointed Marshal",
+          "description": "Be appointed as a Marshal for the first time."
+        },
+        "japanese": {
+          "name": "大将軍就任",
+          "description": "初めて大将軍に就任した"
+        },
+        "schinese": {
+          "name": "就任大将军",
+          "description": "第一次就任大将军。"
+        },
+        "tchinese": {
+          "name": "就任大將軍",
+          "description": "第一次就任大將軍。"
+        }
+      }
+    },
+    "SYOURINOKAZEGAHUKU": {
+      "translations": {
+        "english": {
+          "name": "Winds of Victory",
+          "description": "Take part in \"Battle of Chibi - Allied Forces\" & have Zhuge Liang's \"Southeast Wind\" strategy work."
+        },
+        "japanese": {
+          "name": "勝利の風が吹く",
+          "description": "イベント戦闘「赤壁の戦い・連合軍」に参加し、諸葛亮の「東南の風」を成功させた"
+        },
+        "schinese": {
+          "name": "吹起胜利之风",
+          "description": "参加事件战斗「赤壁之战·联合军」并让诸葛亮的「东南之风」成功。"
+        },
+        "tchinese": {
+          "name": "吹起勝利之風",
+          "description": "參加事件戰鬥「赤壁之戰·聯合軍」並讓諸葛亮的「東南之風」成功。"
+        }
+      }
+    },
+    "KAKEDASHISEIRYAKUKA": {
+      "translations": {
+        "english": {
+          "name": "Start of a Long Road",
+          "description": "Complete a Strategy Objective for the first time."
+        },
+        "japanese": {
+          "name": "駆け出し政略家",
+          "description": "初めて政略目標を達成した"
+        },
+        "schinese": {
+          "name": "刚起步的政略家",
+          "description": "第一次达成政略目标。"
+        },
+        "tchinese": {
+          "name": "剛起步的政略家",
+          "description": "第一次達成政略目標。"
+        }
+      }
+    },
+    "DAIKOKKA": {
+      "translations": {
+        "english": {
+          "name": "Sizable Kingdom",
+          "description": "Obtain 20 officers in your own Kingdom."
+        },
+        "japanese": {
+          "name": "大国家",
+          "description": "自勢力の武将数が20人に達した"
+        },
+        "schinese": {
+          "name": "大国",
+          "description": "自军势力的武将数量达到 20 人。"
+        },
+        "tchinese": {
+          "name": "大國",
+          "description": "自軍勢力的武將數量達到20人。"
+        }
+      }
+    },
+    "KYOTENSEIATSU": {
+      "translations": {
+        "english": {
+          "name": "Battlefield Controller",
+          "description": "Capture 10 or more bases during a single battle."
+        },
+        "japanese": {
+          "name": "拠点制圧",
+          "description": "一度の戦闘で拠点を10回以上制圧した"
+        },
+        "schinese": {
+          "name": "压制据点",
+          "description": "在一场战斗中累计压制据点至少 10 次。"
+        },
+        "tchinese": {
+          "name": "壓制據點",
+          "description": "在一次戰鬥中，壓制據點10次以上。"
+        }
+      }
+    },
+    "ONKOUTOKUJITSU": {
+      "translations": {
+        "english": {
+          "name": "Paragon of Good",
+          "description": "Obtain virtue of \"Saint.\""
+        },
+        "japanese": {
+          "name": "温厚篤実",
+          "description": "人徳が「至善」になった"
+        },
+        "schinese": {
+          "name": "温厚笃实",
+          "description": "人德达到「至善」。"
+        },
+        "tchinese": {
+          "name": "溫厚篤實",
+          "description": "人德達到「至善」。"
+        }
+      }
+    },
+    "GANCYUUMUJIN": {
+      "translations": {
+        "english": {
+          "name": "Husk of Evil",
+          "description": "Obtain virtue of \"Pure Evil.\""
+        },
+        "japanese": {
+          "name": "眼中無人",
+          "description": "人徳が「極悪」になった"
+        },
+        "schinese": {
+          "name": "目中无人",
+          "description": "人德达到「极恶」。"
+        },
+        "tchinese": {
+          "name": "目中無人",
+          "description": "人德達到「極惡」。"
+        }
+      }
+    },
+    "SHINRAIWOKIZUKU": {
+      "translations": {
+        "english": {
+          "name": "Building Trust",
+          "description": "Complete a Quest and deepen your friendship with your Ruler."
+        },
+        "japanese": {
+          "name": "信頼を築く",
+          "description": "依頼戦を達成して、君主との友好を深めた"
+        },
+        "schinese": {
+          "name": "建立信赖",
+          "description": "达成委托战役，并加深与君主之间的友好度。"
+        },
+        "tchinese": {
+          "name": "建立信賴",
+          "description": "達成委託戰役，並加深與君主之間的友好度。"
+        }
+      }
+    },
+    "ZESSEINOBIBOU": {
+      "translations": {
+        "english": {
+          "name": "Age of Beauty",
+          "description": "Have at least three officers declare their love for you in a single lifetime."
+        },
+        "japanese": {
+          "name": "絶世の美貌",
+          "description": "一度の人生で3人以上の武将から告白された"
+        },
+        "schinese": {
+          "name": "绝世美貌",
+          "description": "在一次人生中被至少 3 名武将告白。"
+        },
+        "tchinese": {
+          "name": "絕世美貌",
+          "description": "一次人生當中，被3位以上的武將告白。"
+        }
+      }
+    },
+    "KENCHIKUJYUKURENSYA": {
+      "translations": {
+        "english": {
+          "name": "Construction Enthusiast",
+          "description": "Build at least six of the same facility."
+        },
+        "japanese": {
+          "name": "建築熟練者",
+          "description": "同じ施設を6つ建設した"
+        },
+        "schinese": {
+          "name": "建筑专家",
+          "description": "建造 6 座相同的设施。"
+        },
+        "tchinese": {
+          "name": "建築專家",
+          "description": "相同設施建設達到6座。"
+        }
+      }
+    },
+    "TAISETSUNAOKURIMONO": {
+      "translations": {
+        "english": {
+          "name": "A Special Gift",
+          "description": "Receive a weapon or item as a gift for the first time."
+        },
+        "japanese": {
+          "name": "大切な贈り物",
+          "description": "初めて武器や装備アイテムを贈呈された"
+        },
+        "schinese": {
+          "name": "贵重的赠礼",
+          "description": "第一次被人赠送武器或装备道具。"
+        },
+        "tchinese": {
+          "name": "貴重的贈禮",
+          "description": "第一次被人贈送武器或裝備道具。"
+        }
+      }
+    },
+    "SYOUSUUSEIEI": {
+      "translations": {
+        "english": {
+          "name": "The Elite Few",
+          "description": "Win a battle with significantly less allied forces than enemy ones."
+        },
+        "japanese": {
+          "name": "少数精鋭",
+          "description": "味方兵力が敵兵力よりも一定以上少ない状態で戦闘に勝利した"
+        },
+        "schinese": {
+          "name": "少数精锐",
+          "description": "在我方兵力少于敌方兵力且差距达到一定数值的情况下获胜。"
+        },
+        "tchinese": {
+          "name": "少數精銳",
+          "description": "於我方兵力比敵方兵力少一定值以上的狀態下戰勝。"
+        }
+      }
+    }
+  }
+}
