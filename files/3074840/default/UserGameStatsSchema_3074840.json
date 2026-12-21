@@ -1,0 +1,733 @@
+{
+  "version": 2,
+  "app_id": "3074840",
+  "variant_id": "default",
+  "languages": [
+    "english",
+    "japanese",
+    "schinese",
+    "tchinese"
+  ],
+  "achievements": {
+    "NEW_ACHIEVEMENT_000": {
+      "translations": {
+        "english": {
+          "name": "ZAN Enlightenment",
+          "description": "Obtained all achievements."
+        },
+        "japanese": {
+          "name": "斬りひらくもの",
+          "description": "全ての実績を獲得した"
+        },
+        "tchinese": {
+          "name": "開闢者",
+          "description": "已獲得所有成就"
+        },
+        "schinese": {
+          "name": "开辟者",
+          "description": "已获得所有成就"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_001": {
+      "translations": {
+        "english": {
+          "name": "Living Legend",
+          "description": "Obtained highest character level and bonus points."
+        },
+        "japanese": {
+          "name": "生ける伝説",
+          "description": "キャラクターレベルとボーナスポイントが最高に到達した"
+        },
+        "tchinese": {
+          "name": "活傳奇",
+          "description": "角色等級和獎勵點數到達最高"
+        },
+        "schinese": {
+          "name": "活传奇",
+          "description": "角色等级和奖励点数到达最高"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_002": {
+      "translations": {
+        "english": {
+          "name": "Yamato Explorer",
+          "description": "Completed all Free Battles and Free Missions."
+        },
+        "japanese": {
+          "name": "ヤマト見聞録",
+          "description": "全ての［戦闘回想］と［自由任務］を達成した"
+        },
+        "tchinese": {
+          "name": "大和見聞錄",
+          "description": "達成全部［戰鬥回想］和［自由任務］"
+        },
+        "schinese": {
+          "name": "大和见闻录",
+          "description": "达成全部［战斗回想］和［自由任务］"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_003": {
+      "translations": {
+        "english": {
+          "name": "Oshtor's Right Hand",
+          "description": "Obtained \"Ninja\" Stealth Rank."
+        },
+        "japanese": {
+          "name": "オシュトルの右腕",
+          "description": "隠密段位［草の者］に昇格した"
+        },
+        "tchinese": {
+          "name": "奧修特爾的左右手",
+          "description": "升格至密探段位［侍衛忍者］"
+        },
+        "schinese": {
+          "name": "奥修特尔的左右手",
+          "description": "升格至密探段位［侍卫忍者］"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_004": {
+      "translations": {
+        "english": {
+          "name": "Upgrade God",
+          "description": "Unlocked God-Quality equipment upgrades."
+        },
+        "japanese": {
+          "name": "錬成の神",
+          "description": "装備錬成で［神級錬成］を解禁した"
+        },
+        "tchinese": {
+          "name": "煉成之神",
+          "description": "在裝備煉成中解禁［神級煉成］"
+        },
+        "schinese": {
+          "name": "炼成之神",
+          "description": "在装备炼成中解禁［神级炼成］"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_005": {
+      "translations": {
+        "english": {
+          "name": "Lauded Hero",
+          "description": "Covered the entire board with medals."
+        },
+        "japanese": {
+          "name": "讃えられるもの",
+          "description": "勲章で全ての盤面を揃えた"
+        },
+        "tchinese": {
+          "name": "受讚頌者",
+          "description": "獲得盤面上全部勛章"
+        },
+        "schinese": {
+          "name": "受赞颂者",
+          "description": "获得盘面上全部勋章"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_006": {
+      "translations": {
+        "english": {
+          "name": "The Successor",
+          "description": "Completed the ending."
+        },
+        "japanese": {
+          "name": "意志を継ぐもの",
+          "description": "エンディングに到達した"
+        },
+        "tchinese": {
+          "name": "繼承意志者",
+          "description": "完成故事劇情"
+        },
+        "schinese": {
+          "name": "继承意志者",
+          "description": "完成故事剧情"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_007": {
+      "translations": {
+        "english": {
+          "name": "Chitin Breaker",
+          "description": "Defeated Boro-Gigiri."
+        },
+        "japanese": {
+          "name": "甲殻凶蟲",
+          "description": "ボロギギリを撃破した"
+        },
+        "tchinese": {
+          "name": "甲殼凶蟲",
+          "description": "擊敗巨奇利"
+        },
+        "schinese": {
+          "name": "甲壳凶虫",
+          "description": "击败巨奇利"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_008": {
+      "translations": {
+        "english": {
+          "name": "Cursed God",
+          "description": "Defeated Tatari-Unkami."
+        },
+        "japanese": {
+          "name": "祟神",
+          "description": "タタリウンカミを撃破した"
+        },
+        "tchinese": {
+          "name": "祟神",
+          "description": "擊敗祟溫凱米"
+        },
+        "schinese": {
+          "name": "祟神",
+          "description": "击败祟温凯米"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_009": {
+      "translations": {
+        "english": {
+          "name": "Terrible Lizard",
+          "description": "Defeated Azure Gaunji."
+        },
+        "japanese": {
+          "name": "凶雄竜",
+          "description": "ガウンジ・蒼を撃破した"
+        },
+        "tchinese": {
+          "name": "凶雄龍",
+          "description": "擊敗烈獸・蒼"
+        },
+        "schinese": {
+          "name": "凶雄龙",
+          "description": "击败烈兽·苍"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_010": {
+      "translations": {
+        "english": {
+          "name": "Stormclad",
+          "description": "Defeated Mikazuchi."
+        },
+        "japanese": {
+          "name": "鳴神",
+          "description": "ミカヅチを撃破した"
+        },
+        "tchinese": {
+          "name": "鳴神",
+          "description": "擊敗御雷"
+        },
+        "schinese": {
+          "name": "鸣神",
+          "description": "击败御雷"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_011": {
+      "translations": {
+        "english": {
+          "name": "Ultimate Striker",
+          "description": "Used a Final Strike."
+        },
+        "japanese": {
+          "name": "究極の一手",
+          "description": "必殺奥義を発動した"
+        },
+        "tchinese": {
+          "name": "究極殺招",
+          "description": "發動必殺奧義"
+        },
+        "schinese": {
+          "name": "究极杀招",
+          "description": "发动必杀奥义"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_012": {
+      "translations": {
+        "english": {
+          "name": "Synchronicity",
+          "description": "Activate Spirit Level 5 of any Sigil."
+        },
+        "japanese": {
+          "name": "以心伝心",
+          "description": "陣効果［伍ノ型］を発動した"
+        },
+        "tchinese": {
+          "name": "以心傳心",
+          "description": "發動陣效果［伍之型］"
+        },
+        "schinese": {
+          "name": "以心传心",
+          "description": "发动阵效果［伍之型］"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_013": {
+      "translations": {
+        "english": {
+          "name": "Oshtor's Elite",
+          "description": "Obtained the \"Spy\" Stealth Rank."
+        },
+        "japanese": {
+          "name": "オシュトルの精鋭",
+          "description": "隠密段位［隠密］に昇格した"
+        },
+        "tchinese": {
+          "name": "奧修特爾的精兵",
+          "description": "升格至密探段位［密探］"
+        },
+        "schinese": {
+          "name": "奥修特尔的精兵",
+          "description": "升格至密探段位［密探］"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_014": {
+      "translations": {
+        "english": {
+          "name": "Upgrade Master",
+          "description": "Unlocked Master-Quality equipment upgrades."
+        },
+        "japanese": {
+          "name": "錬成の達人",
+          "description": "装備錬成で［超級錬成］を解禁した"
+        },
+        "tchinese": {
+          "name": "煉成達人",
+          "description": "在裝備煉成中解禁［超級煉成］"
+        },
+        "schinese": {
+          "name": "炼成达人",
+          "description": "在装备炼成中解禁［超级炼成］"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_015": {
+      "translations": {
+        "english": {
+          "name": "Distinguished Service",
+          "description": "Received an additional reward for covering the board in military medals."
+        },
+        "japanese": {
+          "name": "功労者",
+          "description": "武功勲章で盤面を揃え、追加報酬を受け取った"
+        },
+        "tchinese": {
+          "name": "有功之人",
+          "description": "在武功勛章中獲得對應勛章，領取追加報酬"
+        },
+        "schinese": {
+          "name": "有功之人",
+          "description": "在武功勋章中获得对应勋章，领取追加报酬"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_016": {
+      "translations": {
+        "english": {
+          "name": "Snowbound Encounter",
+          "description": "Started on your journey."
+        },
+        "japanese": {
+          "name": "雪国の出会い",
+          "description": "物語が始まった"
+        },
+        "tchinese": {
+          "name": "雪國邂逅",
+          "description": "開始劇情"
+        },
+        "schinese": {
+          "name": "雪国邂逅",
+          "description": "开始剧情"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_017": {
+      "translations": {
+        "english": {
+          "name": "Extermination",
+          "description": "Exterminated the Gigiri."
+        },
+        "japanese": {
+          "name": "害蟲駆除",
+          "description": "ギギリを駆除した"
+        },
+        "tchinese": {
+          "name": "驅逐害蟲",
+          "description": "驅除奇奇利"
+        },
+        "schinese": {
+          "name": "驱逐害虫",
+          "description": "驱除奇奇利"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_018": {
+      "translations": {
+        "english": {
+          "name": "Familiar Threat",
+          "description": "Survived the Boro-Gigiri."
+        },
+        "japanese": {
+          "name": "伏蟲重来",
+          "description": "ボロギギリから生き延びた"
+        },
+        "tchinese": {
+          "name": "潛蟲再襲",
+          "description": "從巨奇利爪下逃生"
+        },
+        "schinese": {
+          "name": "潜虫再袭",
+          "description": "从巨奇利爪下逃生"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_019": {
+      "translations": {
+        "english": {
+          "name": "Bandits",
+          "description": "Captured the Moznu Bandits."
+        },
+        "japanese": {
+          "name": "賊と賊",
+          "description": "モズヌ一家を捕らえた"
+        },
+        "tchinese": {
+          "name": "賊人與賊人",
+          "description": "捕獲伯勞一夥"
+        },
+        "schinese": {
+          "name": "贼人与贼人",
+          "description": "捕获伯劳一伙"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_020": {
+      "translations": {
+        "english": {
+          "name": "First Mission",
+          "description": "Punished the Moznu Bandits."
+        },
+        "japanese": {
+          "name": "最初の任務",
+          "description": "モズヌ一家をこらしめた"
+        },
+        "tchinese": {
+          "name": "最初的任務",
+          "description": "懲罰伯勞一夥"
+        },
+        "schinese": {
+          "name": "最初的任务",
+          "description": "惩罚伯劳一伙"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_021": {
+      "translations": {
+        "english": {
+          "name": "Playing with Fire",
+          "description": "Repelled the Nosuri Brigade."
+        },
+        "japanese": {
+          "name": "禁じられた火遊び",
+          "description": "ノスリ旅団を撃退した"
+        },
+        "tchinese": {
+          "name": "禁忌的玩火行為",
+          "description": "擊退鵟旅團"
+        },
+        "schinese": {
+          "name": "禁忌的玩火行为",
+          "description": "击退鵟旅团"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_022": {
+      "translations": {
+        "english": {
+          "name": "Vice and Virtue",
+          "description": "Destroyed the Moznu Bandits."
+        },
+        "japanese": {
+          "name": "悪徳の栄え",
+          "description": "モズヌ一家を壊滅させた"
+        },
+        "tchinese": {
+          "name": "惡德之榮",
+          "description": "搗毀伯勞一夥"
+        },
+        "schinese": {
+          "name": "恶德之荣",
+          "description": "捣毁伯劳一伙"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_023": {
+      "translations": {
+        "english": {
+          "name": "Bugs on a Boat",
+          "description": "Exposed the Dekopompo conspiracy."
+        },
+        "japanese": {
+          "name": "闘蟲事件簿",
+          "description": "デコポンポの陰謀を暴いた"
+        },
+        "tchinese": {
+          "name": "鬥蟲事件簿",
+          "description": "揭露凸砰砰的陰謀"
+        },
+        "schinese": {
+          "name": "斗虫事件簿",
+          "description": "揭露凸砰砰的阴谋"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_024": {
+      "translations": {
+        "english": {
+          "name": "The Prisoners",
+          "description": "Released Jachdwalt."
+        },
+        "japanese": {
+          "name": "囚われるもの",
+          "description": "ヤクトワルトを解放した"
+        },
+        "tchinese": {
+          "name": "被囚禁者",
+          "description": "解放亞庫托瓦爾特"
+        },
+        "schinese": {
+          "name": "被囚禁者",
+          "description": "解放亚库托瓦尔特"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_025": {
+      "translations": {
+        "english": {
+          "name": "Remnants",
+          "description": "Recovered lost memories of the past."
+        },
+        "japanese": {
+          "name": "記憶の残照",
+          "description": "過去の記憶を取り戻した"
+        },
+        "tchinese": {
+          "name": "記憶殘影",
+          "description": "取回過去的記憶"
+        },
+        "schinese": {
+          "name": "记忆残影",
+          "description": "取回过去的记忆"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_026": {
+      "translations": {
+        "english": {
+          "name": "Shadows",
+          "description": "Repelled the mysterious assassin."
+        },
+        "japanese": {
+          "name": "影",
+          "description": "謎の刺客を撃退した"
+        },
+        "tchinese": {
+          "name": "影",
+          "description": "擊退神秘刺客"
+        },
+        "schinese": {
+          "name": "影",
+          "description": "击退神秘刺客"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_027": {
+      "translations": {
+        "english": {
+          "name": "Conqueror",
+          "description": "Defeated Vurai."
+        },
+        "japanese": {
+          "name": "覇者たるもの",
+          "description": "ヴライを撃破した"
+        },
+        "tchinese": {
+          "name": "身為霸者",
+          "description": "擊敗武賴"
+        },
+        "schinese": {
+          "name": "身为霸者",
+          "description": "击败武赖"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_028": {
+      "translations": {
+        "english": {
+          "name": "Chained Secrets",
+          "description": "Used a True Chain."
+        },
+        "japanese": {
+          "name": "連撃の真髄",
+          "description": "真・連撃を発動した"
+        },
+        "tchinese": {
+          "name": "連擊的精髓",
+          "description": "發動真・連擊"
+        },
+        "schinese": {
+          "name": "连击的精髓",
+          "description": "发动真·连击"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_029": {
+      "translations": {
+        "english": {
+          "name": "Kabukimono",
+          "description": "Changed into a different outfit."
+        },
+        "japanese": {
+          "name": "傾奇者",
+          "description": "別の衣装に着替えた"
+        },
+        "tchinese": {
+          "name": "傾奇者",
+          "description": "更換其他服裝"
+        },
+        "schinese": {
+          "name": "倾奇者",
+          "description": "更换其他服装"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_030": {
+      "translations": {
+        "english": {
+          "name": "Stealth Apprentice",
+          "description": "Obtained the \"Apprentice\" Stealth Rank."
+        },
+        "japanese": {
+          "name": "隠密見習い",
+          "description": "隠密段位［見習い］に昇格した"
+        },
+        "tchinese": {
+          "name": "見習密探",
+          "description": "升格至密探段位［見習］"
+        },
+        "schinese": {
+          "name": "见习密探",
+          "description": "升格至密探段位［见习］"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_031": {
+      "translations": {
+        "english": {
+          "name": "Ninja",
+          "description": "Obtained the \"Shinobi\" Stealth Rank."
+        },
+        "japanese": {
+          "name": "忍者",
+          "description": "隠密段位［忍］に昇格した"
+        },
+        "tchinese": {
+          "name": "忍者",
+          "description": "升格至密探段位［忍］"
+        },
+        "schinese": {
+          "name": "忍者",
+          "description": "升格至密探段位［忍］"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_032": {
+      "translations": {
+        "english": {
+          "name": "Upgrade Journeyman",
+          "description": "Unlocked Mid-Quality equipment upgrades."
+        },
+        "japanese": {
+          "name": "錬成中級者",
+          "description": "装備錬成で［中級錬成］を解禁した"
+        },
+        "tchinese": {
+          "name": "煉成中級者",
+          "description": "在裝備煉成中解禁［中級煉成］"
+        },
+        "schinese": {
+          "name": "炼成中级者",
+          "description": "在装备炼成中解禁［中级炼成］"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_033": {
+      "translations": {
+        "english": {
+          "name": "Upgrade Expert",
+          "description": "Unlocked High-Quality equipment upgrades."
+        },
+        "japanese": {
+          "name": "錬成上級者",
+          "description": "装備錬成で［上級錬成］を解禁した"
+        },
+        "tchinese": {
+          "name": "煉成上級者",
+          "description": "在裝備煉成中解禁［上級煉成］"
+        },
+        "schinese": {
+          "name": "炼成上级者",
+          "description": "在装备炼成中解禁［上级炼成］"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_034": {
+      "translations": {
+        "english": {
+          "name": "First Medal",
+          "description": "Obtained a Military Medal reward."
+        },
+        "japanese": {
+          "name": "最初の勲章",
+          "description": "武功勲章で報酬を受け取った"
+        },
+        "tchinese": {
+          "name": "最初的勛章",
+          "description": "在武功勛章中領取報酬"
+        },
+        "schinese": {
+          "name": "最初的勋章",
+          "description": "在武功勋章中领取报酬"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_035": {
+      "translations": {
+        "english": {
+          "name": "Camaraderie",
+          "description": "Saved an ally during a mission."
+        },
+        "japanese": {
+          "name": "仲間想い",
+          "description": "任務中、仲間を救助した"
+        },
+        "tchinese": {
+          "name": "心繫同伴",
+          "description": "任務中救助同伴"
+        },
+        "schinese": {
+          "name": "心系同伴",
+          "description": "任务中救助同伴"
+        }
+      }
+    }
+  }
+}
