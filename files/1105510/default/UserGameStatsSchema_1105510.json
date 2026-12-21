@@ -1,0 +1,1358 @@
+{
+  "version": 2,
+  "app_id": "1105510",
+  "variant_id": "default",
+  "languages": [
+    "english",
+    "japanese",
+    "koreana",
+    "schinese",
+    "tchinese"
+  ],
+  "achievements": {
+    "ACHIEVEMENT_0": {
+      "translations": {
+        "english": {
+          "name": "The Dream, Fulfilled",
+          "description": "Acquire all achievements in the game."
+        },
+        "japanese": {
+          "name": "夢、叶えし者",
+          "description": "ゲームで他の実績をすべて獲得する。"
+        },
+        "koreana": {
+          "name": "꿈을 이루는 자",
+          "description": "게임에서 다른 모든 업적을 달성해보세요."
+        },
+        "schinese": {
+          "name": "实现梦想者",
+          "description": "获得全部成就"
+        },
+        "tchinese": {
+          "name": "實現夢想者",
+          "description": "完成遊戲中所有成就。"
+        }
+      }
+    },
+    "ACHIEVEMENT_1": {
+      "translations": {
+        "english": {
+          "name": "Welcome to Nagasugai",
+          "description": "Visit Nagasugai for the first time."
+        },
+        "japanese": {
+          "name": "ようこそ永洲街へ",
+          "description": "永洲街に初めて訪れた"
+        },
+        "koreana": {
+          "name": "어서 오세요, 나가스 거리에",
+          "description": "나가스 거리에 처음 방문했다"
+        },
+        "schinese": {
+          "name": "欢迎来到永洲街",
+          "description": "初次造访永洲街"
+        },
+        "tchinese": {
+          "name": "歡迎來到永洲街",
+          "description": "初次造訪永洲街"
+        }
+      }
+    },
+    "ACHIEVEMENT_2": {
+      "translations": {
+        "english": {
+          "name": "Back into the Fray",
+          "description": "Clear Part 1 of the story."
+        },
+        "japanese": {
+          "name": "第一部クリア",
+          "description": "第一部をクリアした"
+        },
+        "koreana": {
+          "name": "1부 클리어",
+          "description": "1부를 클리어했다"
+        },
+        "schinese": {
+          "name": "第一部完成",
+          "description": "完成第一部"
+        },
+        "tchinese": {
+          "name": "第一部完成",
+          "description": "完成第一部"
+        }
+      }
+    },
+    "ACHIEVEMENT_3": {
+      "translations": {
+        "english": {
+          "name": "No Prison Can Hold Me",
+          "description": "Clear Part 2 of the story."
+        },
+        "japanese": {
+          "name": "第二部クリア",
+          "description": "第二部をクリアした"
+        },
+        "koreana": {
+          "name": "2부 클리어",
+          "description": "2부를 클리어했다"
+        },
+        "schinese": {
+          "name": "第二部完成",
+          "description": "完成第二部"
+        },
+        "tchinese": {
+          "name": "第二部完成",
+          "description": "完成第二部"
+        }
+      }
+    },
+    "ACHIEVEMENT_4": {
+      "translations": {
+        "english": {
+          "name": "Reunited",
+          "description": "Akiyama and Haruka reunited."
+        },
+        "japanese": {
+          "name": "再会",
+          "description": "秋山と遥が再会した"
+        },
+        "koreana": {
+          "name": "재회",
+          "description": "아키야마와 하루카가 재회했다"
+        },
+        "schinese": {
+          "name": "重逢",
+          "description": "秋山与遥再次重逢"
+        },
+        "tchinese": {
+          "name": "重逢",
+          "description": "秋山與遙再次重逢"
+        }
+      }
+    },
+    "ACHIEVEMENT_5": {
+      "translations": {
+        "english": {
+          "name": "Japan Dome Awaits",
+          "description": "Clear Part 3 of the story."
+        },
+        "japanese": {
+          "name": "第三部クリア",
+          "description": "第三部をクリアした"
+        },
+        "koreana": {
+          "name": "3부 클리어",
+          "description": "3부를 클리어했다"
+        },
+        "schinese": {
+          "name": "第三部完成",
+          "description": "完成第三部"
+        },
+        "tchinese": {
+          "name": "第三部完成",
+          "description": "完成第三部"
+        }
+      }
+    },
+    "ACHIEVEMENT_6": {
+      "translations": {
+        "english": {
+          "name": "Out of the Park",
+          "description": "Clear Part 4 of the story."
+        },
+        "japanese": {
+          "name": "第四部クリア",
+          "description": "第四部をクリアした"
+        },
+        "koreana": {
+          "name": "4부 클리어",
+          "description": "4부를 클리어했다"
+        },
+        "schinese": {
+          "name": "第四部完成",
+          "description": "完成第四部"
+        },
+        "tchinese": {
+          "name": "第四部完成",
+          "description": "完成第四部"
+        }
+      }
+    },
+    "ACHIEVEMENT_7": {
+      "translations": {
+        "english": {
+          "name": "Thank You!",
+          "description": "Clear the Finale."
+        },
+        "japanese": {
+          "name": "感謝-スタッフ一同-",
+          "description": "最終部をクリアした"
+        },
+        "koreana": {
+          "name": "감사합니다 -스태프 일동-",
+          "description": "최종부를 클리어했다"
+        },
+        "schinese": {
+          "name": "全体工作人员向您致谢",
+          "description": "完成最终部"
+        },
+        "tchinese": {
+          "name": "全體工作人員向您致謝 ",
+          "description": "完成最終部"
+        }
+      }
+    },
+    "ACHIEVEMENT_8": {
+      "translations": {
+        "english": {
+          "name": "Heir to the Legend",
+          "description": "Clear Legend Mode."
+        },
+        "japanese": {
+          "name": "伝説を継ぐもの",
+          "description": "EX-HARDモードでクリアした"
+        },
+        "koreana": {
+          "name": "전설을 잇는 자",
+          "description": "EX HARD 모드로 클리어했다"
+        },
+        "schinese": {
+          "name": "继承传说者",
+          "description": "完成 EX-HARD 模式"
+        },
+        "tchinese": {
+          "name": "繼承傳說者",
+          "description": "完成ＥＸ－ＨＡＲＤ模式"
+        }
+      }
+    },
+    "ACHIEVEMENT_9": {
+      "translations": {
+        "english": {
+          "name": "Ultimate Heir",
+          "description": "Clear all Ultimate Matches."
+        },
+        "japanese": {
+          "name": "究極を継ぐもの",
+          "description": "ULTIMATE BATTLESを全てクリアした"
+        },
+        "koreana": {
+          "name": "궁극을 잇는 자",
+          "description": "ULTIMATE BATTLES를 전부 클리어했다"
+        },
+        "schinese": {
+          "name": "继承究极者",
+          "description": "完成所有 ULTIMATE·BATTLES"
+        },
+        "tchinese": {
+          "name": "繼承究極者 ",
+          "description": "完成所有ＵＬＴＩＭＡＴＥ　ＢＡＴＴＬＥＳ"
+        }
+      }
+    },
+    "ACHIEVEMENT_10": {
+      "translations": {
+        "english": {
+          "name": "No Easy Way Out",
+          "description": "Clear Normal Mode without changing difficulty to Easy."
+        },
+        "japanese": {
+          "name": "生きることは逃げないこと",
+          "description": "NORMALモードで一度も難易度をEASYに落とさずクリアした"
+        },
+        "koreana": {
+          "name": "산다는 것은 도망치지 않는 것",
+          "description": "NORMAL 모드에서 난이도를 EASY로 한 번도 낮추지 않고 클리어했다"
+        },
+        "schinese": {
+          "name": "活着就不能逃避",
+          "description": "于 NORMAL 难度下，从未将难度暂时降为 EASY 并通关"
+        },
+        "tchinese": {
+          "name": "活著就不能逃避",
+          "description": "於ＮＯＲＭＡＬ難度下，從未將難度暫時降為ＥＡＳＹ並通關"
+        }
+      }
+    },
+    "ACHIEVEMENT_11": {
+      "translations": {
+        "english": {
+          "name": "Devil Killers Defeated",
+          "description": "Defeat the leader of the Devil Killers."
+        },
+        "japanese": {
+          "name": "デビルキラー撃破",
+          "description": "デビルキラーリーダーを撃破し、解散させた"
+        },
+        "koreana": {
+          "name": "데빌 킬러 격파",
+          "description": "데빌 킬러 리더를 격파하고 해산시켰다"
+        },
+        "schinese": {
+          "name": "打倒恶魔杀手",
+          "description": "打倒恶魔杀手首领，并令其解散"
+        },
+        "tchinese": {
+          "name": "打倒惡魔殺手",
+          "description": "打倒惡魔殺手首領，並令其解散"
+        }
+      }
+    },
+    "ACHIEVEMENT_12": {
+      "translations": {
+        "english": {
+          "name": "Veteran Driver",
+          "description": "Complete 10 taxi missions."
+        },
+        "japanese": {
+          "name": "ベテランドライバー",
+          "description": "送迎ミッションを１０個こなした"
+        },
+        "koreana": {
+          "name": "베테랑 드라이버",
+          "description": "콜 미션을 10개 소화했다"
+        },
+        "schinese": {
+          "name": "老司机",
+          "description": "完成 10 个接送任务"
+        },
+        "tchinese": {
+          "name": "老司機",
+          "description": "完成１０個接送任務"
+        }
+      }
+    },
+    "ACHIEVEMENT_13": {
+      "translations": {
+        "english": {
+          "name": "Yama-oroshi Defeated",
+          "description": "Defeat Yama-oroshi in Saejima's Side Story."
+        },
+        "japanese": {
+          "name": "ヤマオロシ撃破",
+          "description": "アナザードラマにてヤマオロシを撃破した"
+        },
+        "koreana": {
+          "name": "야마오로시 격파",
+          "description": "어나더 드라마에서 야마오로시를 격파했다"
+        },
+        "schinese": {
+          "name": "打倒山风",
+          "description": "于额外篇章打倒山风"
+        },
+        "tchinese": {
+          "name": "打倒山風",
+          "description": "於額外篇章打倒山風"
+        }
+      }
+    },
+    "ACHIEVEMENT_14": {
+      "translations": {
+        "english": {
+          "name": "Full-fledged Hunter",
+          "description": "Complete 5 contract missions in Saejima's Side Story."
+        },
+        "japanese": {
+          "name": "一人前のマタギ",
+          "description": "請負ミッションを５個完了した"
+        },
+        "koreana": {
+          "name": "어엿한 마타기",
+          "description": "청부 미션을 5개 완료했다"
+        },
+        "schinese": {
+          "name": "资深又鬼",
+          "description": "完成 5 个承包任务"
+        },
+        "tchinese": {
+          "name": "資深又鬼",
+          "description": "完成５個承包任務"
+        }
+      }
+    },
+    "ACHIEVEMENT_15": {
+      "translations": {
+        "english": {
+          "name": "Trendy Idol",
+          "description": "Play all job types in Haruka's Side Story."
+        },
+        "japanese": {
+          "name": "売れっ子アイドル",
+          "description": "お仕事を全種類プレイした"
+        },
+        "koreana": {
+          "name": "인기 아이돌",
+          "description": "모든 종류의 스케줄을 플레이했다"
+        },
+        "schinese": {
+          "name": "人气偶像",
+          "description": "游玩全部的工作体验"
+        },
+        "tchinese": {
+          "name": "人氣偶像",
+          "description": "遊玩全部的工作體驗"
+        }
+      }
+    },
+    "ACHIEVEMENT_16": {
+      "translations": {
+        "english": {
+          "name": "You're the Princess",
+          "description": "Win against T-Set in the Princess League Finals."
+        },
+        "japanese": {
+          "name": "君がプリンセス",
+          "description": "Ｔ－ＳＥＴにプリンセスリーグ決勝ファイナルラウンドで勝利した"
+        },
+        "koreana": {
+          "name": "프린세스는 너",
+          "description": "프린세스 리그 결승 파이널 라운드에서 T-SET를 이겼다"
+        },
+        "schinese": {
+          "name": "你是我的公主",
+          "description": "在公主选秀赛最终决战中胜过 T-SET"
+        },
+        "tchinese": {
+          "name": "你是我的公主",
+          "description": "在公主選秀賽最終決戰中勝過Ｔ－ＳＥＴ"
+        }
+      }
+    },
+    "ACHIEVEMENT_17": {
+      "translations": {
+        "english": {
+          "name": "A Bond Between Dancers",
+          "description": "Settle things with Akari at the Dance Battle Summit."
+        },
+        "japanese": {
+          "name": "ダンスで紡ぐ絆",
+          "description": "ダンスバトルサミットでアカリと決着をつけた"
+        },
+        "koreana": {
+          "name": "댄스로 맺은 인연",
+          "description": "댄스 배틀 서밋에서 아카리와 승부를 지었다"
+        },
+        "schinese": {
+          "name": "以舞会友",
+          "description": "在热舞对战高峰会中和朱里分出胜负"
+        },
+        "tchinese": {
+          "name": "以舞會友",
+          "description": "在熱舞對戰高峰會中和朱里分出勝負"
+        }
+      }
+    },
+    "ACHIEVEMENT_18": {
+      "translations": {
+        "english": {
+          "name": "End of the Line",
+          "description": "Win the final showdown against Shirakawa in Shinada's Side Story."
+        },
+        "japanese": {
+          "name": "因縁の終着",
+          "description": "白河との最終決戦で勝利した"
+        },
+        "koreana": {
+          "name": "인연의 종착",
+          "description": "시라카와와의 최종 결전에서 승리했다"
+        },
+        "schinese": {
+          "name": "了结恩怨",
+          "description": "与白河的最终决战获得胜利"
+        },
+        "tchinese": {
+          "name": "了結恩怨",
+          "description": "與白河的最終決戰獲得勝利"
+        }
+      }
+    },
+    "ACHIEVEMENT_19": {
+      "translations": {
+        "english": {
+          "name": "Big Hitter",
+          "description": "Complete 10 baseball sub missions in Shinada's Side Story."
+        },
+        "japanese": {
+          "name": "かっとばした男",
+          "description": "野球のサブミッションを１０個クリアした"
+        },
+        "koreana": {
+          "name": "날려버린 남자",
+          "description": "야구의 서브 미션을 10개 클리어했다"
+        },
+        "schinese": {
+          "name": "长打者",
+          "description": "完成 10 个棒球的支线任务"
+        },
+        "tchinese": {
+          "name": "長打者",
+          "description": "完成１０個棒球的支線任務"
+        }
+      }
+    },
+    "ACHIEVEMENT_20": {
+      "translations": {
+        "english": {
+          "name": "Hall of Famer",
+          "description": "Achieve 100% on your Completion List."
+        },
+        "japanese": {
+          "name": "殿堂入りプレイヤー",
+          "description": "リザルトのコンプリートトータルが100%になった"
+        },
+        "koreana": {
+          "name": "전당 입성 플레이어",
+          "description": "총 컴플리트가 100%가 되었다"
+        },
+        "schinese": {
+          "name": "名人堂玩家",
+          "description": "成就目录完成度达到 100%"
+        },
+        "tchinese": {
+          "name": "名人堂玩家",
+          "description": "成就目錄完成度達到１００％"
+        }
+      }
+    },
+    "ACHIEVEMENT_21": {
+      "translations": {
+        "english": {
+          "name": "Substory Baby",
+          "description": "10 substories complete or finished."
+        },
+        "japanese": {
+          "name": "サブストーリー１０",
+          "description": "１０個のサブストーリーを「完」または「終」にした"
+        },
+        "koreana": {
+          "name": "서브 스토리 10",
+          "description": "10개의 서브 스토리를 「완결」 혹은 「종결」"
+        },
+        "schinese": {
+          "name": "支线故事 10",
+          "description": "10 个支线故事达成「完」或「终」"
+        },
+        "tchinese": {
+          "name": "支線故事１０",
+          "description": "１０個支線故事達成「完」或「終」"
+        }
+      }
+    },
+    "ACHIEVEMENT_22": {
+      "translations": {
+        "english": {
+          "name": "Substory Prince",
+          "description": "30 substories complete or finished."
+        },
+        "japanese": {
+          "name": "サブストーリー３０",
+          "description": "３０個のサブストーリーを「完」または「終」にした"
+        },
+        "koreana": {
+          "name": "서브 스토리 30",
+          "description": "30개의 서브 스토리를 「완결」 혹은 「종결」"
+        },
+        "schinese": {
+          "name": "支线故事 30",
+          "description": "30 个支线故事达成「完」或「终」"
+        },
+        "tchinese": {
+          "name": "支線故事３０",
+          "description": "３０個支線故事達成「完」或「終」"
+        }
+      }
+    },
+    "ACHIEVEMENT_23": {
+      "translations": {
+        "english": {
+          "name": "Substory King",
+          "description": "50 substories complete or finished."
+        },
+        "japanese": {
+          "name": "サブストーリー５０",
+          "description": "５０個のサブストーリーを「完」または「終」にした"
+        },
+        "koreana": {
+          "name": "서브 스토리 50",
+          "description": "50개의 서브 스토리를 「완결」 혹은 「종결」"
+        },
+        "schinese": {
+          "name": "支线故事 50",
+          "description": "50 个支线故事达成「完」或「终」"
+        },
+        "tchinese": {
+          "name": "支線故事５０",
+          "description": "５０個支線故事達成「完」或「終」"
+        }
+      }
+    },
+    "ACHIEVEMENT_24": {
+      "translations": {
+        "english": {
+          "name": "Substory God",
+          "description": "Defeat Amon."
+        },
+        "japanese": {
+          "name": "サブストーリー完全制覇",
+          "description": "亜門を撃破した"
+        },
+        "koreana": {
+          "name": "서브 스토리 완전 제패",
+          "description": "아몬을 격파했다"
+        },
+        "schinese": {
+          "name": "完全称霸支线故事",
+          "description": "打倒了亚门"
+        },
+        "tchinese": {
+          "name": "完全稱霸支線故事",
+          "description": "打倒了亞門 "
+        }
+      }
+    },
+    "ACHIEVEMENT_25": {
+      "translations": {
+        "english": {
+          "name": "Gourmet Dragon",
+          "description": "Order food at all eateries."
+        },
+        "japanese": {
+          "name": "食べ歩きの龍",
+          "description": "全ての飲食店で注文をした"
+        },
+        "koreana": {
+          "name": "맛집 탐방의 용",
+          "description": "모든 음식점에서 주문했다"
+        },
+        "schinese": {
+          "name": "品尝美食之龙",
+          "description": "在所有餐饮店点过餐"
+        },
+        "tchinese": {
+          "name": "品嚐美食之龍",
+          "description": "於所有餐飲店點餐過"
+        }
+      }
+    },
+    "ACHIEVEMENT_26": {
+      "translations": {
+        "english": {
+          "name": "Sightseeing Dragon",
+          "description": "Shoot a picture of at least 1 tourist spot in each city."
+        },
+        "japanese": {
+          "name": "観光の龍",
+          "description": "ビューポイントを各都市で１つ以上撮影した"
+        },
+        "koreana": {
+          "name": "관광의 용",
+          "description": "뷰 포인트를 각 도시에서 1개 이상 촬영했다"
+        },
+        "schinese": {
+          "name": "观光之龙",
+          "description": "在各个都市的俯瞰地点至少摄影过一次以上"
+        },
+        "tchinese": {
+          "name": "觀光之龍",
+          "description": "在各個都市的俯瞰地點至少攝影過一次以上"
+        }
+      }
+    },
+    "ACHIEVEMENT_27": {
+      "translations": {
+        "english": {
+          "name": "Eyes on the Ground",
+          "description": "Find a total of 100 pieces of garbage, map scraps, drawing tickets, and locker keys."
+        },
+        "japanese": {
+          "name": "下を向いて歩こう",
+          "description": "ゴミ、地図の破片、福引券、ロッカーキーを累計１００個入手した"
+        },
+        "koreana": {
+          "name": "바닥을 보며 걷자",
+          "description": "쓰레기, 지도 조각, 경품 추첨권, 보관함 열쇠를 총 100개 입수했다"
+        },
+        "schinese": {
+          "name": "注意脚边",
+          "description": "累计捡起 100 个垃圾、地图碎片、抽奖券、置物柜钥匙"
+        },
+        "tchinese": {
+          "name": "注意腳邊",
+          "description": "累計撿起１００個垃圾、地圖碎片、抽獎券、置物櫃鑰匙"
+        }
+      }
+    },
+    "ACHIEVEMENT_28": {
+      "translations": {
+        "english": {
+          "name": "Thrilling First Date",
+          "description": "Take a hostess on an after-hours date for the first time."
+        },
+        "japanese": {
+          "name": "ドキドキ初デート",
+          "description": "現実世界でキャバ嬢と初めてアフターデートをした"
+        },
+        "koreana": {
+          "name": "두근두근 첫 데이트",
+          "description": "현실 세계에서 캬바걸과 처음으로 애프터 데이트를 했다"
+        },
+        "schinese": {
+          "name": "心跳加速的第一次约会",
+          "description": "在现实世界初次和公关小姐店外约会"
+        },
+        "tchinese": {
+          "name": "心跳加速的第一次約會",
+          "description": "在現實世界初次和公關小姐店外約會"
+        }
+      }
+    },
+    "ACHIEVEMENT_29": {
+      "translations": {
+        "english": {
+          "name": "A Toast Together",
+          "description": "Finish the final cabaret club event."
+        },
+        "japanese": {
+          "name": "みんなで乾杯！",
+          "description": "キャバクライベントを終え、みんなで乾杯をした"
+        },
+        "koreana": {
+          "name": "모두 함께 건배!",
+          "description": "캬바클럽 이벤트를 마치고 모두 함께 건배했다"
+        },
+        "schinese": {
+          "name": "大家一起干杯！",
+          "description": "结束公关俱乐部事件，和大家一起干杯"
+        },
+        "tchinese": {
+          "name": "大家一起乾杯！",
+          "description": "結束公關俱樂部事件，和大家一起乾杯"
+        }
+      }
+    },
+    "ACHIEVEMENT_30": {
+      "translations": {
+        "english": {
+          "name": "Life is About Learning",
+          "description": "Complete a training mission with each master."
+        },
+        "japanese": {
+          "name": "学ぶことこそ人生だ",
+          "description": "それぞれの師匠で１回以上修行ミッションをクリアした"
+        },
+        "koreana": {
+          "name": "배우는 것이 인생",
+          "description": "각 사부에게 1회 이상 수행 미션을 클리어했다"
+        },
+        "schinese": {
+          "name": "人生就是不断学习",
+          "description": "于每个师父底下，完成一次以上的修行任务"
+        },
+        "tchinese": {
+          "name": "人生就是不斷學習",
+          "description": "於每個師父底下，完成一次以上的修行任務"
+        }
+      }
+    },
+    "ACHIEVEMENT_31": {
+      "translations": {
+        "english": {
+          "name": "Reaching the Limit",
+          "description": "Raise all player characters to level 20."
+        },
+        "japanese": {
+          "name": "もう限界です",
+          "description": "全プレイヤーキャラクターのレベルを２０以上にした"
+        },
+        "koreana": {
+          "name": "이제 한계입니다",
+          "description": "모든 플레이어 캐릭터의 레벨을 20 이상으로 만들었다"
+        },
+        "schinese": {
+          "name": "已经是极限了",
+          "description": "所有可操作角色的等级提升到 20 以上"
+        },
+        "tchinese": {
+          "name": "已經是極限了",
+          "description": "所有玩者角色的等級提升到２０以上"
+        }
+      }
+    },
+    "ACHIEVEMENT_32": {
+      "translations": {
+        "english": {
+          "name": "The Chosen One",
+          "description": "Complete a Victory Road event for the first time."
+        },
+        "japanese": {
+          "name": "選ばれし者",
+          "description": "ビクトリーロードイベントをはじめてクリアした"
+        },
+        "koreana": {
+          "name": "선택받은 자",
+          "description": "빅토리 로드 이벤트를 처음으로 클리어했다"
+        },
+        "schinese": {
+          "name": "天选之人",
+          "description": "第一次完成胜利之路事件"
+        },
+        "tchinese": {
+          "name": "天選之人",
+          "description": "第一次完成勝利之路事件"
+        }
+      }
+    },
+    "ACHIEVEMENT_33": {
+      "translations": {
+        "english": {
+          "name": "Top Ten",
+          "description": "Rank in the top 10 at the Coliseum for the first time."
+        },
+        "japanese": {
+          "name": "１０本の指",
+          "description": "闘技場のランキングで初めてベスト１０入りした"
+        },
+        "koreana": {
+          "name": "열 개의 손가락",
+          "description": "투기장 랭킹에서 처음으로 TOP 10에 들었다"
+        },
+        "schinese": {
+          "name": "前 10 强者",
+          "description": "于斗技场的排行榜初次登上前 10 名"
+        },
+        "tchinese": {
+          "name": "前１０強者",
+          "description": "於鬥技場的排行榜初次登上前１０名"
+        }
+      }
+    },
+    "ACHIEVEMENT_34": {
+      "translations": {
+        "english": {
+          "name": "Kitted Out",
+          "description": "Get Kamiyama Works to level 5."
+        },
+        "japanese": {
+          "name": "使えるものは使いたい",
+          "description": "ワークス上山のレベルが５になった"
+        },
+        "koreana": {
+          "name": "쓸 수 있는 건 뭐든 쓰자",
+          "description": "WORKS 카미야마의 레벨이 5가 되었다"
+        },
+        "schinese": {
+          "name": "能者多劳",
+          "description": "WORKS 上山的等级提升到 5"
+        },
+        "tchinese": {
+          "name": "能者多勞",
+          "description": "WORKS上山的等級提升到５"
+        }
+      }
+    },
+    "ACHIEVEMENT_35": {
+      "translations": {
+        "english": {
+          "name": "Major Revelation",
+          "description": "Complete all Revelations."
+        },
+        "japanese": {
+          "name": "我、天啓を得たり",
+          "description": "全ての天啓を終えた"
+        },
+        "koreana": {
+          "name": "나, 천계를 얻었나니!",
+          "description": "모든 천계를 마쳤다"
+        },
+        "schinese": {
+          "name": "吾得天启！",
+          "description": "观看过所有天启"
+        },
+        "tchinese": {
+          "name": "吾得天啟！",
+          "description": "觀看過所有天啟"
+        }
+      }
+    },
+    "ACHIEVEMENT_36": {
+      "translations": {
+        "english": {
+          "name": "Singled Out",
+          "description": "Win 100 fights against enemies in town."
+        },
+        "japanese": {
+          "name": "よく絡まれるんです",
+          "description": "街で絡んできた敵を１００回撃破した"
+        },
+        "koreana": {
+          "name": "종종 있는 일입니다",
+          "description": "거리에서 시비 걸어온 적을 100회 격파했다"
+        },
+        "schinese": {
+          "name": "总有人找茬",
+          "description": "打倒在街头前来找麻烦的敌人 100 次"
+        },
+        "tchinese": {
+          "name": "老是被找碴",
+          "description": "打倒在街頭前來找麻煩的敵人１００次"
+        }
+      }
+    },
+    "ACHIEVEMENT_37": {
+      "translations": {
+        "english": {
+          "name": "Mr. Climax",
+          "description": "Trigger all Climax Heat variations for Kiryu, Saejima, Akiyama, and Shinada."
+        },
+        "japanese": {
+          "name": "Ｍｒ.クライマックス",
+          "description": "桐生、冴島、秋山、品田のクライマックスヒートを全種類出した"
+        },
+        "koreana": {
+          "name": "Mr.클라이맥스",
+          "description": "키류, 사에지마, 아키야마, 시나다의 클라이맥스 히트를 전 종류 구사했다"
+        },
+        "schinese": {
+          "name": "Mr. 巅峰",
+          "description": "使出桐生、冴岛、秋山、品田所有种类的热血巅峰"
+        },
+        "tchinese": {
+          "name": "Ｍｒ.顛峰",
+          "description": "使出桐生、冴島、秋山、品田所有種類的熱血顛峰"
+        }
+      }
+    },
+    "ACHIEVEMENT_38": {
+      "translations": {
+        "english": {
+          "name": "Dragon Fury",
+          "description": "Defeat 50 enemies with Dragon Spirit."
+        },
+        "japanese": {
+          "name": "どりゃああ！",
+          "description": "怒龍の気位で５０人撃破した"
+        },
+        "koreana": {
+          "name": "으랴아아!",
+          "description": "노룡의 기백으로 50명을 격파했다"
+        },
+        "schinese": {
+          "name": "喝啊啊啊啊！",
+          "description": "使用怒龙气魄打倒 50 人"
+        },
+        "tchinese": {
+          "name": "喝啊啊啊啊！",
+          "description": "使用怒龍氣魄打倒５０人"
+        }
+      }
+    },
+    "ACHIEVEMENT_39": {
+      "translations": {
+        "english": {
+          "name": "Puppet Master",
+          "description": "Defeat 50 enemies with Tiger Puppetry."
+        },
+        "japanese": {
+          "name": "傀儡師",
+          "description": "猛虎の心得　傀儡で５０人撃破した"
+        },
+        "koreana": {
+          "name": "괴뢰사",
+          "description": "맹호의 심득 괴뢰로 50명을 격파했다"
+        },
+        "schinese": {
+          "name": "傀儡师",
+          "description": "使用猛虎的心得·傀儡打倒 50 人"
+        },
+        "tchinese": {
+          "name": "傀儡師",
+          "description": "使用猛虎的心得　傀儡打倒５０人"
+        }
+      }
+    },
+    "ACHIEVEMENT_40": {
+      "translations": {
+        "english": {
+          "name": "Launch Striker",
+          "description": "Defeat 50 enemies with Launch Strike."
+        },
+        "japanese": {
+          "name": "エアストライカー",
+          "description": "エアストライクで５０人撃破した"
+        },
+        "koreana": {
+          "name": "에어 스트라이커",
+          "description": "에어 스트라이크로 50명을 격파했다"
+        },
+        "schinese": {
+          "name": "空中强击者",
+          "description": "使用空中强击打倒 50 人"
+        },
+        "tchinese": {
+          "name": "空中強擊者",
+          "description": "使用空中強擊打倒５０人"
+        }
+      }
+    },
+    "ACHIEVEMENT_41": {
+      "translations": {
+        "english": {
+          "name": "Tackler",
+          "description": "Defeat 50 enemies with My Meteor Tackle."
+        },
+        "japanese": {
+          "name": "タックラー",
+          "description": "俺流　流星タックルを５０回きめた"
+        },
+        "koreana": {
+          "name": "태클러",
+          "description": "시나다류 유성 태클을 50회 적중시켰다"
+        },
+        "schinese": {
+          "name": "冲撞者",
+          "description": "使用自创流星擒抱打倒 50 人"
+        },
+        "tchinese": {
+          "name": "衝撞者",
+          "description": "使用自創流星擒抱打倒５０人"
+        }
+      }
+    },
+    "ACHIEVEMENT_42": {
+      "translations": {
+        "english": {
+          "name": "Life is Entertainment",
+          "description": "Play all minigames (excluding special contents)."
+        },
+        "japanese": {
+          "name": "人生はエンターテイメント",
+          "description": "全てのミニゲームをプレイした（SPECIAL CONTENTSを除く）"
+        },
+        "koreana": {
+          "name": "인생은 엔터테인먼트",
+          "description": "모든 미니 게임을 플레이했다(SPECIAL CONTENTS 제외)"
+        },
+        "schinese": {
+          "name": "游戏人生",
+          "description": "游玩了所有小游戏（除了 SPECIAL CONTENTS）"
+        },
+        "tchinese": {
+          "name": "遊戲人生",
+          "description": "遊玩了所有小遊戲（除了SPECIAL CONTENTS）"
+        }
+      }
+    },
+    "ACHIEVEMENT_43": {
+      "translations": {
+        "english": {
+          "name": "Puck Deflector",
+          "description": "Play air hockey 3 times."
+        },
+        "japanese": {
+          "name": "はじき返す男",
+          "description": "エアホッケーを３回プレイした"
+        },
+        "koreana": {
+          "name": "튕겨내는 남자",
+          "description": "에어 하키를 3회 플레이했다"
+        },
+        "schinese": {
+          "name": "弹跳之男",
+          "description": "游玩 3 次桌上曲棍球"
+        },
+        "tchinese": {
+          "name": "彈跳之男",
+          "description": "遊玩３次桌上曲棍球"
+        }
+      }
+    },
+    "ACHIEVEMENT_44": {
+      "translations": {
+        "english": {
+          "name": "Local Framer",
+          "description": "Use a local PrintCircle frame in all cities."
+        },
+        "japanese": {
+          "name": "ご当地フレーマー",
+          "description": "プリサークルにてご当地フレームを全都市１回以上撮影した"
+        },
+        "koreana": {
+          "name": "현지 프레이머",
+          "description": "프리서클의 지역 한정 프레임을 전 도시에서 1회 이상 촬영했다"
+        },
+        "schinese": {
+          "name": "在地相框收集者",
+          "description": "在所有都市的大头贴使用在地相框拍摄 1 次以上"
+        },
+        "tchinese": {
+          "name": "在地相框收集者",
+          "description": "在所有都市的大頭貼使用在地相框拍攝１次以上"
+        }
+      }
+    },
+    "ACHIEVEMENT_45": {
+      "translations": {
+        "english": {
+          "name": "Old-school Gamer",
+          "description": "Play Taiko No Tatsujin and Virtua Fighter 2 two times or more at Club SEGA."
+        },
+        "japanese": {
+          "name": "名作ＬＯＶＥＲ",
+          "description": "クラブセガで太鼓の達人・バーチャファイター２をそれぞれ２回以上プレイした"
+        },
+        "koreana": {
+          "name": "명작 LOVER",
+          "description": "클럽 세가에서 태고의 달인, 버추어 파이터 2를 각각 2회 이상 플레이했다"
+        },
+        "schinese": {
+          "name": "名作 LOVER",
+          "description": "在 SEGA 俱乐部游玩『太鼓之达人』与『Virtua Fighter 2』各 2 次以上"
+        },
+        "tchinese": {
+          "name": "名作ＬＯＶＥＲ",
+          "description": "在SEGA俱樂部遊玩『太鼓之達人』與『Virtua Fighter２』各２次以上"
+        }
+      }
+    },
+    "ACHIEVEMENT_46": {
+      "translations": {
+        "english": {
+          "name": "Fish for Dinner",
+          "description": "Catch 5 fish while river fishing."
+        },
+        "japanese": {
+          "name": "夕飯は魚だな",
+          "description": "川釣りで魚を５匹以上ゲットした"
+        },
+        "koreana": {
+          "name": "저녁은 생선이다",
+          "description": "강 낚시에서 물고기를 5마리 이상 잡았다"
+        },
+        "schinese": {
+          "name": "晚餐就吃鱼吧",
+          "description": "在河钓时钓了 5 条以上的鱼"
+        },
+        "tchinese": {
+          "name": "晚餐就吃魚吧",
+          "description": "在河釣時釣了５條以上的魚"
+        }
+      }
+    },
+    "ACHIEVEMENT_47": {
+      "translations": {
+        "english": {
+          "name": "A Hearty Bowl",
+          "description": "Play Tatsu-ya Noodles 3 times."
+        },
+        "japanese": {
+          "name": "入魂の一杯",
+          "description": "めん処　龍屋を３回プレイした"
+        },
+        "koreana": {
+          "name": "영혼의 한 잔",
+          "description": "라멘집 타츠야를 3회 플레이했다"
+        },
+        "schinese": {
+          "name": "入魂的一碗",
+          "description": "游玩 3 次面店『龙屋』"
+        },
+        "tchinese": {
+          "name": "入魂的一碗",
+          "description": "遊玩３次麵店『龍屋』"
+        }
+      }
+    },
+    "ACHIEVEMENT_48": {
+      "translations": {
+        "english": {
+          "name": "Novice Snowball Fighter",
+          "description": "Win the Winter Combat Battle Royale Beginner."
+        },
+        "japanese": {
+          "name": "雪合戦ビギナー",
+          "description": "雪上の格闘技、バトルロイヤル・ビギナーで勝利した"
+        },
+        "koreana": {
+          "name": "눈싸움 초보자",
+          "description": "설상 격투기의 배틀 로열 비기너에서 승리했다"
+        },
+        "schinese": {
+          "name": "雪仗新手",
+          "description": "在雪上格斗技「多人混战·新手级」中获胜"
+        },
+        "tchinese": {
+          "name": "雪仗新手",
+          "description": "在雪上格鬥技「多人混戰　新手級」中獲勝"
+        }
+      }
+    },
+    "ACHIEVEMENT_49": {
+      "translations": {
+        "english": {
+          "name": "Up-and-Coming Comedian",
+          "description": "Play a routine in Comedy Team."
+        },
+        "japanese": {
+          "name": "漫才初挑戦",
+          "description": "ツッコミ職人で初めて遊んだ"
+        },
+        "koreana": {
+          "name": "만담 첫 도전",
+          "description": "리액션 장인에서 순서대로 공연을 함"
+        },
+        "schinese": {
+          "name": "搞笑艺人初挑战",
+          "description": "在吐槽专家玩过一段段子"
+        },
+        "tchinese": {
+          "name": "搞笑藝人初挑戰",
+          "description": "在吐槽專家玩過一段段子"
+        }
+      }
+    },
+    "ACHIEVEMENT_50": {
+      "translations": {
+        "english": {
+          "name": "King of Cochin",
+          "description": "Win the Cochin Cup Classic for the first time."
+        },
+        "japanese": {
+          "name": "キング・オブ・コーチン",
+          "description": "コーチンズカップ・クラシックで初優勝した"
+        },
+        "koreana": {
+          "name": "토종닭의 왕",
+          "description": "토종닭 컵 클래식 첫 우승을 했다"
+        },
+        "schinese": {
+          "name": "土鸡之王",
+          "description": "在土鸡杯经典赛获得初次优胜"
+        },
+        "tchinese": {
+          "name": "土雞之王",
+          "description": "在土雞盃經典賽獲得初次優勝"
+        }
+      }
+    },
+    "ACHIEVEMENT_51": {
+      "translations": {
+        "english": {
+          "name": "Dream Ride",
+          "description": "Buy the Otaku decal."
+        },
+        "japanese": {
+          "name": "ずっと乗ってみたかった",
+          "description": "痛車を購入した"
+        },
+        "koreana": {
+          "name": "꼭 타 보고 싶었어",
+          "description": "오타쿠 카를 구입했다"
+        },
+        "schinese": {
+          "name": "早就想坐一次",
+          "description": "购买痛车"
+        },
+        "tchinese": {
+          "name": "早就想坐一次",
+          "description": "購買痛車"
+        }
+      }
+    },
+    "ACHIEVEMENT_52": {
+      "translations": {
+        "english": {
+          "name": "Benevolent Dragon",
+          "description": "Send a total of 5 million yen to Morning Glory via ATM."
+        },
+        "japanese": {
+          "name": "あしながの龍",
+          "description": "ATMでアサガオに合計５００万円入金した"
+        },
+        "koreana": {
+          "name": "손이 큰 용",
+          "description": "ATM에서 나팔꽃에 500만 엔을 입금했다"
+        },
+        "schinese": {
+          "name": "长腿之龙",
+          "description": "在 ATM 汇给牵牛花的金额达到 500 万日元"
+        },
+        "tchinese": {
+          "name": "長腿之龍",
+          "description": "在ＡＴＭ匯給牽牛花的金額超過５００萬圓"
+        }
+      }
+    },
+    "ACHIEVEMENT_53": {
+      "translations": {
+        "english": {
+          "name": "Good Communicator",
+          "description": "Strike up a conversation with townspeople a total of 50 times."
+        },
+        "japanese": {
+          "name": "積極的コミュニケーション",
+          "description": "街の住民に自分から合計５０回話しかけた"
+        },
+        "koreana": {
+          "name": "적극적 커뮤니케이션",
+          "description": "거리의 주민에게 총 50번 말을 걸었다"
+        },
+        "schinese": {
+          "name": "积极沟通",
+          "description": "主动和居民攀谈次数达到 50 次"
+        },
+        "tchinese": {
+          "name": "積極溝通",
+          "description": "主動和居民攀談次數達到５０次"
+        }
+      }
+    },
+    "ACHIEVEMENT_54": {
+      "translations": {
+        "english": {
+          "name": "Useful Features",
+          "description": "Check the additional info for the first time when a tip appeared."
+        },
+        "japanese": {
+          "name": "便利な新機能　",
+          "description": "Ｔｉｐｓが出た際にはじめて詳細をチェックした"
+        },
+        "koreana": {
+          "name": "편리한 신기능　",
+          "description": "Tips가 나왔을 때 처음으로 자세히 확인했다"
+        },
+        "schinese": {
+          "name": "便利的新功能",
+          "description": "在显示 Tips 时第一次详细阅读"
+        },
+        "tchinese": {
+          "name": "便利的新功能",
+          "description": "在顯示Ｔｉｐｓ時第一次詳細閱讀"
+        }
+      }
+    },
+    "ACHIEVEMENT_55": {
+      "translations": {
+        "english": {
+          "name": "Watch for Cars",
+          "description": "Get hit by a regular car for the first time (excluding event scenes)."
+        },
+        "japanese": {
+          "name": "車に気をつけてください",
+          "description": "はじめてアドベンチャーパートで一般車に轢かれた(イベントシーン等を除く)"
+        },
+        "koreana": {
+          "name": "자동차를 조심해 주세요",
+          "description": "처음으로 어드벤처 파트에서 일반 차량에 치였다(이벤트 무비 등 제외)"
+        },
+        "schinese": {
+          "name": "注意来车",
+          "description": "在自由探索模式中第一次被一般车辆撞到（除了事件场景以外）"
+        },
+        "tchinese": {
+          "name": "注意來車",
+          "description": "在自由探索模式中第一次被一般車輛撞到（除了事件場景以外）"
+        }
+      }
+    }
+  }
+}
