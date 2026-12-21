@@ -1,0 +1,1073 @@
+{
+  "version": 2,
+  "app_id": "991270",
+  "variant_id": "default",
+  "languages": [
+    "english",
+    "french",
+    "japanese",
+    "schinese"
+  ],
+  "achievements": {
+    "TROPHY3_PLATINUM": {
+      "translations": {
+        "english": {
+          "name": "A Flash of Light",
+          "description": "Mastered Trails of Cold Steel III and earned every achievement."
+        },
+        "french": {
+          "name": "THE LEGEND OF HEROES",
+          "description": "Tous les succès récupérés."
+        },
+        "japanese": {
+          "name": "THE LEGEND OF HEROES",
+          "description": "全ての実績を獲得した。"
+        },
+        "schinese": {
+          "name": "THE LEGEND OF HEROES",
+          "description": "获得了所有成就。"
+        }
+      }
+    },
+    "TROPHY3_MAX_APRANK": {
+      "translations": {
+        "english": {
+          "name": "Teacher of the Year",
+          "description": "Achieved instructor rank S."
+        },
+        "french": {
+          "name": "L’Instructeur légendaire",
+          "description": "Rang d’instructeur « S » atteint."
+        },
+        "japanese": {
+          "name": "伝説の教官",
+          "description": "教官ランクが「Ｓ」になった。"
+        },
+        "schinese": {
+          "name": "传说级教官",
+          "description": "教官阶级晋升至「S」。"
+        }
+      }
+    },
+    "TROPHY3_DECORATION": {
+      "translations": {
+        "english": {
+          "name": "The Ultimate Academy",
+          "description": "Achieved an academy grade of Prestigious."
+        },
+        "french": {
+          "name": "La célèbre Académie",
+          "description": "Grade d’académie « Illustre » atteint."
+        },
+        "japanese": {
+          "name": "名門士官学院",
+          "description": "学院グレードが「名門」になった。"
+        },
+        "schinese": {
+          "name": "名门军官学院",
+          "description": "学院等级晋升至「名门」。"
+        }
+      }
+    },
+    "TROPHY3_CLEAR_NIHGTMARE": {
+      "translations": {
+        "english": {
+          "name": "Conqueror of Nightmares",
+          "description": "Completed the game on nightmare difficulty."
+        },
+        "french": {
+          "name": "La Couronne de l’Enfer",
+          "description": "Jeu terminé en difficulté niveau « cauchemar »."
+        },
+        "japanese": {
+          "name": "地獄の栄冠",
+          "description": "難易度ナイトメアでゲームをクリアした。"
+        },
+        "schinese": {
+          "name": "地狱之荣冠",
+          "description": "以 NIGHTMARE 难度通关游戏。"
+        }
+      }
+    },
+    "TROPHY3_COMP_QUEST": {
+      "translations": {
+        "english": {
+          "name": "Extra Curricular Activities",
+          "description": "Completed all quests, both at the branch campus and during field exercises."
+        },
+        "french": {
+          "name": "Le Maître des Quêtes",
+          "description": "Toutes les quêtes et quêtes du campus effectuées."
+        },
+        "japanese": {
+          "name": "クエストマスター",
+          "description": "全てのクエスト・分校クエスト（依頼）を達成した。"
+        },
+        "schinese": {
+          "name": "委托大师",
+          "description": "所有委托、分校委托均成功达成。"
+        }
+      }
+    },
+    "TROPHY3_GETALL_TREASURE": {
+      "translations": {
+        "english": {
+          "name": "Chest Quest",
+          "description": "Opened every treasure chest."
+        },
+        "french": {
+          "name": "Le Chasseur de Trésors",
+          "description": "Tous les coffres ouverts."
+        },
+        "japanese": {
+          "name": "トレジャーハンター",
+          "description": "全ての宝箱を開けた。"
+        },
+        "schinese": {
+          "name": "宝藏猎人",
+          "description": "开启所有宝箱。"
+        }
+      }
+    },
+    "TROPHY3_COMP_BATTLENOTE": {
+      "translations": {
+        "english": {
+          "name": "Monsterology 101",
+          "description": "Completely filled the battle section in the notebook."
+        },
+        "french": {
+          "name": "L’Expert des Combats",
+          "description": "Carnet de combat entièrement rempli."
+        },
+        "japanese": {
+          "name": "バトルマスター",
+          "description": "戦闘ノートの全情報を埋めた。"
+        },
+        "schinese": {
+          "name": "战斗大师",
+          "description": "收集战斗笔记中的所有信息。"
+        }
+      }
+    },
+    "TROPHY3_COMP_CHARANOTE": {
+      "translations": {
+        "english": {
+          "name": "School Directory",
+          "description": "Completely filled the character section in the notebook."
+        },
+        "french": {
+          "name": "Le Maître des Personnages",
+          "description": "Carnet des personnages entièrement rempli."
+        },
+        "japanese": {
+          "name": "人物マスター",
+          "description": "人物ノートの全情報を埋めた。"
+        },
+        "schinese": {
+          "name": "人物大师",
+          "description": "收集人物笔记中的所有信息。"
+        }
+      }
+    },
+    "TROPHY3_COMP_BOOKNOTE": {
+      "translations": {
+        "english": {
+          "name": "Walking Library",
+          "description": "Completely filled the books section in the notebook."
+        },
+        "french": {
+          "name": "Le Lecteur assidu",
+          "description": "Carnet d’ouvrages entièrement rempli."
+        },
+        "japanese": {
+          "name": "ブックマニア",
+          "description": "書物ノートの全情報を埋めた。"
+        },
+        "schinese": {
+          "name": "爱书成痴",
+          "description": "收集书籍笔记中的所有信息。"
+        }
+      }
+    },
+    "TROPHY3_COMP_VMCARDNOTE": {
+      "translations": {
+        "english": {
+          "name": "King of Games",
+          "description": "Completely filled the cards section in the notebook."
+        },
+        "french": {
+          "name": "Le Collectionneur VM",
+          "description": "Carnet de cartes entièrement rempli."
+        },
+        "japanese": {
+          "name": "ＶＭコレクター",
+          "description": "カードノートの全情報を埋めた。"
+        },
+        "schinese": {
+          "name": "VM 收藏家",
+          "description": "收集卡片笔记中的所有信息。"
+        }
+      }
+    },
+    "TROPHY3_COMP_COOKINGNOTE": {
+      "translations": {
+        "english": {
+          "name": "Food Warrior!",
+          "description": "Completely filled the recipe section in the notebook."
+        },
+        "french": {
+          "name": "Le Cuisinier enflammé",
+          "description": "Carnet de recettes entièrement rempli."
+        },
+        "japanese": {
+          "name": "炎の料理人",
+          "description": "料理ノートの全情報を埋めた。"
+        },
+        "schinese": {
+          "name": "炎之料理人",
+          "description": "收集料理笔记中的所有信息。"
+        }
+      }
+    },
+    "TROPHY3_COMP_FISHINGNOTE": {
+      "translations": {
+        "english": {
+          "name": "Teach a Man to Fish...",
+          "description": "Completely filled the fish section in the notebook. (All 25 types of fish + Rod Lv. Max)"
+        },
+        "french": {
+          "name": "Le Pêcheur ardent",
+          "description": "Carnet de pêche entièrement rempli (25 espèces de poissons + Niv. canne max)."
+        },
+        "japanese": {
+          "name": "爆釣王",
+          "description": "釣りノートの全情報を埋めた。（魚全２５種＋ロッドＬＶ最大）。"
+        },
+        "schinese": {
+          "name": "爆钓王",
+          "description": "填满钓鱼笔记（钓齐 25 种鱼，并将钓竿升至最高等级）。"
+        }
+      }
+    },
+    "TROPHY3_COMP_RADIO": {
+      "translations": {
+        "english": {
+          "name": "Talk of the Town",
+          "description": "Collected all radio material and reported it to Munk."
+        },
+        "french": {
+          "name": "Le Fan des potins",
+          "description": "Tous les scoops pour Munk trouvés et rapportés."
+        },
+        "japanese": {
+          "name": "ゴシップマニア",
+          "description": "全てのラジオネタを集め、ムンクに報告した。"
+        },
+        "schinese": {
+          "name": "八卦新闻迷",
+          "description": "收集所有广播话题并向孟亨回报。"
+        }
+      }
+    },
+    "TROPHY3_COMP_PHOTO": {
+      "translations": {
+        "english": {
+          "name": "Landscape Legend",
+          "description": "Took all landscape photos and reported them to Vivi."
+        },
+        "french": {
+          "name": "Le Photographe suppléant",
+          "description": "Toutes les photos pour Vivi prises et envoyées."
+        },
+        "japanese": {
+          "name": "代行カメラマン",
+          "description": "全ての風景写真を撮影し、ヴィヴィに報告した。"
+        },
+        "schinese": {
+          "name": "代班摄影师",
+          "description": "拍摄所有风景照并向薇薇回报。"
+        }
+      }
+    },
+    "TROPHY3_GETALL_MQUARTZ": {
+      "translations": {
+        "english": {
+          "name": "Instructor Rean QUARTZ-er",
+          "description": "Gathered all 28 varieties of master quartz."
+        },
+        "french": {
+          "name": "Le Collectionneur de Quartz cardinaux",
+          "description": "Tous les Quartz cardinaux rassemblés (28)."
+        },
+        "japanese": {
+          "name": "Ｍクオーツコレクター",
+          "description": "マスタークオーツを全て集めた（全28種）。"
+        },
+        "schinese": {
+          "name": "核心回路收藏家",
+          "description": "收集所有核心回路（共 28 种）。"
+        }
+      }
+    },
+    "TROPHY3_HIGH_MIRA": {
+      "translations": {
+        "english": {
+          "name": "Full Scholarship",
+          "description": "Acquired over a million mira."
+        },
+        "french": {
+          "name": "Le Multimilliardaire",
+          "description": "Un million de miras récupérés."
+        },
+        "japanese": {
+          "name": "百万長者",
+          "description": "所持金が１００万ミラ以上になった。"
+        },
+        "schinese": {
+          "name": "百万富翁",
+          "description": "持有至少 100 万米拉。"
+        }
+      }
+    },
+    "TROPHY3_MAX_MQUARTZ": {
+      "translations": {
+        "english": {
+          "name": "Otherworldly Jewel",
+          "description": "Raised a master quartz to level 7."
+        },
+        "french": {
+          "name": "La Pierre ultime",
+          "description": "Niveau 7 pour tous les Quartz cardinaux."
+        },
+        "japanese": {
+          "name": "至境の珠",
+          "description": "いずれかのマスタークオーツをＬＶ7にした。"
+        },
+        "schinese": {
+          "name": "至境之珠",
+          "description": "将任何一个核心回路的等级提升至 7 级。"
+        }
+      }
+    },
+    "TROPHY3_BATTLECOUNT_A": {
+      "translations": {
+        "english": {
+          "name": "Combat Exercises",
+          "description": "Won 100 battles."
+        },
+        "french": {
+          "name": "Le Combattant sans peur",
+          "description": "Nombre de victoires : 100."
+        },
+        "japanese": {
+          "name": "力戦の勇士",
+          "description": "戦闘勝利回数１００回達成。"
+        },
+        "schinese": {
+          "name": "力战之勇士",
+          "description": "战斗胜利次数达到 100 次。"
+        }
+      }
+    },
+    "TROPHY3_BATTLECOUNT_C": {
+      "translations": {
+        "english": {
+          "name": "The World is a Battlefield",
+          "description": "Won 600 battles."
+        },
+        "french": {
+          "name": "Le Héros sans rival",
+          "description": "Nombre de victoires : 600."
+        },
+        "japanese": {
+          "name": "歴戦の猛者",
+          "description": "戦闘勝利回数６００回達成。"
+        },
+        "schinese": {
+          "name": "历战之猛者",
+          "description": "战斗胜利次数达到 600 次。"
+        }
+      }
+    },
+    "TROPHY3_FASTATTACK": {
+      "translations": {
+        "english": {
+          "name": "Beat 'Em to the Punch",
+          "description": "Initiated 300 advantage encounters (including double and triple advantage)."
+        },
+        "french": {
+          "name": "Avantage inégalé",
+          "description": "300 Avantages/Avantages doubles/Avantages triples réalisés."
+        },
+        "japanese": {
+          "name": "雷光一閃",
+          "description": "先制／優勢／奇襲攻撃を計３００回発生させた。"
+        },
+        "schinese": {
+          "name": "雷光一闪",
+          "description": "发动先制／优势／奇袭攻击的次数总计达到 300 次。"
+        }
+      }
+    },
+    "TROPHY3_SCRAFT": {
+      "translations": {
+        "english": {
+          "name": "Ultimate Power",
+          "description": "Used 100 S-Crafts in battle."
+        },
+        "french": {
+          "name": "Technique de combat ultime",
+          "description": "100 Super Crafts déclenchés."
+        },
+        "japanese": {
+          "name": "超絶秘技",
+          "description": "Ｓクラフトを１００回発動した。"
+        },
+        "schinese": {
+          "name": "超绝秘技",
+          "description": "发动 100 次 S 战技。"
+        }
+      }
+    },
+    "TROPHY3_TBONUS": {
+      "translations": {
+        "english": {
+          "name": "Arundel Seal of Approval",
+          "description": "Won a battle with a tactical bonus of x3.0 or greater."
+        },
+        "french": {
+          "name": "Défense fulgurante",
+          "description": "Bonus tactiques x 3.0."
+        },
+        "japanese": {
+          "name": "絢爛攻守",
+          "description": "タクティカルボーナスを×３．０以上にした。"
+        },
+        "schinese": {
+          "name": "绚烂攻守",
+          "description": "以至少 ×3.0 的战术奖励赢得一场战斗。"
+        }
+      }
+    },
+    "TROPHY3_MASTER_BREAK": {
+      "translations": {
+        "english": {
+          "name": "Love to Break it to You",
+          "description": "Inflicted Break over 800 times."
+        },
+        "french": {
+          "name": "Le Maître des Ruptures",
+          "description": "800 Ruptures réalisées."
+        },
+        "japanese": {
+          "name": "ブレイクマスター",
+          "description": "ブレイクを８００回以上行った。"
+        },
+        "schinese": {
+          "name": "破防大师",
+          "description": "成功发动 800 次以上的破防。"
+        }
+      }
+    },
+    "TROPHY3_MASTER_LINK": {
+      "translations": {
+        "english": {
+          "name": "Links Awakening",
+          "description": "Raised any two characters to Link Level 5."
+        },
+        "french": {
+          "name": "Le Maître des Liens",
+          "description": "Niveau de Lien « 5 » entre deux personnages."
+        },
+        "japanese": {
+          "name": "リンクマスター",
+          "description": "誰かと誰かのリンクレベルが５になった。"
+        },
+        "schinese": {
+          "name": "连结大师",
+          "description": "任意两名角色间的连结等级达到 5。"
+        }
+      }
+    },
+    "TROPHY3_MASTER_CHASE": {
+      "translations": {
+        "english": {
+          "name": "One-Two Punch",
+          "description": "Used over 500 follow-up attacks in battle."
+        },
+        "french": {
+          "name": "Le Maître des Assistances",
+          "description": "500 Assistances réalisées."
+        },
+        "japanese": {
+          "name": "追撃マスター",
+          "description": "追撃を５００回以上行った。"
+        },
+        "schinese": {
+          "name": "追击大师",
+          "description": "成功发动 500 次以上的追击。"
+        }
+      }
+    },
+    "TROPHY3_MASTER_RUSH": {
+      "translations": {
+        "english": {
+          "name": "Rushing Around",
+          "description": "Used Rush in battle 100 times."
+        },
+        "french": {
+          "name": "Le Maître des Ruées",
+          "description": "100 Rushs réalisés."
+        },
+        "japanese": {
+          "name": "ラッシュマスター",
+          "description": "ラッシュを１００回以上行った。"
+        },
+        "schinese": {
+          "name": "连续猛攻大师",
+          "description": "成功发动 100 次以上的连续猛攻。"
+        }
+      }
+    },
+    "TROPHY3_MASTER_BURST": {
+      "translations": {
+        "english": {
+          "name": "Bursting with Teamwork",
+          "description": "Used Burst in battle 50 times."
+        },
+        "french": {
+          "name": "Le Maître des Explosions",
+          "description": "50 Explosions effectuées."
+        },
+        "japanese": {
+          "name": "バーストマスター",
+          "description": "バーストを５０回以上行った。"
+        },
+        "schinese": {
+          "name": "爆裂猛攻大师",
+          "description": "成功发动 50 次以上的爆裂猛攻。"
+        }
+      }
+    },
+    "TROPHY3_MASTER_ORDER": {
+      "translations": {
+        "english": {
+          "name": "May I Take Your Order?",
+          "description": "Used Brave Order in battle over 100 times."
+        },
+        "french": {
+          "name": "Le Maître des Ordres",
+          "description": "100 Ordres des Braves réalisés."
+        },
+        "japanese": {
+          "name": "オーダーマスター",
+          "description": "ブレイブオーダーを１００回以上行った。"
+        },
+        "schinese": {
+          "name": "勇气指令大师",
+          "description": "成功发动 100 次以上的勇气指令。"
+        }
+      }
+    },
+    "TROPHY3_REPORT_SRANK": {
+      "translations": {
+        "english": {
+          "name": "Top-Class Class",
+          "description": "Earned an S-Rank on any chapter."
+        },
+        "french": {
+          "name": "Résultats incomparables",
+          "description": "Note « S » atteinte dans un des chapitres."
+        },
+        "japanese": {
+          "name": "優等クラス",
+          "description": "いずれかの章で、評価Ｓを取った。"
+        },
+        "schinese": {
+          "name": "优等班级",
+          "description": "在任何一章中获得 S 级评价。"
+        }
+      }
+    },
+    "TROPHY3_KIZUNA_JUNA": {
+      "translations": {
+        "english": {
+          "name": "Cross Your Heart",
+          "description": "Forged a strong bond with Juna."
+        },
+        "french": {
+          "name": "Liens avec Juna",
+          "description": "Liens avec Juna resserrés."
+        },
+        "japanese": {
+          "name": "ユウナとの絆",
+          "description": "ユウナとの絆を深めた。"
+        },
+        "schinese": {
+          "name": "和悠娜的羁绊",
+          "description": "和悠娜培养出深厚的羁绊。"
+        }
+      }
+    },
+    "TROPHY3_KIZUNA_KURT": {
+      "translations": {
+        "english": {
+          "name": "Your #1 Vand",
+          "description": "Forged a strong bond with Kurt."
+        },
+        "french": {
+          "name": "Liens avec Kurt",
+          "description": "Liens avec Kurt resserrés."
+        },
+        "japanese": {
+          "name": "クルトとの絆",
+          "description": "クルトとの絆を深めた。"
+        },
+        "schinese": {
+          "name": "和库尔特的羁绊",
+          "description": "和库尔特培养出深厚的羁绊。"
+        }
+      }
+    },
+    "TROPHY3_KIZUNA_ALTINA": {
+      "translations": {
+        "english": {
+          "name": "Allie-oop",
+          "description": "Forged a strong bond with Altina."
+        },
+        "french": {
+          "name": "Liens avec Altina",
+          "description": "Liens avec Altina resserrés."
+        },
+        "japanese": {
+          "name": "アルティナとの絆",
+          "description": "アルティナとの絆を深めた。"
+        },
+        "schinese": {
+          "name": "和亚尔缇娜的羁绊",
+          "description": "和亚尔缇娜培养出深厚的羁绊。"
+        }
+      }
+    },
+    "TROPHY3_KIZUNA_MUSSE": {
+      "translations": {
+        "english": {
+          "name": "Hot for Teacher MKII",
+          "description": "Forged a strong bond with Musse."
+        },
+        "french": {
+          "name": "Liens avec Musse",
+          "description": "Liens avec Musse resserrés."
+        },
+        "japanese": {
+          "name": "ミュゼとの絆",
+          "description": "ミュゼとの絆を深めた。"
+        },
+        "schinese": {
+          "name": "和妙婕的羁绊",
+          "description": "和妙婕培养出深厚的羁绊。"
+        }
+      }
+    },
+    "TROPHY3_KIZUNA_ASH": {
+      "translations": {
+        "english": {
+          "name": "Ash & Chevalier",
+          "description": "Forged a strong bond with Ash."
+        },
+        "french": {
+          "name": "Liens avec Ash",
+          "description": "Liens avec Ash resserrés."
+        },
+        "japanese": {
+          "name": "アッシュとの絆",
+          "description": "アッシュとの絆を深めた。"
+        },
+        "schinese": {
+          "name": "和亚修的羁绊",
+          "description": "和亚修培养出深厚的羁绊。"
+        }
+      }
+    },
+    "TROPHY3_KIZUNA_TOWA": {
+      "translations": {
+        "english": {
+          "name": "Faculty Romance",
+          "description": "Forged a strong bond with Towa."
+        },
+        "french": {
+          "name": "Liens avec Towa",
+          "description": "Liens avec Towa resserrés."
+        },
+        "japanese": {
+          "name": "トワとの絆",
+          "description": "トワとの絆を深めた。"
+        },
+        "schinese": {
+          "name": "和托娃的羁绊",
+          "description": "和托娃培养出深厚的羁绊。"
+        }
+      }
+    },
+    "TROPHY3_KIZUNA_ALISA": {
+      "translations": {
+        "english": {
+          "name": "Reinford Groupie",
+          "description": "Forged a strong bond with Alisa."
+        },
+        "french": {
+          "name": "Liens avec Alisa",
+          "description": "Liens avec Alisa resserrés."
+        },
+        "japanese": {
+          "name": "アリサとの絆",
+          "description": "アリサとの絆を深めた。"
+        },
+        "schinese": {
+          "name": "和亚莉莎的羁绊",
+          "description": "和亚莉莎培养出深厚的羁绊。"
+        }
+      }
+    },
+    "TROPHY3_KIZUNA_ELIOT": {
+      "translations": {
+        "english": {
+          "name": "Heart Strings",
+          "description": "Forged a strong bond with Elliot."
+        },
+        "french": {
+          "name": "Liens avec Elliot",
+          "description": "Liens avec Elliot resserrés."
+        },
+        "japanese": {
+          "name": "エリオットとの絆",
+          "description": "エリオットとの絆を深めた。"
+        },
+        "schinese": {
+          "name": "和艾略特的羁绊",
+          "description": "和艾略特培养出深厚的羁绊。"
+        }
+      }
+    },
+    "TROPHY3_KIZUNA_LAURA": {
+      "translations": {
+        "english": {
+          "name": "Lauramour",
+          "description": "Forged a strong bond with Laura."
+        },
+        "french": {
+          "name": "Liens avec Laura",
+          "description": "Liens avec Laura resserrés."
+        },
+        "japanese": {
+          "name": "ラウラとの絆",
+          "description": "ラウラとの絆を深めた。"
+        },
+        "schinese": {
+          "name": "和劳拉的羁绊",
+          "description": "和劳拉培养出深厚的羁绊。"
+        }
+      }
+    },
+    "TROPHY3_KIZUNA_MACHIAS": {
+      "translations": {
+        "english": {
+          "name": "Just Us",
+          "description": "Forged a strong bond with Machias."
+        },
+        "french": {
+          "name": "Liens avec Machias",
+          "description": "Liens avec Machias resserrés."
+        },
+        "japanese": {
+          "name": "マキアスとの絆",
+          "description": "マキアスとの絆を深めた。"
+        },
+        "schinese": {
+          "name": "和马奇亚斯的羁绊",
+          "description": "和马奇亚斯培养出深厚的羁绊。"
+        }
+      }
+    },
+    "TROPHY3_KIZUNA_EMMA": {
+      "translations": {
+        "english": {
+          "name": "Emma Enchanted",
+          "description": "Forged a strong bond with Emma."
+        },
+        "french": {
+          "name": "Liens avec Emma",
+          "description": "Liens avec Emma resserrés."
+        },
+        "japanese": {
+          "name": "エマとの絆",
+          "description": "エマとの絆を深めた。"
+        },
+        "schinese": {
+          "name": "和艾玛的羁绊",
+          "description": "和艾玛培养出深厚的羁绊。"
+        }
+      }
+    },
+    "TROPHY3_KIZUNA_JUSIS": {
+      "translations": {
+        "english": {
+          "name": "Jusis & Me-sis",
+          "description": "Forged a strong bond with Jusis."
+        },
+        "french": {
+          "name": "Liens avec Jusis",
+          "description": "Liens avec Jusis resserrés."
+        },
+        "japanese": {
+          "name": "ユーシスとの絆",
+          "description": "ユーシスとの絆を深めた。"
+        },
+        "schinese": {
+          "name": "和尤西斯的羁绊",
+          "description": "和尤西斯培养出深厚的羁绊。"
+        }
+      }
+    },
+    "TROPHY3_KIZUNA_FIE": {
+      "translations": {
+        "english": {
+          "name": "High Fie-delity",
+          "description": "Forged a strong bond with Fie."
+        },
+        "french": {
+          "name": "Liens avec Fie",
+          "description": "Liens avec Fie resserrés."
+        },
+        "japanese": {
+          "name": "フィーとの絆",
+          "description": "フィーとの絆を深めた。"
+        },
+        "schinese": {
+          "name": "和菲的羁绊",
+          "description": "和菲培养出深厚的羁绊。"
+        }
+      }
+    },
+    "TROPHY3_KIZUNA_GAIUS": {
+      "translations": {
+        "english": {
+          "name": "Found with the Wind",
+          "description": "Forged a strong bond with Gaius."
+        },
+        "french": {
+          "name": "Liens avec Gaius",
+          "description": "Liens avec Gaius resserrés."
+        },
+        "japanese": {
+          "name": "ガイウスとの絆",
+          "description": "ガイウスとの絆を深めた。"
+        },
+        "schinese": {
+          "name": "和盖乌斯的羁绊",
+          "description": "和盖乌斯培养出深厚的羁绊。"
+        }
+      }
+    },
+    "TROPHY3_KIZUNA_MILLIUM": {
+      "translations": {
+        "english": {
+          "name": "Run of the Millium",
+          "description": "Forged a strong bond with Millium."
+        },
+        "french": {
+          "name": "Liens avec Millium",
+          "description": "Liens avec Millium resserrés."
+        },
+        "japanese": {
+          "name": "ミリアムとの絆",
+          "description": "ミリアムとの絆を深めた。"
+        },
+        "schinese": {
+          "name": "和米莉亚姆的羁绊",
+          "description": "和米莉亚姆培养出深厚的羁绊。"
+        }
+      }
+    },
+    "TROPHY3_KIZUNA_SARA": {
+      "translations": {
+        "english": {
+          "name": "My Funny Valestein",
+          "description": "Forged a strong bond with Sara."
+        },
+        "french": {
+          "name": "Liens avec Sara",
+          "description": "Liens avec Sara resserrés."
+        },
+        "japanese": {
+          "name": "サラとの絆",
+          "description": "サラとの絆を深めた。"
+        },
+        "schinese": {
+          "name": "和莎拉的羁绊",
+          "description": "和莎拉培养出深厚的羁绊。"
+        }
+      }
+    },
+    "TROPHY3_KIZUNA_E_A": {
+      "translations": {
+        "english": {
+          "name": "The Royal We",
+          "description": "Forged a strong bond with Elise & Alfin."
+        },
+        "french": {
+          "name": "Liens avec Élise et Alfin",
+          "description": "Liens avec Élise et Alfin resserrés."
+        },
+        "japanese": {
+          "name": "エリゼ＆アルフィンとの絆",
+          "description": "エリゼ＆アルフィン皇女との絆を深めた。"
+        },
+        "schinese": {
+          "name": "和爱丽榭、艾尔芬的羁绊",
+          "description": "和爱丽榭、艾尔芬皇女培养出深厚的羁绊。"
+        }
+      }
+    },
+    "TROPHY3_SCENARIO_START": {
+      "translations": {
+        "english": {
+          "name": "Class VII Begins Anew!",
+          "description": "Completed the orienteering exercise."
+        },
+        "french": {
+          "name": "Début de la nouvelle Classe VII !",
+          "description": "Début des examens."
+        },
+        "japanese": {
+          "name": "新Ⅶ組始動！",
+          "description": "入学テストを開始した。"
+        },
+        "schinese": {
+          "name": "新Ⅶ班开始行动！",
+          "description": "开始入学测验。"
+        }
+      }
+    },
+    "TROPHY3_SCENARIO_00": {
+      "translations": {
+        "english": {
+          "name": "Spring Once Again",
+          "description": "Completed the prologue."
+        },
+        "french": {
+          "name": "Le printemps, de nouveau",
+          "description": "Prologue terminé."
+        },
+        "japanese": {
+          "name": "春、ふたたび",
+          "description": "序章「春、ふたたび」をクリアした。"
+        },
+        "schinese": {
+          "name": "春日再临",
+          "description": "完成序章「春日再临」。"
+        }
+      }
+    },
+    "TROPHY3_SCENARIO_01": {
+      "translations": {
+        "english": {
+          "name": "Reunion",
+          "description": "Completed Chapter 1."
+        },
+        "french": {
+          "name": "Retrouvailles ~ L’ancienne capitale ~",
+          "description": "Chapitre 1 terminé."
+        },
+        "japanese": {
+          "name": "再会～白亜の旧都～",
+          "description": "第１章「再会～白亜の旧都～」をクリアした。"
+        },
+        "schinese": {
+          "name": "重逢～白垩旧都～",
+          "description": "完成第一章「重逢～白垩旧都～」。"
+        }
+      }
+    },
+    "TROPHY3_SCENARIO_02": {
+      "translations": {
+        "english": {
+          "name": "Conflict in Crossbell",
+          "description": "Completed Chapter 2."
+        },
+        "french": {
+          "name": "Rivalité dans Crossbell",
+          "description": "Chapitre 2 terminé."
+        },
+        "japanese": {
+          "name": "相克のクロスベル",
+          "description": "第２章「相克のクロスベル」をクリアした。"
+        },
+        "schinese": {
+          "name": "矛盾交织的克洛斯贝尔",
+          "description": "完成第二章「矛盾交织的克洛斯贝尔」。"
+        }
+      }
+    },
+    "TROPHY3_SCENARIO_03": {
+      "translations": {
+        "english": {
+          "name": "Pulse of Steel",
+          "description": "Completed Chapter 3."
+        },
+        "french": {
+          "name": "Pulsations d’acier ~ La cité portuaire de la confusion ~",
+          "description": "Chapitre 3 terminé."
+        },
+        "japanese": {
+          "name": "鋼の鼓動～海都繚乱～",
+          "description": "第３章「鋼の鼓動～海都繚乱～」をクリアした。"
+        },
+        "schinese": {
+          "name": "钢之鼓动～海都撩乱～",
+          "description": "完成第三章「钢之鼓动～海都撩乱～」。"
+        }
+      }
+    },
+    "TROPHY3_SCENARIO_04": {
+      "translations": {
+        "english": {
+          "name": "Radiant Heimdallr",
+          "description": "Completed Chapter 4."
+        },
+        "french": {
+          "name": "Heimdallr la Rayonnante",
+          "description": "Chapitre 4 terminé."
+        },
+        "japanese": {
+          "name": "赫奕たるヘイムダル",
+          "description": "第４章「赫奕たるヘイムダル」をクリアした。"
+        },
+        "schinese": {
+          "name": "光辉灿烂的海姆达尔",
+          "description": "完成第四章「光辉灿烂的海姆达尔」。"
+        }
+      }
+    },
+    "TROPHY3_SCENARIO_05": {
+      "translations": {
+        "english": {
+          "name": "For Whom the Bell Tolls",
+          "description": "Completed the final chapter."
+        },
+        "french": {
+          "name": "Pour qui sonne le glas",
+          "description": "Dernier chapitre terminé."
+        },
+        "japanese": {
+          "name": "誰がために鐘は響く",
+          "description": "終章「誰がために鐘は響く」をクリアした。"
+        },
+        "schinese": {
+          "name": "钟为谁鸣",
+          "description": "完成终章「钟为谁鸣」。"
+        }
+      }
+    }
+  }
+}
