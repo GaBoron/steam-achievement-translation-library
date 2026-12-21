@@ -1,0 +1,908 @@
+{
+  "version": 2,
+  "app_id": "686720",
+  "variant_id": "default",
+  "languages": [
+    "english",
+    "japanese",
+    "schinese"
+  ],
+  "achievements": {
+    "CLEAR_ALL_MEMBER": {
+      "translations": {
+        "english": {
+          "name": "Four People, Four Paths",
+          "description": "Complete the game as all four protagonists."
+        },
+        "japanese": {
+          "name": "四つの軌道",
+          "description": "四人の主人公を使用しクリアした"
+        },
+        "schinese": {
+          "name": "四条轨迹",
+          "description": "使用全部 4 名主角通关。"
+        }
+      }
+    },
+    "CLEAR_MEMBER_1": {
+      "translations": {
+        "english": {
+          "name": "Maturity",
+          "description": "Complete the game as Urpina."
+        },
+        "japanese": {
+          "name": "ユラニウス・ウルピナの成長",
+          "description": "ウルピナでゲームをクリアした"
+        },
+        "schinese": {
+          "name": "乌路琵娜的成长",
+          "description": "使用乌路琵娜通关游戏。"
+        }
+      }
+    },
+    "CLEAR_MEMBER_2": {
+      "translations": {
+        "english": {
+          "name": "Journey",
+          "description": "Complete the game as Leonard."
+        },
+        "japanese": {
+          "name": "レオナルドの探求",
+          "description": "レオナルドでゲームをクリアした"
+        },
+        "schinese": {
+          "name": "李奥纳多的探求",
+          "description": "使用李奥纳多通关游戏。"
+        }
+      }
+    },
+    "CLEAR_MEMBER_3": {
+      "translations": {
+        "english": {
+          "name": "Revelation",
+          "description": "Complete the game as Taria."
+        },
+        "japanese": {
+          "name": "タリアの究明",
+          "description": "タリアでゲームをクリアした"
+        },
+        "schinese": {
+          "name": "塔利亚的查明",
+          "description": "使用塔利亚通关游戏。"
+        }
+      }
+    },
+    "CLEAR_MEMBER_4": {
+      "translations": {
+        "english": {
+          "name": "Conviction",
+          "description": "Complete the game as Balmaint."
+        },
+        "japanese": {
+          "name": "バルマンテの断罪",
+          "description": "バルマンテでゲームをクリアした"
+        },
+        "schinese": {
+          "name": "巴尔曼特的定罪",
+          "description": "使用巴尔曼特通关游戏。"
+        }
+      }
+    },
+    "CLEARED_MONDO_STORY": {
+      "translations": {
+        "english": {
+          "name": "Protecting House Julanius",
+          "description": "Complete Mondo's event and have him join your retinue."
+        },
+        "japanese": {
+          "name": "ユラニウス家を護る為に",
+          "description": "モンドイベントをクリアして仲間にした"
+        },
+        "schinese": {
+          "name": "为了守护尤拉尼乌斯家",
+          "description": "完成孟多事件并让他成为同伴。"
+        }
+      }
+    },
+    "CLEARED_ELISABETH_STORY": {
+      "translations": {
+        "english": {
+          "name": "Marriage, Schmarriage",
+          "description": "Complete Elisabeth's event."
+        },
+        "japanese": {
+          "name": "結婚なんてしないからね",
+          "description": "エリザベートイベントをクリアした"
+        },
+        "schinese": {
+          "name": "才不要结婚呢",
+          "description": "完成伊莉莎白事件。"
+        }
+      }
+    },
+    "CLEARED_KAHN_STORY": {
+      "translations": {
+        "english": {
+          "name": "Genghis Kahn",
+          "description": "Complete Kahn's event and have him join your retinue."
+        },
+        "japanese": {
+          "name": "キラーズのカーン",
+          "description": "カーンイベントをクリアして仲間にした"
+        },
+        "schinese": {
+          "name": "杀手卡恩",
+          "description": "完成卡恩事件并让他成为同伴。"
+        }
+      }
+    },
+    "CLEARED_ARTHUR_STORY": {
+      "translations": {
+        "english": {
+          "name": "Behind the Scenes",
+          "description": "Complete Arthur's event and have him join your retinue."
+        },
+        "japanese": {
+          "name": "暗躍する男",
+          "description": "アーサーイベントをクリアして仲間にした"
+        },
+        "schinese": {
+          "name": "暗中活跃的男人",
+          "description": "完成亚瑟事件并让他成为同伴。"
+        }
+      }
+    },
+    "JOIN_CAMELIA": {
+      "translations": {
+        "english": {
+          "name": "Good Fortune, Witch Hunters!",
+          "description": "Have Camelia (also known as Tsubaki) join your retinue."
+        },
+        "japanese": {
+          "name": "魔女を狩る者",
+          "description": "カメリアことツバキを仲間にした"
+        },
+        "schinese": {
+          "name": "魔女狩猎者",
+          "description": "让卡梅莉亚（又名椿）成为同伴。"
+        }
+      }
+    },
+    "JOIN_SABIT": {
+      "translations": {
+        "english": {
+          "name": "Armaments for All!",
+          "description": "Have Sabit join your retinue."
+        },
+        "japanese": {
+          "name": "俺が武器マニアだ！",
+          "description": "サビットを仲間にした"
+        },
+        "schinese": {
+          "name": "我就是武器狂热者！",
+          "description": "让萨维特成为同伴。"
+        }
+      }
+    },
+    "JOIN_MEMBER_ALL": {
+      "translations": {
+        "english": {
+          "name": "Can Never Have Too Many Friends",
+          "description": "Have all possible allies join your retinue."
+        },
+        "japanese": {
+          "name": "仲間は多い方がいい",
+          "description": "仲間にできる全ての者を仲間にした"
+        },
+        "schinese": {
+          "name": "同伴越多越好",
+          "description": "让所有能成为同伴的角色加入队伍。"
+        }
+      }
+    },
+    "JOIN_MEMBER_FIRST": {
+      "translations": {
+        "english": {
+          "name": "A New Ally",
+          "description": "Have someone join your retinue for the first time."
+        },
+        "japanese": {
+          "name": "新たなる出会い",
+          "description": "初めて仲間がパーティに参加した"
+        },
+        "schinese": {
+          "name": "新的相遇",
+          "description": "首次有同伴加入队伍。"
+        }
+      }
+    },
+    "LEARNED_TWO_SWORDS": {
+      "translations": {
+        "english": {
+          "name": "Double Trouble",
+          "description": "Have Urpina learn to dual wield."
+        },
+        "japanese": {
+          "name": "二つの魂を操って",
+          "description": "ウルピナが二刀流を開眼した"
+        },
+        "schinese": {
+          "name": "操纵两个灵魂",
+          "description": "乌路琵娜习得二刀流。"
+        }
+      }
+    },
+    "ROTTED_DAM": {
+      "translations": {
+        "english": {
+          "name": "The Movable Object",
+          "description": "Imhokiel Dam has been destroyed!"
+        },
+        "japanese": {
+          "name": "壊れざるもの",
+          "description": "イムホキエルダムが崩壊した"
+        },
+        "schinese": {
+          "name": "不会毁坏之物",
+          "description": "伊姆霍凯尔水坝崩坏了。"
+        }
+      }
+    },
+    "ERUPTED_VOLCANO": {
+      "translations": {
+        "english": {
+          "name": "The Floor Is Lava",
+          "description": "The volcano has erupted!"
+        },
+        "japanese": {
+          "name": "火の山へ",
+          "description": "火山が噴火した"
+        },
+        "schinese": {
+          "name": "前往火山",
+          "description": "火山爆发了。"
+        }
+      }
+    },
+    "FALLEN_TOWER": {
+      "translations": {
+        "english": {
+          "name": "Shoddy Construction",
+          "description": "The tower has collapsed!"
+        },
+        "japanese": {
+          "name": "不吉な予感",
+          "description": "塔が倒壊した"
+        },
+        "schinese": {
+          "name": "不祥的预感",
+          "description": "塔倒塌了。"
+        }
+      }
+    },
+    "ENCOUNTERED_A_TSUCHINOKO": {
+      "translations": {
+        "english": {
+          "name": "To Catch the Prey",
+          "description": "You caught the fabled tatzelwurm!"
+        },
+        "japanese": {
+          "name": "UMA",
+          "description": "幻の動物ツチノコを捕えた"
+        },
+        "schinese": {
+          "name": "未确认生物",
+          "description": "捕获了幻兽槌蛇。"
+        }
+      }
+    },
+    "ANTONIUS_DIED": {
+      "translations": {
+        "english": {
+          "name": "Always in Our Thoughts",
+          "description": "Antonius has passed on."
+        },
+        "japanese": {
+          "name": "想いを心に刻んで",
+          "description": "アントニウスが死んでしまった"
+        },
+        "schinese": {
+          "name": "铭记于心的回忆",
+          "description": "安东尼逝世了。"
+        }
+      }
+    },
+    "EMPRESS_DOWAGER_DIED": {
+      "translations": {
+        "english": {
+          "name": "A Second Fall",
+          "description": "The Grand Empress Dowager has passed on."
+        },
+        "japanese": {
+          "name": "何も出来なかった",
+          "description": "太后が死んでしまった"
+        },
+        "schinese": {
+          "name": "无能为力",
+          "description": "太后逝世了。"
+        }
+      }
+    },
+    "ATE_5_WILD_STRAWBERRIES": {
+      "translations": {
+        "english": {
+          "name": "Iron Stomach",
+          "description": "Eat five wild strawberries."
+        },
+        "japanese": {
+          "name": "勇敢なのか無謀なのか",
+          "description": "野イチゴを五個食べた"
+        },
+        "schinese": {
+          "name": "勇敢还是鲁莽",
+          "description": "吃了 5 个野莓。"
+        }
+      }
+    },
+    "TRIED_FLYING": {
+      "translations": {
+        "english": {
+          "name": "On Wings of Wax",
+          "description": "Fly in the air."
+        },
+        "japanese": {
+          "name": "栄光の大空へ",
+          "description": "空を飛んでみた"
+        },
+        "schinese": {
+          "name": "飞向荣耀的广袤天空",
+          "description": "试着飞上了天空。"
+        }
+      }
+    },
+    "CLEARED_ARENA": {
+      "translations": {
+        "english": {
+          "name": "To the Victor Go the Spoils",
+          "description": "Beat all challengers in the arena."
+        },
+        "japanese": {
+          "name": "キミがチャンピオンだ！",
+          "description": "闘技場をクリアした"
+        },
+        "schinese": {
+          "name": "你就是冠军！",
+          "description": "通关斗技场。"
+        }
+      }
+    },
+    "BEAT_THE_FIRE_BRINGER": {
+      "translations": {
+        "english": {
+          "name": "Quenching Flames",
+          "description": "Best the Firebringer."
+        },
+        "japanese": {
+          "name": "君が、最強だ",
+          "description": "ファイアブリンガーを倒した"
+        },
+        "schinese": {
+          "name": "你是最强的",
+          "description": "打倒了授火者。"
+        }
+      }
+    },
+    "BEAT_ALL_NOTORIOUS_MONSTERS_1": {
+      "translations": {
+        "english": {
+          "name": "Scarlet Fever",
+          "description": "Collect all the celesta quintstones."
+        },
+        "japanese": {
+          "name": "緋色の純情",
+          "description": "五方星石を全て手に入れた"
+        },
+        "schinese": {
+          "name": "绯色的纯情",
+          "description": "获得了全部五方星石。"
+        }
+      }
+    },
+    "BEAT_ALL_NOTORIOUS_MONSTERS_2": {
+      "translations": {
+        "english": {
+          "name": "Scarlet Ambitions",
+          "description": "Collect all the inferna quintstones."
+        },
+        "japanese": {
+          "name": "緋色の野望",
+          "description": "五方冥石を全て手に入れた"
+        },
+        "schinese": {
+          "name": "绯色的野望",
+          "description": "获得了全部五方冥石。"
+        }
+      }
+    },
+    "BEAT_THE_MULLIGAN": {
+      "translations": {
+        "english": {
+          "name": "A New Warrior Rises",
+          "description": "Best Marigan."
+        },
+        "japanese": {
+          "name": "これからはおまえが武神だ",
+          "description": "マリガン神を倒した！"
+        },
+        "schinese": {
+          "name": "从今以后你是武神",
+          "description": "打倒了莫里根神。"
+        }
+      }
+    },
+    "BEAT_THE_WACH": {
+      "translations": {
+        "english": {
+          "name": "A New Mage Rises",
+          "description": "Best Macha."
+        },
+        "japanese": {
+          "name": "これからはあなたが魔神よ",
+          "description": "ヴァッハ神を倒した"
+        },
+        "schinese": {
+          "name": "从今以后您是魔神",
+          "description": "打倒了娃赫神。"
+        }
+      }
+    },
+    "WON_BY_1_TURN": {
+      "translations": {
+        "english": {
+          "name": "Rout the Louts",
+          "description": "Claim victory in one round."
+        },
+        "japanese": {
+          "name": "最速の証明",
+          "description": "1ターンで勝利した"
+        },
+        "schinese": {
+          "name": "最快的证明",
+          "description": "在 1 回合内取得胜利。"
+        }
+      }
+    },
+    "GONIN_RENGEKI": {
+      "translations": {
+        "english": {
+          "name": "All for One",
+          "description": "Have five allies participate in a United Attack."
+        },
+        "japanese": {
+          "name": "心を一つに",
+          "description": "五人による連撃を成立させた"
+        },
+        "schinese": {
+          "name": "万众一心",
+          "description": "成功发动 5 人连击。"
+        }
+      }
+    },
+    "GOKAI_RENGEKI": {
+      "translations": {
+        "english": {
+          "name": "Chain Reaction",
+          "description": "Perform three United Attacks in a single round."
+        },
+        "japanese": {
+          "name": "フィーバータイム",
+          "description": "1ターンで3回連撃が発動した"
+        },
+        "schinese": {
+          "name": "狂热时间",
+          "description": "在 1 回合内发动 3 次连击。"
+        }
+      }
+    },
+    "FOUGHT_100_ENEMIES": {
+      "translations": {
+        "english": {
+          "name": "Seasoned Champion",
+          "description": "Fight against 100 types of foes."
+        },
+        "japanese": {
+          "name": "歴戦の勇者",
+          "description": "100種の敵と戦った。"
+        },
+        "schinese": {
+          "name": "身经百战的勇者",
+          "description": "与 100 种敌人战斗。"
+        }
+      }
+    },
+    "WON_100_TIMES": {
+      "translations": {
+        "english": {
+          "name": "A Legend in Your Own Right",
+          "description": "Emerge victorious from 100 battles."
+        },
+        "japanese": {
+          "name": "殿堂入り",
+          "description": "100回　戦闘に勝利した"
+        },
+        "schinese": {
+          "name": "殿堂级强者",
+          "description": "在战斗中获胜 100 次。"
+        }
+      }
+    },
+    "RENGEKI_100_TIMES": {
+      "translations": {
+        "english": {
+          "name": "United We Stand",
+          "description": "Perform 100 United Attacks."
+        },
+        "japanese": {
+          "name": "絆を力に",
+          "description": "100回　連撃が発動した"
+        },
+        "schinese": {
+          "name": "化羁绊为力量",
+          "description": "发动 100 次连击。"
+        }
+      }
+    },
+    "ONCHOU_100_TIMES": {
+      "translations": {
+        "english": {
+          "name": "Providence",
+          "description": "Receive benisons 100 times."
+        },
+        "japanese": {
+          "name": "星神に愛されし者",
+          "description": "100回　恩寵が発動した"
+        },
+        "schinese": {
+          "name": "受星神宠爱之人",
+          "description": "发动 100 次恩宠。"
+        }
+      }
+    },
+    "INTERRUPTED_50_TIMES": {
+      "translations": {
+        "english": {
+          "name": "Wait Your Turn!",
+          "description": "Successfully perform fifty interrupts."
+        },
+        "japanese": {
+          "name": "割り込みは、ダメ！",
+          "description": "50回　インタラプト技が発動した"
+        },
+        "schinese": {
+          "name": "不准插手！",
+          "description": "成功发动 50 次打断技。"
+        }
+      }
+    },
+    "COUNTERED_50_TIMES": {
+      "translations": {
+        "english": {
+          "name": "Float like a Butterfly...",
+          "description": "Successfully perform fifty counterattacks."
+        },
+        "japanese": {
+          "name": "蝶の舞、蜂の一撃",
+          "description": "50回　カウンター技が発動した"
+        },
+        "schinese": {
+          "name": "蝶之舞，蜂之刺",
+          "description": "成功发动 50 次反击技。"
+        }
+      }
+    },
+    "USED_ALL_WAZA": {
+      "translations": {
+        "english": {
+          "name": "Pack It Up...",
+          "description": "Use all techs."
+        },
+        "japanese": {
+          "name": "もうやる事がありません！",
+          "description": "全ての技を使った"
+        },
+        "schinese": {
+          "name": "大功告成！",
+          "description": "使用过全部技能。"
+        }
+      }
+    },
+    "USED_ALL_ZYUTSU": {
+      "translations": {
+        "english": {
+          "name": "...We're Going Home",
+          "description": "Use all incantations."
+        },
+        "japanese": {
+          "name": "誉めてくれてもいいんだぞ",
+          "description": "全ての術を使った"
+        },
+        "schinese": {
+          "name": "值得夸奖",
+          "description": "使用过全部术法。"
+        }
+      }
+    },
+    "USED_ALL_ONCHOU": {
+      "translations": {
+        "english": {
+          "name": "Favored by the Celestials",
+          "description": "Receive all benisons."
+        },
+        "japanese": {
+          "name": "星神に仕える者",
+          "description": "全ての恩寵を発生させた"
+        },
+        "schinese": {
+          "name": "侍奉星神之人",
+          "description": "触发过全部恩宠。"
+        }
+      }
+    },
+    "WON_BY_ALL_FORMATION": {
+      "translations": {
+        "english": {
+          "name": "Tactics SaGa",
+          "description": "Emerge victorious with all formations."
+        },
+        "japanese": {
+          "name": "最高の戦術家",
+          "description": "全ての陣形で戦って勝利した"
+        },
+        "schinese": {
+          "name": "最强战术家",
+          "description": "使用全部阵形战斗并取得胜利。"
+        }
+      }
+    },
+    "MASTERED_ONE_WAZA": {
+      "translations": {
+        "english": {
+          "name": "One among Many",
+          "description": "Have one tech reach max rank."
+        },
+        "japanese": {
+          "name": "まだ一つ目だ",
+          "description": "ひとつの技を究めた"
+        },
+        "schinese": {
+          "name": "才第一个呢",
+          "description": "将 1 个技能修炼至最高等级。"
+        }
+      }
+    },
+    "MASTERED_ONE_ZYUTSU": {
+      "translations": {
+        "english": {
+          "name": "Flux Hunter",
+          "description": "Have one incantation reach max rank."
+        },
+        "japanese": {
+          "name": "やったね極めたよ",
+          "description": "ひとつの術を究めた"
+        },
+        "schinese": {
+          "name": "成功了，达到顶尖了",
+          "description": "将 1 个术法修炼至最高等级。"
+        }
+      }
+    },
+    "DEVELOPED_ALL_TOWN_ITEMS": {
+      "translations": {
+        "english": {
+          "name": "R&D",
+          "description": "Develop all items."
+        },
+        "japanese": {
+          "name": "壮大なる道草",
+          "description": "全てのアイテムを開発をした"
+        },
+        "schinese": {
+          "name": "宏大的副业",
+          "description": "开发了全部道具。"
+        }
+      }
+    },
+    "TRADED_AT_ALL_TOWNS": {
+      "translations": {
+        "english": {
+          "name": "Trading Partners",
+          "description": "Exchange items at all towns within a single playthrough."
+        },
+        "japanese": {
+          "name": "交換から始めよう",
+          "description": "ひとつの物語の中で、全ての街で交換した"
+        },
+        "schinese": {
+          "name": "从交换开始吧",
+          "description": "在单个故事流程中，于全部城镇进行过交换。"
+        }
+      }
+    },
+    "USED_ALL_AGENCIES": {
+      "translations": {
+        "english": {
+          "name": "Sellsword",
+          "description": "Perform tasks at all Mercenaries' Guilds within a single playthrough."
+        },
+        "japanese": {
+          "name": "仕事は大事だね",
+          "description": "ひとつの物語の中で、全ての斡旋所を利用した"
+        },
+        "schinese": {
+          "name": "工作很重要",
+          "description": "在单个故事流程中，使用过全部斡旋所。"
+        }
+      }
+    },
+    "GATHERED_30_COLLECTIONS": {
+      "translations": {
+        "english": {
+          "name": "Wait. HOW Many?",
+          "description": "Collect 30 items from gathering events within a single playthrough."
+        },
+        "japanese": {
+          "name": "集めても集めても",
+          "description": "ひとつの物語の中で、収集イベントで30個集めた"
+        },
+        "schinese": {
+          "name": "收集再收集",
+          "description": "在单个故事流程中，通过收集事件获得 30 个道具。"
+        }
+      }
+    },
+    "GOT_A_FIRE_WEAPON": {
+      "translations": {
+        "english": {
+          "name": "Fire and Brimstone",
+          "description": "Acquire the elemental weapon of ignis."
+        },
+        "japanese": {
+          "name": "念願の火の武器",
+          "description": "火の五行武器を獲得"
+        },
+        "schinese": {
+          "name": "梦寐以求的火之武器",
+          "description": "获得火之五行武器。"
+        }
+      }
+    },
+    "GOT_A_WATER_WEAPON": {
+      "translations": {
+        "english": {
+          "name": "Wet Behind the Ears",
+          "description": "Acquire the elemental weapon of unda."
+        },
+        "japanese": {
+          "name": "念願の水の武器",
+          "description": "水の五行武器を獲得"
+        },
+        "schinese": {
+          "name": "梦寐以求的水之武器",
+          "description": "获得水之五行武器。"
+        }
+      }
+    },
+    "GOT_A_EARTH_WEAPON": {
+      "translations": {
+        "english": {
+          "name": "Scorched Earth",
+          "description": "Acquire the elemental weapon of terra."
+        },
+        "japanese": {
+          "name": "念願の土の武器",
+          "description": "土の五行武器を獲得"
+        },
+        "schinese": {
+          "name": "梦寐以求的土之武器",
+          "description": "获得土之五行武器。"
+        }
+      }
+    },
+    "GOT_A_METAL_WEAPON": {
+      "translations": {
+        "english": {
+          "name": "Heavy Metal",
+          "description": "Acquire the elemental weapon of aes."
+        },
+        "japanese": {
+          "name": "念願の金の武器",
+          "description": "金の五行武器を獲得"
+        },
+        "schinese": {
+          "name": "梦寐以求的金之武器",
+          "description": "获得金之五行武器。"
+        }
+      }
+    },
+    "GOT_A_WOOD_WEAPON": {
+      "translations": {
+        "english": {
+          "name": "Nature vs. Nurture",
+          "description": "Acquire the elemental weapon of natura."
+        },
+        "japanese": {
+          "name": "念願の木の武器",
+          "description": "木の五行武器を獲得"
+        },
+        "schinese": {
+          "name": "梦寐以求的木之武器",
+          "description": "获得木之五行武器。"
+        }
+      }
+    },
+    "GOT_ALL_WEAPONS": {
+      "translations": {
+        "english": {
+          "name": "Arms Race",
+          "description": "Acquire 50 types of weapons."
+        },
+        "japanese": {
+          "name": "武器マニアかな、もしかして",
+          "description": "50種の武器を入手した"
+        },
+        "schinese": {
+          "name": "难道你是武器爱好者？",
+          "description": "获得 50 种武器。"
+        }
+      }
+    },
+    "GOT_ALL_ARMORS": {
+      "translations": {
+        "english": {
+          "name": "Ironclad",
+          "description": "Acquire 50 types of armor."
+        },
+        "japanese": {
+          "name": "そこまで防具で固めんでも",
+          "description": "50種の防具を入手した"
+        },
+        "schinese": {
+          "name": "不用堆那么多防具也没事吧",
+          "description": "获得 50 种防具。"
+        }
+      }
+    },
+    "EXPLORED_ALL_AREAS": {
+      "translations": {
+        "english": {
+          "name": "Where to Next?",
+          "description": "Visit all places the world has to offer."
+        },
+        "japanese": {
+          "name": "もっと歩きたかった",
+          "description": "この世界を歩き切った"
+        },
+        "schinese": {
+          "name": "还想继续走",
+          "description": "探访了这个世界的所有地方。"
+        }
+      }
+    },
+    "BEAT_THE_TRUE_FIRE_BRINGER": {
+      "translations": {
+        "english": {
+          "name": "Trial by Fire",
+          "description": "Best the Firebringer in his ultimate form."
+        },
+        "japanese": {
+          "name": "究極を知る者よ",
+          "description": "究極のファイアブリンガーを倒した"
+        },
+        "schinese": {
+          "name": "知晓究极之人",
+          "description": "打倒了究极形态的授火者。"
+        }
+      }
+    }
+  }
+}
