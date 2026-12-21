@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_1295270.json"`
-Source SHA-256: `"2ed1c91a8b183b88bf4433d9060752c5dab0cca5b32a347f942eb582d5af24c5"`
+Source SHA-256: `"c860feea81702311dec28694f89f530e8f1d9b0e4b1daa2b503e814a5ebe36ed"`
 Added: 46; Changed: 0; Removed: 0
 
 ## Added: `"ClearAll"`
@@ -310,7 +310,7 @@ Added: 46; Changed: 0; Removed: 0
 
 - **english:** `"Sold gold for a certain amount of credits or more."`
 - **japanese:** `"金の売却で一定額以上儲けた"`
-- **schinese:** `"出售金块赚取超过一定金额的金钱"`
+- **schinese:** `"出售金块赚取至少一定金额的金钱"`
 
 ## Added: `"HyouiSwordGun"`
 
