@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_3074850.json"`
-Source SHA-256: `"9d15da1e01f83c6ede02070da680dd062a5566c7ee3b7b83d9d702956f7334fa"`
+Source SHA-256: `"d88613b1007c2784f4dab1724f5485d8e4d24a0605d52d6f42c179e14ba7e1c4"`
 Added: 36; Changed: 0; Removed: 0
 
 ## Added: `"NEW_ACHIEVEMENT_000"`
@@ -497,7 +497,7 @@ Added: 36; Changed: 0; Removed: 0
 
 - **english:** `"Completed all missions on a Mission Scroll in the Special Arena [Dream Arena]."`
 - **japanese:** `"特別演武［夢幻演武］の任務書内の任務を全て達成した"`
-- **schinese:** `"达成所有特别演武［梦幻演武］的任务书内的任务"`
+- **schinese:** `"完成特别演武［梦幻演武］中任意一本任务书里的全部任务"`
 - **tchinese:** `"達成所有特別演武［夢幻演武］的任務書內的任務"`
 
 ## Added: `"NEW_ACHIEVEMENT_031"`
