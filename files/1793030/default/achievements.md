@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_1793030.json"`
-Source SHA-256: `"588b4b9cb7d81b75f8e77eac0540b9261ce02a4c708d3a6f6dfc1dda3a7df31c"`
+Source SHA-256: `"101c869c1bc83c39ab7f14dd9eb77858fff856b2b8ba57b6d7a9bbdec1dd3142"`
 Added: 46; Changed: 0; Removed: 0
 
 ## Added: `"ClearWithAllDS"`
@@ -590,7 +590,7 @@ Added: 46; Changed: 0; Removed: 0
 
 - **english:** `"Declined the title of Honorary Knight."`
 - **japanese:** `"名誉騎士の称号を辞退した"`
-- **schinese:** `"已辞掉名誉骑士的称号"`
+- **schinese:** `"谢绝了名誉骑士的称号"`
 
 ## Added: `"ClearDknWithNeidhart"`
 
