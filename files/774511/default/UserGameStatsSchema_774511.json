@@ -1,0 +1,673 @@
+{
+  "version": 2,
+  "app_id": "774511",
+  "variant_id": "default",
+  "languages": [
+    "english",
+    "japanese",
+    "schinese",
+    "tchinese"
+  ],
+  "achievements": {
+    "ACHIEVEMENT_000": {
+      "translations": {
+        "english": {
+          "name": "Trophy Complete",
+          "description": "Redeemed all the trophies."
+        },
+        "japanese": {
+          "name": "トロフィーコンプリート",
+          "description": "全てのトロフィーを取得。"
+        },
+        "schinese": {
+          "name": "全成就达成",
+          "description": "获得全部成就。"
+        },
+        "tchinese": {
+          "name": "全獎杯達成",
+          "description": "取得所有獎杯。"
+        }
+      }
+    },
+    "ACHIEVEMENT_001": {
+      "translations": {
+        "english": {
+          "name": "Zero Dimension Game Master",
+          "description": "Cleared [Zero Dimension Neptunia Z: Twilight of the Desperate CPU]."
+        },
+        "japanese": {
+          "name": "零次元ゲイムマスター",
+          "description": "『零次元ゲイム ネプテューヌＺ 崖っ淵女神のラグナロク』をクリア。"
+        },
+        "schinese": {
+          "name": "零次元游戏大师",
+          "description": "完成「零次元游戏 海王星 Z 身陷绝境之女神的黄昏」。"
+        },
+        "tchinese": {
+          "name": "零次元遊戲大師",
+          "description": "完成『零次元遊戲 戰機少女Ｚ 身陷絕境之女神的黃昏』。"
+        }
+      }
+    },
+    "ACHIEVEMENT_002": {
+      "translations": {
+        "english": {
+          "name": "Hyperdimension Game Master",
+          "description": "Cleared [Hyper Dimension Neptunia G: The Golden Leaders, Reconstructors of Gamindustri]."
+        },
+        "japanese": {
+          "name": "超次元ゲイムマスター",
+          "description": "『超次元ゲイム ネプテューヌＧ 黄金の先導者 ギョウ界改変のエグジスタンス』をクリア。"
+        },
+        "schinese": {
+          "name": "超次元游戏大师",
+          "description": "完成「超次元游戏 海王星 G 黄金前导者 改变游汐叶界之存在」。"
+        },
+        "tchinese": {
+          "name": "超次元遊戲大師",
+          "description": "完成『超次元遊戲 戰機少女Ｇ 黃金前導者 改變游汐葉界之存在』。"
+        }
+      }
+    },
+    "ACHIEVEMENT_003": {
+      "translations": {
+        "english": {
+          "name": "Heart Dimension Game Master",
+          "description": "Heart Dimension Neptunia H: Into Legend."
+        },
+        "japanese": {
+          "name": "心次元ゲイムマスター",
+          "description": "『心次元ゲイム ネプテューヌＨ トリロジーファイナル そして伝説へ』をクリア。"
+        },
+        "schinese": {
+          "name": "心次元游戏大师",
+          "description": "完成「心次元游戏 海王星 H 三部曲完结篇 接着迈向传说」。"
+        },
+        "tchinese": {
+          "name": "心次元遊戲大師",
+          "description": "完成『心次元遊戲 戰機少女Ｈ 三部曲完結篇 接著邁向傳說』。"
+        }
+      }
+    },
+    "ACHIEVEMENT_004": {
+      "translations": {
+        "english": {
+          "name": "Disk Make",
+          "description": "Created a disc."
+        },
+        "japanese": {
+          "name": "ディスクメイク",
+          "description": "ディスクメイクした。"
+        },
+        "schinese": {
+          "name": "光盘研发",
+          "description": "制作一张光盘。"
+        },
+        "tchinese": {
+          "name": "光碟研發",
+          "description": "進行光碟研發。"
+        }
+      }
+    },
+    "ACHIEVEMENT_005": {
+      "translations": {
+        "english": {
+          "name": "Meister",
+          "description": "Ranked up an item."
+        },
+        "japanese": {
+          "name": "マイスター",
+          "description": "アイテムをランクアップさせた。"
+        },
+        "schinese": {
+          "name": "能工巧匠",
+          "description": "提升道具的位阶。"
+        },
+        "tchinese": {
+          "name": "能工巧匠",
+          "description": "提昇道具的位階。"
+        }
+      }
+    },
+    "ACHIEVEMENT_006": {
+      "translations": {
+        "english": {
+          "name": "Big Family",
+          "description": "Exceeded 20 Scouts."
+        },
+        "japanese": {
+          "name": "大所帯",
+          "description": "見聞者が２０人を超えた。"
+        },
+        "schinese": {
+          "name": "大家族",
+          "description": "见闻者超过 20 人。"
+        },
+        "tchinese": {
+          "name": "大家族",
+          "description": "見聞者超過２０人。"
+        }
+      }
+    },
+    "ACHIEVEMENT_007": {
+      "translations": {
+        "english": {
+          "name": "Shortcut?!",
+          "description": "Built a route that scouts found."
+        },
+        "japanese": {
+          "name": "近道！？",
+          "description": "見聞者が見つけてきたルートをビルドした。"
+        },
+        "schinese": {
+          "name": "捷径！？",
+          "description": "修建一条由见闻者发现的路线。"
+        },
+        "tchinese": {
+          "name": "捷徑！？",
+          "description": "創建見聞者發現的路線。"
+        }
+      }
+    },
+    "ACHIEVEMENT_008": {
+      "translations": {
+        "english": {
+          "name": "Rare Equipment Get!",
+          "description": "Obtained a piece of rare equipment."
+        },
+        "japanese": {
+          "name": "レア装備ゲット！",
+          "description": "レア装備アイテムを入手した。"
+        },
+        "schinese": {
+          "name": "取得稀有装备！",
+          "description": "获得稀有装备。"
+        },
+        "tchinese": {
+          "name": "取得稀有裝備！",
+          "description": "獲得稀有裝備。"
+        }
+      }
+    },
+    "ACHIEVEMENT_009": {
+      "translations": {
+        "english": {
+          "name": "S Rare Equipment Get!",
+          "description": "Obtained a piece of S rare equipment."
+        },
+        "japanese": {
+          "name": "Ｓレア装備ゲット！",
+          "description": "Ｓレア装備アイテムを入手した。"
+        },
+        "schinese": {
+          "name": "取得超稀有装备！",
+          "description": "获得超稀有装备。"
+        },
+        "tchinese": {
+          "name": "取得超稀有裝備！",
+          "description": "獲得超稀有裝備。"
+        }
+      }
+    },
+    "ACHIEVEMENT_010": {
+      "translations": {
+        "english": {
+          "name": "Creator",
+          "description": "Created an item from a proposal."
+        },
+        "japanese": {
+          "name": "クリエイター",
+          "description": "企画書からアイテムを作成した。"
+        },
+        "schinese": {
+          "name": "创作者",
+          "description": "通过企划书制作道具。"
+        },
+        "tchinese": {
+          "name": "創作者",
+          "description": "通過企劃書製作道具。"
+        }
+      }
+    },
+    "ACHIEVEMENT_011": {
+      "translations": {
+        "english": {
+          "name": "U Rare Creator",
+          "description": "Created an U rare item from a proposal."
+        },
+        "japanese": {
+          "name": "Ｕレアクリエイター",
+          "description": "企画書からＵレアアイテムを作成した。"
+        },
+        "schinese": {
+          "name": "极稀有创作者",
+          "description": "通过企划书制作极稀有道具。"
+        },
+        "tchinese": {
+          "name": "極稀有創作者",
+          "description": "通過企劃書製作極稀有道具。"
+        }
+      }
+    },
+    "ACHIEVEMENT_012": {
+      "translations": {
+        "english": {
+          "name": "U Rare Coordinator",
+          "description": "Equipped an U Rare weapon, armor, costume, and accessory on a character."
+        },
+        "japanese": {
+          "name": "Ｕレアコーディネーター",
+          "description": "武器、防具、コスチューム、アクセサリを全てＵレアで装備した。"
+        },
+        "schinese": {
+          "name": "极稀有时尚顾问",
+          "description": "为同一名角色装备极稀有的武器、防具、服装和装饰品。"
+        },
+        "tchinese": {
+          "name": "極稀有時尚顧問",
+          "description": "武器、防具、服裝、裝飾品全部換成極稀有裝備。"
+        }
+      }
+    },
+    "ACHIEVEMENT_013": {
+      "translations": {
+        "english": {
+          "name": "Golden Goddess",
+          "description": "Equipped a character with all U Rare processors."
+        },
+        "japanese": {
+          "name": "金色の女神",
+          "description": "プロセッサを全てＵレアで装備した。"
+        },
+        "schinese": {
+          "name": "金色女神",
+          "description": "将同一名角色的所有处理器换成极稀有装备。"
+        },
+        "tchinese": {
+          "name": "金色女神",
+          "description": "處理器全部換成極稀有裝備。"
+        }
+      }
+    },
+    "ACHIEVEMENT_014": {
+      "translations": {
+        "english": {
+          "name": "I Love Shopping!",
+          "description": "Upgraded a town's Commerce to Level 7."
+        },
+        "japanese": {
+          "name": "買い物大好き！",
+          "description": "タウンの商業Lv.を７にした。"
+        },
+        "schinese": {
+          "name": "超爱购物！",
+          "description": "将一座城镇的商业等级提升至 7 级。"
+        },
+        "tchinese": {
+          "name": "超愛購物！",
+          "description": "市鎮商業Lv.達到７。"
+        }
+      }
+    },
+    "ACHIEVEMENT_015": {
+      "translations": {
+        "english": {
+          "name": "I Love Making Things!",
+          "description": "Upgraded a town's Industry to Level 9."
+        },
+        "japanese": {
+          "name": "作るの大好き！",
+          "description": "タウンの工業Lv.を９にした。"
+        },
+        "schinese": {
+          "name": "超爱制作！",
+          "description": "将一座城镇的工业等级提升至 9 级。"
+        },
+        "tchinese": {
+          "name": "超愛製作！",
+          "description": "市鎮工業Lv.達到９。"
+        }
+      }
+    },
+    "ACHIEVEMENT_016": {
+      "translations": {
+        "english": {
+          "name": "I Love Events!",
+          "description": "Upgraded a town's PR to Level 9.."
+        },
+        "japanese": {
+          "name": "イベント大好き！",
+          "description": "タウンの広報Lv.を９にした。"
+        },
+        "schinese": {
+          "name": "超爱故事！",
+          "description": "将一座城镇的公关等级提升至 9 级。"
+        },
+        "tchinese": {
+          "name": "超愛故事！",
+          "description": "市鎮公關Lv.達到９。"
+        }
+      }
+    },
+    "ACHIEVEMENT_017": {
+      "translations": {
+        "english": {
+          "name": "Dangerous Hunt",
+          "description": "Subjugated a Dangerous Enemy."
+        },
+        "japanese": {
+          "name": "デンジャラスハント",
+          "description": "デンジャラスエネミーを討伐した。"
+        },
+        "schinese": {
+          "name": "危险狩猎",
+          "description": "讨伐了危险敌人。"
+        },
+        "tchinese": {
+          "name": "危險狩獵",
+          "description": "討伐了危險敵人。"
+        }
+      }
+    },
+    "ACHIEVEMENT_018": {
+      "translations": {
+        "english": {
+          "name": "Bounty Hunt",
+          "description": "Cleared a Bounty Quest."
+        },
+        "japanese": {
+          "name": "バウンティーハント",
+          "description": "バウンティークエストをクリアした。"
+        },
+        "schinese": {
+          "name": "悬赏狩猎",
+          "description": "完成悬赏任务。"
+        },
+        "tchinese": {
+          "name": "懸賞狩獵",
+          "description": "完成懸賞任務。"
+        }
+      }
+    },
+    "ACHIEVEMENT_019": {
+      "translations": {
+        "english": {
+          "name": "High Risk Hunt",
+          "description": "Cleared a High Risk Bounty Quest."
+        },
+        "japanese": {
+          "name": "ハイリスクハント",
+          "description": "ハイリスクバウンティークエストをクリアした。"
+        },
+        "schinese": {
+          "name": "高风险狩猎",
+          "description": "完成高风险悬赏任务。"
+        },
+        "tchinese": {
+          "name": "高風險狩獵",
+          "description": "完成高風險懸賞任務。"
+        }
+      }
+    },
+    "ACHIEVEMENT_020": {
+      "translations": {
+        "english": {
+          "name": "Pixel Shooter",
+          "description": "Subjugated Bounty: Wild Vader."
+        },
+        "japanese": {
+          "name": "ピクセルシューター",
+          "description": "賞金首：ワイルドベーダーを討伐した。"
+        },
+        "schinese": {
+          "name": "像素射手",
+          "description": "讨伐了悬赏犯：狂野侵略者。"
+        },
+        "tchinese": {
+          "name": "像素射手",
+          "description": "討伐了懸賞犯：狂野侵略者。"
+        }
+      }
+    },
+    "ACHIEVEMENT_021": {
+      "translations": {
+        "english": {
+          "name": "Online Game Soul",
+          "description": "Subjugated Bounty: Online Game Soul Elite and Big Boss."
+        },
+        "japanese": {
+          "name": "ネトゲソール",
+          "description": "賞金首：ネトゲソールのエリートとビックボスを討伐した。"
+        },
+        "schinese": {
+          "name": "网游触脚怪",
+          "description": "讨伐了悬赏犯：网游触脚怪的精英和大头目。"
+        },
+        "tchinese": {
+          "name": "網遊觸腳怪",
+          "description": "討伐了懸賞犯：網遊觸腳怪的精英和大頭目。"
+        }
+      }
+    },
+    "ACHIEVEMENT_022": {
+      "translations": {
+        "english": {
+          "name": "Rabi Family",
+          "description": "Subjugated all the Rabi Family bounties."
+        },
+        "japanese": {
+          "name": "ラビファミリー",
+          "description": "賞金首：ラビファミリーを全て討伐した。"
+        },
+        "schinese": {
+          "name": "喇比一家",
+          "description": "讨伐「喇比一家」的全部悬赏目标。"
+        },
+        "tchinese": {
+          "name": "喇比一家",
+          "description": "討伐了懸賞犯：喇比一家。"
+        }
+      }
+    },
+    "ACHIEVEMENT_023": {
+      "translations": {
+        "english": {
+          "name": "Signal Brother",
+          "description": "Subjugated all the Signal Brother bounties."
+        },
+        "japanese": {
+          "name": "シグナルブラザー",
+          "description": "賞金首：シグナルブラザーを全て討伐した。"
+        },
+        "schinese": {
+          "name": "信号兄弟",
+          "description": "讨伐「信号兄弟」的全部悬赏目标。"
+        },
+        "tchinese": {
+          "name": "訊號兄弟",
+          "description": "討伐了懸賞犯：訊號兄弟。"
+        }
+      }
+    },
+    "ACHIEVEMENT_024": {
+      "translations": {
+        "english": {
+          "name": "Delphinus",
+          "description": "Subjugated Bounty: Delphinus."
+        },
+        "japanese": {
+          "name": "デルフィナス",
+          "description": "賞金首：デルフィナスを討伐した。"
+        },
+        "schinese": {
+          "name": "戴菲努斯",
+          "description": "讨伐了悬赏犯：戴菲努斯。"
+        },
+        "tchinese": {
+          "name": "戴菲努斯",
+          "description": "討伐了懸賞犯：戴菲努斯。"
+        }
+      }
+    },
+    "ACHIEVEMENT_025": {
+      "translations": {
+        "english": {
+          "name": "Cats Tail",
+          "description": "Subjugated all the Cats Tail bounties."
+        },
+        "japanese": {
+          "name": "キャッツテイル",
+          "description": "賞金首：キャッツテイルの長男、次女、三男を討伐した。"
+        },
+        "schinese": {
+          "name": "猫尾",
+          "description": "讨伐了悬赏犯：猫尾三兄妹的长子、次女和三子。"
+        },
+        "tchinese": {
+          "name": "貓尾",
+          "description": "討伐了懸賞犯：貓尾三兄妹的長子、次女和三子。"
+        }
+      }
+    },
+    "ACHIEVEMENT_026": {
+      "translations": {
+        "english": {
+          "name": "Jack & Billy",
+          "description": "Subjugated the Heretic Jack and Sorcerer Billy bounties."
+        },
+        "japanese": {
+          "name": "ジャック＆ビリー",
+          "description": "賞金首：外道ジャックと魔導ビリーを討伐した。"
+        },
+        "schinese": {
+          "name": "杰克＆比利",
+          "description": "讨伐了悬赏犯：邪道杰克和魔导比利。"
+        },
+        "tchinese": {
+          "name": "傑克＆比利",
+          "description": "討伐了懸賞犯：邪道傑克和魔導比利。"
+        }
+      }
+    },
+    "ACHIEVEMENT_027": {
+      "translations": {
+        "english": {
+          "name": "You Again!",
+          "description": "Subjugated Bounty: 800 Evil Gods."
+        },
+        "japanese": {
+          "name": "またおまえかっ！",
+          "description": "賞金首：八百禍津日神を討伐した。"
+        },
+        "schinese": {
+          "name": "又是你！",
+          "description": "讨伐了悬赏犯：八百祸津日神。"
+        },
+        "tchinese": {
+          "name": "又是你！",
+          "description": "討伐了懸賞犯：八百禍津日神。"
+        }
+      }
+    },
+    "ACHIEVEMENT_028": {
+      "translations": {
+        "english": {
+          "name": "Strongest Headman",
+          "description": "Subjugated Bounty: Destiny Cat."
+        },
+        "japanese": {
+          "name": "最強番長",
+          "description": "賞金首：デスティニーキャットを討伐した。"
+        },
+        "schinese": {
+          "name": "最强老大",
+          "description": "讨伐了悬赏犯：命运猫。"
+        },
+        "tchinese": {
+          "name": "最強老大",
+          "description": "討伐了懸賞犯：命運貓。"
+        }
+      }
+    },
+    "ACHIEVEMENT_029": {
+      "translations": {
+        "english": {
+          "name": "Bounty Master",
+          "description": "Cleared all bounties including high-risk bounties."
+        },
+        "japanese": {
+          "name": "バウンティーマスター",
+          "description": "ハイリスクを含む全てのバウンティークエストをクリアした。"
+        },
+        "schinese": {
+          "name": "悬赏大师",
+          "description": "完成包括高风险任务在内的所有悬赏任务。"
+        },
+        "tchinese": {
+          "name": "懸賞大師",
+          "description": "完成包括高風險任務在內的所有懸賞任務。"
+        }
+      }
+    },
+    "ACHIEVEMENT_030": {
+      "translations": {
+        "english": {
+          "name": "Rank Challenger",
+          "description": "Cleared a rank challenge and raised the technology level."
+        },
+        "japanese": {
+          "name": "ランクチャレンジャー",
+          "description": "ランクチャレンジをクリアしてテクノロジーレベルを上げた。"
+        },
+        "schinese": {
+          "name": "位阶挑战者",
+          "description": "完成位阶挑战并提升技术等级。"
+        },
+        "tchinese": {
+          "name": "位階挑戰者",
+          "description": "完成位階挑戰並提昇技術等級。"
+        }
+      }
+    },
+    "ACHIEVEMENT_031": {
+      "translations": {
+        "english": {
+          "name": "Ancient Dragon",
+          "description": "Defeated the Ancient Dragon."
+        },
+        "japanese": {
+          "name": "古の竜王",
+          "description": "『古の竜王』を倒した。"
+        },
+        "schinese": {
+          "name": "远古龙王",
+          "description": "打倒「远古龙王」。"
+        },
+        "tchinese": {
+          "name": "遠古龍王",
+          "description": "打倒『遠古龍王』。"
+        }
+      }
+    },
+    "ACHIEVEMENT_032": {
+      "translations": {
+        "english": {
+          "name": "Rank Master",
+          "description": "Cleared all the rank challenges."
+        },
+        "japanese": {
+          "name": "ランクマスター",
+          "description": "全てのランクチャレンジをクリアした。"
+        },
+        "schinese": {
+          "name": "位阶大师",
+          "description": "完成所有位阶挑战。"
+        },
+        "tchinese": {
+          "name": "位階大師",
+          "description": "完成所有位階挑戰。"
+        }
+      }
+    }
+  }
+}
