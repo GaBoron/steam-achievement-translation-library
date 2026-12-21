@@ -149,24 +149,20 @@ def load_catalog(*, root: Path = REPO_ROOT) -> dict[str, Any]:
 
 
 def canonical_catalog_text(catalog: dict[str, Any]) -> str:
-    """Serialize Catalog V2 with one compact line per game entry."""
+    """Serialize Catalog V2 with one compact line per game, in numeric AppID order."""
     lines = ["{", '  "version": 2,', '  "games": {']
-    items = list(catalog["games"].items())
-    for position, (game_id, game) in enumerate(items):
-        suffix = "," if position + 1 < len(items) else ""
+    games = catalog["games"]
+    game_ids = sorted(games, key=int)
+    for position, game_id in enumerate(game_ids):
+        game = games[game_id]
+        suffix = "," if position + 1 < len(game_ids) else ""
         lines.append(f"    {json.dumps(game_id)}: {json.dumps(game, ensure_ascii=False, separators=(',', ':'))}{suffix}")
     lines.extend(["  }", "}", ""])
     return "\n".join(lines)
 
 
-def _game_sort_key(game_id: str, game: dict[str, Any]) -> tuple[bytes, str, int]:
-    name = str(game.get("name") or "").strip().casefold()
-    return name.encode("gb18030", errors="ignore"), name, int(game_id)
-
-
 def write_catalog(catalog: dict[str, Any], *, root: Path = REPO_ROOT) -> Path:
     validate_catalog(catalog)
-    catalog["games"] = dict(sorted(catalog["games"].items(), key=lambda item: _game_sort_key(*item)))
     path = root / CATALOG_PATH.name
     path.write_text(canonical_catalog_text(catalog), encoding="utf-8", newline="\n")
     return path
