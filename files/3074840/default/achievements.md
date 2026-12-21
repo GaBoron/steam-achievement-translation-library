@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_3074840.json"`
-Source SHA-256: `"996a7c56f9a68d4017a982dcd55c4b0d79ef98e9312be8ab2109a4c6f1257102"`
+Source SHA-256: `"d0fdd29bd7553c401a566115d34e99b3504a39048349f539d6391460f9430184"`
 Added: 36; Changed: 0; Removed: 0
 
 ## Added: `"NEW_ACHIEVEMENT_000"`
@@ -257,7 +257,7 @@ Added: 36; Changed: 0; Removed: 0
 
 - **english:** `"Received an additional reward for covering the board in military medals."`
 - **japanese:** `"武功勲章で盤面を揃え、追加報酬を受け取った"`
-- **schinese:** `"在武功勋章中获得对应勋章，领取追加报酬"`
+- **schinese:** `"集齐武功勋章盘面上的任意一行或一列，并领取追加奖励"`
 - **tchinese:** `"在武功勛章中獲得對應勛章，領取追加報酬"`
 
 ## Added: `"NEW_ACHIEVEMENT_016"`
