@@ -1,0 +1,733 @@
+{
+  "version": 2,
+  "app_id": "3074850",
+  "variant_id": "default",
+  "languages": [
+    "english",
+    "japanese",
+    "schinese",
+    "tchinese"
+  ],
+  "achievements": {
+    "NEW_ACHIEVEMENT_000": {
+      "translations": {
+        "english": {
+          "name": "Overtime Pay Collector",
+          "description": "Obtained all achievements."
+        },
+        "japanese": {
+          "name": "時間外労働手当",
+          "description": "全ての実績を獲得した"
+        },
+        "schinese": {
+          "name": "加班费",
+          "description": "已获得所有成就"
+        },
+        "tchinese": {
+          "name": "加班費",
+          "description": "已獲得所有成就"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_001": {
+      "translations": {
+        "english": {
+          "name": "Peerless Warrior",
+          "description": "Completed [The First Akuruka] on Difficulty 10 or higher."
+        },
+        "japanese": {
+          "name": "天下無双",
+          "description": "難易度10以上で戦記［始まりの仮面］を達成した"
+        },
+        "schinese": {
+          "name": "天下无双",
+          "description": "达成了难易度 10 以上的战记［起始的假面］"
+        },
+        "tchinese": {
+          "name": "天下無雙",
+          "description": "達成了難易度10以上的戰記［起始的假面］"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_002": {
+      "translations": {
+        "english": {
+          "name": "Get Rich Quick",
+          "description": "Obtained five or more ★4 Scrolls on one rewards screen."
+        },
+        "japanese": {
+          "name": "一攫千金",
+          "description": "一回の戦績で★4巻物を5つ以上同時に手に入れた"
+        },
+        "schinese": {
+          "name": "一夜致富",
+          "description": "在一次战绩结算中同时获得至少 5 个 ★4 卷轴"
+        },
+        "tchinese": {
+          "name": "一夜致富",
+          "description": "在一次戰績內同時獲得了5個以上的★4卷軸"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_003": {
+      "translations": {
+        "english": {
+          "name": "Summoner",
+          "description": "Obtained all Helper Units."
+        },
+        "japanese": {
+          "name": "召喚士",
+          "description": "助っ人ユニットを全員仲間にした"
+        },
+        "schinese": {
+          "name": "召唤士",
+          "description": "将所有协力伙伴招为同伴"
+        },
+        "tchinese": {
+          "name": "召喚士",
+          "description": "將所有協力夥伴招為同伴"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_004": {
+      "translations": {
+        "english": {
+          "name": "Explorer",
+          "description": "Upgraded all Expedition Maps to the maximum level."
+        },
+        "japanese": {
+          "name": "探検家",
+          "description": "全ての遠征マップを最大強化した"
+        },
+        "schinese": {
+          "name": "探险家",
+          "description": "将所有远征地图强化至极限"
+        },
+        "tchinese": {
+          "name": "探險家",
+          "description": "將所有遠征地圖強化至極限"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_005": {
+      "translations": {
+        "english": {
+          "name": "Ultimate Gourmet",
+          "description": "Unlocked all Cooking recipes."
+        },
+        "japanese": {
+          "name": "食通の極み",
+          "description": "料理を全て解禁した"
+        },
+        "schinese": {
+          "name": "大饕客",
+          "description": "解锁所有料理"
+        },
+        "tchinese": {
+          "name": "大饕客",
+          "description": "解鎖所有料理"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_006": {
+      "translations": {
+        "english": {
+          "name": "The Lord in White",
+          "description": "Completed the ending."
+        },
+        "japanese": {
+          "name": "真白の神人",
+          "description": "エンディングに到達した"
+        },
+        "schinese": {
+          "name": "真白之神人",
+          "description": "完成故事剧情"
+        },
+        "tchinese": {
+          "name": "真白之神人",
+          "description": "完成故事劇情"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_007": {
+      "translations": {
+        "english": {
+          "name": "The Stuff of Legends",
+          "description": "Completed all Hakuowlo Arena [Mononofu Tales]."
+        },
+        "japanese": {
+          "name": "語り継がれるもの",
+          "description": "白皇演武［武人伝］を全て達成した"
+        },
+        "schinese": {
+          "name": "受传颂者",
+          "description": "达成所有白皇演武［武士传］"
+        },
+        "tchinese": {
+          "name": "受傳頌者",
+          "description": "達成所有白皇演武［武士傳］"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_008": {
+      "translations": {
+        "english": {
+          "name": "The One Who Waits at the End",
+          "description": "Defeated the final floor of the Tiger's Den."
+        },
+        "japanese": {
+          "name": "終点で待つもの",
+          "description": "とらのあなの最終階層を突破した"
+        },
+        "schinese": {
+          "name": "待于终点者",
+          "description": "突破虎穴的最后阶层"
+        },
+        "tchinese": {
+          "name": "待於終點者",
+          "description": "突破虎穴的最後階層"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_009": {
+      "translations": {
+        "english": {
+          "name": "Divine Speed",
+          "description": "Completed [The First Akuruka] within 30 seconds."
+        },
+        "japanese": {
+          "name": "神速",
+          "description": "戦記［始まりの仮面］を30秒以内に達成した"
+        },
+        "schinese": {
+          "name": "神速",
+          "description": "在 30 秒内达成战记［起始的假面］"
+        },
+        "tchinese": {
+          "name": "神速",
+          "description": "在30秒內達成戰記［起始的假面］"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_010": {
+      "translations": {
+        "english": {
+          "name": "Chef",
+          "description": "Upgraded a recipe to the maximum level."
+        },
+        "japanese": {
+          "name": "料理人",
+          "description": "いずれかの料理を最大レベルにした"
+        },
+        "schinese": {
+          "name": "厨师",
+          "description": "将任一种料理提升至最高等级"
+        },
+        "tchinese": {
+          "name": "廚師",
+          "description": "將任一種料理提升至最高等級"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_011": {
+      "translations": {
+        "english": {
+          "name": "Fashionista",
+          "description": "Obtained all outfits available in the Justice Exchange."
+        },
+        "japanese": {
+          "name": "洒落者",
+          "description": "仁徳交換所で手に入る衣装を全て入手した"
+        },
+        "schinese": {
+          "name": "洒脱之人",
+          "description": "获得所有能在仁德交换所交换的服装"
+        },
+        "tchinese": {
+          "name": "灑脫之人",
+          "description": "獲得所有能在仁德交換所交換的服裝"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_012": {
+      "translations": {
+        "english": {
+          "name": "Minimalist",
+          "description": "Dismantled a Skill Board using the [Restoration Ritual] at the Justice Exchange."
+        },
+        "japanese": {
+          "name": "断捨離",
+          "description": "交換所［還元の儀式］でスキルボードを破棄した"
+        },
+        "schinese": {
+          "name": "断舍离",
+          "description": "在交换所［还原的仪式］舍弃了技能面板"
+        },
+        "tchinese": {
+          "name": "斷捨離",
+          "description": "在交換所［還原的儀式］捨棄了技能面板"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_013": {
+      "translations": {
+        "english": {
+          "name": "Reincarnated",
+          "description": "Obtained a new Skill Board 10 or more times using the [Restoration Ritual] at the Exchange."
+        },
+        "japanese": {
+          "name": "転生者",
+          "description": "交換所［還元の儀式］で10回以上新たなスキルボードを手に入れた"
+        },
+        "schinese": {
+          "name": "转生者",
+          "description": "在交换所［还原的仪式］获得新的技能面板 10 次以上"
+        },
+        "tchinese": {
+          "name": "轉生者",
+          "description": "在交換所［還原的儀式］獲得新的技能面板10次以上"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_014": {
+      "translations": {
+        "english": {
+          "name": "Master of Arms",
+          "description": "Upgraded Skill Boards 200 times."
+        },
+        "japanese": {
+          "name": "武芸の極み",
+          "description": "スキルボードを200回強化した"
+        },
+        "schinese": {
+          "name": "武艺高手",
+          "description": "强化技能面板达 200 次"
+        },
+        "tchinese": {
+          "name": "武藝高手",
+          "description": "強化技能面板達200次"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_015": {
+      "translations": {
+        "english": {
+          "name": "Armed to the Teeth",
+          "description": "Equipped 8 scrolls."
+        },
+        "japanese": {
+          "name": "完全武装",
+          "description": "巻物を8個装備した"
+        },
+        "schinese": {
+          "name": "完全武装",
+          "description": "装备 8 个卷轴"
+        },
+        "tchinese": {
+          "name": "完全武裝",
+          "description": "裝備8個卷軸"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_016": {
+      "translations": {
+        "english": {
+          "name": "Second Awakening",
+          "description": "Started on your journey."
+        },
+        "japanese": {
+          "name": "2つの目覚め",
+          "description": "物語が再び始まった"
+        },
+        "schinese": {
+          "name": "两次觉醒",
+          "description": "故事重新开始"
+        },
+        "tchinese": {
+          "name": "兩次覺醒",
+          "description": "故事重新開始"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_017": {
+      "translations": {
+        "english": {
+          "name": "The Voice of the Princess",
+          "description": "Anju is recovered."
+        },
+        "japanese": {
+          "name": "皇女の声",
+          "description": "アンジュが恢復した"
+        },
+        "schinese": {
+          "name": "皇女之声",
+          "description": "杏树恢复了"
+        },
+        "tchinese": {
+          "name": "皇女之聲",
+          "description": "杏樹恢復了"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_018": {
+      "translations": {
+        "english": {
+          "name": "Parting with the Past",
+          "description": "Repelled the Imperial Army."
+        },
+        "japanese": {
+          "name": "過去との決別",
+          "description": "朝廷軍を退けた"
+        },
+        "schinese": {
+          "name": "与过往诀别",
+          "description": "击退了朝廷军"
+        },
+        "tchinese": {
+          "name": "與過往訣別",
+          "description": "擊退了朝廷軍"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_019": {
+      "translations": {
+        "english": {
+          "name": "The Princess of Tuskur",
+          "description": "Kuon has returned."
+        },
+        "japanese": {
+          "name": "トゥスクルの皇女",
+          "description": "クオンが帰ってきた"
+        },
+        "schinese": {
+          "name": "图斯库尔的皇女",
+          "description": "久远回来了"
+        },
+        "tchinese": {
+          "name": "圖斯庫爾的皇女",
+          "description": "久遠回來了"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_020": {
+      "translations": {
+        "english": {
+          "name": "Snow Kingdom Showdown",
+          "description": "Formed an alliance with Kujyuri."
+        },
+        "japanese": {
+          "name": "雪国の決闘",
+          "description": "クジュウリと同盟を結んだ"
+        },
+        "schinese": {
+          "name": "雪国的决斗",
+          "description": "与九重里结为同盟"
+        },
+        "tchinese": {
+          "name": "雪國的決鬥",
+          "description": "與九重里結為同盟了"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_021": {
+      "translations": {
+        "english": {
+          "name": "The New Chieftain",
+          "description": "Formed an alliance with Izuruha."
+        },
+        "japanese": {
+          "name": "新たなる氏族長",
+          "description": "イズルハと同盟を結んだ"
+        },
+        "schinese": {
+          "name": "新任族长",
+          "description": "与伊兹鲁哈结为同盟"
+        },
+        "tchinese": {
+          "name": "新任族長",
+          "description": "與伊茲魯哈結為同盟了"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_022": {
+      "translations": {
+        "english": {
+          "name": "Burning Hatred",
+          "description": "Formed an alliance with Shyahoro and Nakoku."
+        },
+        "japanese": {
+          "name": "燃ゆる憎悪",
+          "description": "シャッホロ、ナコクと同盟を結んだ"
+        },
+        "schinese": {
+          "name": "燃烧的憎恨",
+          "description": "与夏赫罗、纳克库结为同盟"
+        },
+        "tchinese": {
+          "name": "燃燒的憎恨",
+          "description": "與夏赫羅、納克庫結為同盟了"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_023": {
+      "translations": {
+        "english": {
+          "name": "Battleground",
+          "description": "Won a massive battle."
+        },
+        "japanese": {
+          "name": "決戦の地",
+          "description": "大戦に勝利した"
+        },
+        "schinese": {
+          "name": "决战之地",
+          "description": "在大战中获胜"
+        },
+        "tchinese": {
+          "name": "決戰之地",
+          "description": "於大戰中獲勝了"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_024": {
+      "translations": {
+        "english": {
+          "name": "The First Akuruka",
+          "description": "Took back Yamato."
+        },
+        "japanese": {
+          "name": "始まりの仮面",
+          "description": "ヤマトを取り戻した"
+        },
+        "schinese": {
+          "name": "起始的假面",
+          "description": "夺回了大和"
+        },
+        "tchinese": {
+          "name": "起始的假面",
+          "description": "奪回了大和"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_025": {
+      "translations": {
+        "english": {
+          "name": "Purifying Light",
+          "description": "Said farewell to the Mikado."
+        },
+        "japanese": {
+          "name": "浄化の光",
+          "description": "帝に別れを告げた"
+        },
+        "schinese": {
+          "name": "净化之光",
+          "description": "向帝道别了"
+        },
+        "tchinese": {
+          "name": "淨化之光",
+          "description": "向帝道別了"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_026": {
+      "translations": {
+        "english": {
+          "name": "Akuruturuka",
+          "description": "Defeated Woshis."
+        },
+        "japanese": {
+          "name": "仮面の者",
+          "description": "ウォシスを討ち倒した"
+        },
+        "schinese": {
+          "name": "假面之人",
+          "description": "讨伐了沃西斯"
+        },
+        "tchinese": {
+          "name": "假面之人",
+          "description": "討伐了沃西斯"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_027": {
+      "translations": {
+        "english": {
+          "name": "Tiger's Den",
+          "description": "Began training in the Tiger's Den."
+        },
+        "japanese": {
+          "name": "とらのあな",
+          "description": "とらのあなで修行を始めた"
+        },
+        "schinese": {
+          "name": "虎穴",
+          "description": "在虎穴开始了修行"
+        },
+        "tchinese": {
+          "name": "虎穴",
+          "description": "在虎穴開始了修行"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_028": {
+      "translations": {
+        "english": {
+          "name": "Mononofu Tales",
+          "description": "Started a Hakuowlo Arena [Mononofu Tale]."
+        },
+        "japanese": {
+          "name": "武人伝",
+          "description": "白皇演武［武人伝］のいずれかを開始した"
+        },
+        "schinese": {
+          "name": "武士传",
+          "description": "开始了白皇演武［武士传］任一篇章"
+        },
+        "tchinese": {
+          "name": "武士傳",
+          "description": "開始了白皇演武［武士傳］任一篇章"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_029": {
+      "translations": {
+        "english": {
+          "name": "Prosperity and Power",
+          "description": "Upgraded all Internal Affairs reports to the maximum level."
+        },
+        "japanese": {
+          "name": "富国強兵",
+          "description": "内政運営の全ての報告レベルを最大にした"
+        },
+        "schinese": {
+          "name": "富国强兵",
+          "description": "将内政营运的所有报告提升至最高等级"
+        },
+        "tchinese": {
+          "name": "富國強兵",
+          "description": "將內政營運的所有報告提升至最高等級"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_030": {
+      "translations": {
+        "english": {
+          "name": "Perfectionist",
+          "description": "Completed all missions on a Mission Scroll in the Special Arena [Dream Arena]."
+        },
+        "japanese": {
+          "name": "完璧主義者",
+          "description": "特別演武［夢幻演武］の任務書内の任務を全て達成した"
+        },
+        "schinese": {
+          "name": "完美主义者",
+          "description": "完成特别演武［梦幻演武］中任意一本任务书里的全部任务"
+        },
+        "tchinese": {
+          "name": "完美主義者",
+          "description": "達成所有特別演武［夢幻演武］的任務書內的任務"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_031": {
+      "translations": {
+        "english": {
+          "name": "Nameless Masterpiece",
+          "description": "Defeated a Seasoned Veteran."
+        },
+        "japanese": {
+          "name": "無銘の業物",
+          "description": "歴戦ノ強者を撃破した"
+        },
+        "schinese": {
+          "name": "无铭利剑",
+          "description": "击败身经百战的强者"
+        },
+        "tchinese": {
+          "name": "無銘利劍",
+          "description": "擊敗了身經百戰強者"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_032": {
+      "translations": {
+        "english": {
+          "name": "Acrobatics",
+          "description": "Juggled an enemy for 10 or more seconds."
+        },
+        "japanese": {
+          "name": "曲芸",
+          "description": "攻撃で敵を10秒以上浮かした"
+        },
+        "schinese": {
+          "name": "曲艺",
+          "description": "通过攻击让敌人悬空 10 秒以上"
+        },
+        "tchinese": {
+          "name": "曲藝",
+          "description": "透過攻擊讓敵人懸空10秒以上"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_033": {
+      "translations": {
+        "english": {
+          "name": "Keen Connoisseur",
+          "description": "Obtained a ★4 Scroll at the Justice Exchange."
+        },
+        "japanese": {
+          "name": "目利きの才",
+          "description": "仁徳交換所で★4巻物を交換した"
+        },
+        "schinese": {
+          "name": "独具慧眼",
+          "description": "在仁德交换所交换了 ★4 卷轴"
+        },
+        "tchinese": {
+          "name": "獨具慧眼",
+          "description": "在仁德交換所交換了★4卷軸"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_034": {
+      "translations": {
+        "english": {
+          "name": "Alchemy",
+          "description": "Transmuted a ★4 Scroll at the Transmutation Hearth."
+        },
+        "japanese": {
+          "name": "錬金術",
+          "description": "錬成炉で★4巻物を錬成した"
+        },
+        "schinese": {
+          "name": "炼金术",
+          "description": "在炼成炉炼成了 ★4 卷轴"
+        },
+        "tchinese": {
+          "name": "煉金術",
+          "description": "在鍊成爐鍊成了★4卷軸"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_035": {
+      "translations": {
+        "english": {
+          "name": "Supersized",
+          "description": "Activated the large portion effect of a Battle Meal."
+        },
+        "japanese": {
+          "name": "大盛り",
+          "description": "戦メシの大盛り効果を発動させた"
+        },
+        "schinese": {
+          "name": "大碗",
+          "description": "发动了战斗餐点的大碗效果"
+        },
+        "tchinese": {
+          "name": "大碗",
+          "description": "發動了戰鬥餐點的大碗效果"
+        }
+      }
+    }
+  }
+}
