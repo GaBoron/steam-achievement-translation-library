@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_200900.json"`
-Source SHA-256: `"8c4e862aaa0803b27fc0dfa7e4c505d69c9f0345dc7edbcefa8c9df2e9f122a8"`
+Source SHA-256: `"a5387d339acbc3dfae93d0013eb05fe24c3a55a80a03ad8afacb070c3ca76e84"`
 Added: 76; Changed: 0; Removed: 0
 
 ## Added: `"alien"`
@@ -134,7 +134,7 @@ Added: 76; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Completed Boss Attack in Less Than 10:00"`
-- **schinese:** `"10分钟内通关 BOSS连战"`
+- **schinese:** `"通关 BOSS 连战 用时少于 10 分钟"`
 
 ## Added: `"bossrankb"`
 
@@ -146,7 +146,7 @@ Added: 76; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Completed Boss Attack in Less Than 12:00"`
-- **schinese:** `"12分钟内通关 BOSS连战"`
+- **schinese:** `"通关 BOSS 连战 用时少于 12 分钟"`
 
 ## Added: `"bossrankc"`
 
@@ -158,7 +158,7 @@ Added: 76; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Completed Boss Attack in Less Than 15:00"`
-- **schinese:** `"15分钟内通关 BOSS连战"`
+- **schinese:** `"通关 BOSS 连战 用时少于 15 分钟"`
 
 ## Added: `"bossranks"`
 
@@ -170,7 +170,7 @@ Added: 76; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Completed Boss Attack in Less Than 8:00"`
-- **schinese:** `"8分钟内通关 BOSS连战"`
+- **schinese:** `"通关 BOSS 连战 用时少于 8 分钟"`
 
 ## Added: `"bossrun"`
 
@@ -314,7 +314,7 @@ Added: 76; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Mask Mimiga Ending"`
-- **schinese:** `"达成 咪咪卡结局"`
+- **schinese:** `"达成 咪咪卡面具结局"`
 
 ## Added: `"endnorm"`
 
@@ -374,7 +374,7 @@ Added: 76; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Found and collected all Missile upgrades"`
-- **schinese:** `"找到并收集全部 导弹弹药"`
+- **schinese:** `"找到并收集全部 飞弹弹药"`
 
 ## Added: `"gclone"`
 
@@ -410,7 +410,7 @@ Added: 76; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Completed Blood Stained Sanctuary in Less Than 4:00"`
-- **schinese:** `"4分钟内通关 圣域"`
+- **schinese:** `"通关 圣域 用时少于 4 分钟"`
 
 ## Added: `"hellrankb"`
 
@@ -422,7 +422,7 @@ Added: 76; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Completed Blood Stained Sanctuary in Less Than 5:00"`
-- **schinese:** `"5分钟内通关 圣域"`
+- **schinese:** `"通关 圣域 用时少于 5 分钟"`
 
 ## Added: `"hellrankc"`
 
@@ -434,7 +434,7 @@ Added: 76; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Completed Blood Stained Sanctuary in Less Than 6:00"`
-- **schinese:** `"6分钟内通关 圣域"`
+- **schinese:** `"通关 圣域 用时少于 6 分钟"`
 
 ## Added: `"hellranks"`
 
@@ -446,7 +446,7 @@ Added: 76; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Completed Blood Stained Sanctuary in Less Than 3:00"`
-- **schinese:** `"3分钟内通关 圣域"`
+- **schinese:** `"通关 圣域 用时少于 3 分钟"`
 
 ## Added: `"hellrun"`
 
@@ -777,7 +777,7 @@ Added: 76; Changed: 0; Removed: 0
 ### Name
 
 - **english:** `"Super, thanks for asking!"`
-- **schinese:** `"进来超好，谢谢关心！"`
+- **schinese:** `"超级好，谢谢关心！"`
 
 ### Description
 
@@ -878,7 +878,7 @@ Added: 76; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Completed Wind Fortress in Less Than 4:00"`
-- **schinese:** `"4分钟内通关 风之要塞"`
+- **schinese:** `"通关 风之要塞 用时少于 4 分钟"`
 
 ## Added: `"windrankb"`
 
@@ -890,7 +890,7 @@ Added: 76; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Completed Wind Fortress in Less Than 6:00"`
-- **schinese:** `"6分钟内通关 风之要塞"`
+- **schinese:** `"通关 风之要塞 用时少于 6 分钟"`
 
 ## Added: `"windrankc"`
 
@@ -902,7 +902,7 @@ Added: 76; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Completed Wind Fortress in Less Than 7:00"`
-- **schinese:** `"7分钟内通关 风之要塞"`
+- **schinese:** `"通关 风之要塞 用时少于 7 分钟"`
 
 ## Added: `"windranks"`
 
@@ -914,4 +914,4 @@ Added: 76; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Completed Wind Fortress in Less Than 2:00"`
-- **schinese:** `"2分钟内通关 风之要塞"`
+- **schinese:** `"通关 风之要塞 用时少于 2 分钟"`
