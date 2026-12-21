@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_686720.json"`
-Source SHA-256: `"5cc977aa983fc810f513da56f3e00c304749d7fc7bfa9eb9c44aebe5e8534603"`
+Source SHA-256: `"d1a9325eb50d4c857979f7633fc3438775e040b7dfd2e4f8fd897f02552f3a3f"`
 Added: 0; Changed: 56; Removed: 0
 
 ## Changed: `"CLEAR_ALL_MEMBER"`
@@ -522,8 +522,7 @@ Added: 0; Changed: 56; Removed: 0
 
 - **english:** `"United We Stand"`
 - **japanese:** `"絆を力に"`
-- **schinese / before:** `"化羁绊为力量"`
-- **schinese / after:** `"使用力量缔结姻缘"`
+- **schinese:** `"化羁绊为力量"`
 
 ### Description
 
@@ -561,7 +560,7 @@ Added: 0; Changed: 56; Removed: 0
 - **english:** `"Successfully perform fifty interrupts."`
 - **japanese:** `"50回　インタラプト技が発動した"`
 - **schinese / before:** `"成功发动 50 次打断技。"`
-- **schinese / after:** `"发动了 50 次先制技能"`
+- **schinese / after:** `"成功发动 50 次先制技能（打断技）"`
 
 ## Changed: `"COUNTERED_50_TIMES"`
 
