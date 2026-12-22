@@ -1,0 +1,348 @@
+{
+  "version": 2,
+  "app_id": "587100",
+  "variant_id": "default",
+  "languages": [
+    "english",
+    "japanese",
+    "schinese"
+  ],
+  "achievements": {
+    "Bestiorator": {
+      "translations": {
+        "english": {
+          "name": "Bestiorator",
+          "description": "Unlock all bestiary entries for all non-boss, non-titano foes."
+        },
+        "japanese": {
+          "name": "魔獣博士",
+          "description": "ボス敵や巨獣以外の敵を全て魔獣図鑑に登録する。"
+        },
+        "schinese": {
+          "name": "魔兽博士",
+          "description": "将除 Boss 和巨兽外的所有敌人登记到魔兽图鉴中。"
+        }
+      }
+    },
+    "GetAllPikkard": {
+      "translations": {
+        "english": {
+          "name": "Pikkard-Upper",
+          "description": "Find all the missing pikkards."
+        },
+        "japanese": {
+          "name": "ピッカードの救世主",
+          "description": "迷子のピッカードを全て見つける。"
+        },
+        "schinese": {
+          "name": "比卡多的救世主",
+          "description": "找到所有走失的比卡多。"
+        }
+      }
+    },
+    "NoTiasShed": {
+      "translations": {
+        "english": {
+          "name": "No Tias Shed",
+          "description": "Escort Tia back to Altago City completely unscathed, and without using any healing items."
+        },
+        "japanese": {
+          "name": "エスコートの達人",
+          "description": "ティアが一度もダメージを受けていない状態でアルタゴ市まで送り届ける。回復アイテムの使用も不可。"
+        },
+        "schinese": {
+          "name": "护送达人",
+          "description": "护送缇娅返回阿尔塔戈市，途中不让她受到任何伤害，也不使用任何回复道具。"
+        }
+      }
+    },
+    "DieBreathless": {
+      "translations": {
+        "english": {
+          "name": "Breathless and Aghast",
+          "description": "Die by drowning."
+        },
+        "japanese": {
+          "name": "息継ぎは忘れずに",
+          "description": "溺れて死ぬ。"
+        },
+        "schinese": {
+          "name": "别忘了换气",
+          "description": "溺水身亡。"
+        }
+      }
+    },
+    "DieWalkingDisaster": {
+      "translations": {
+        "english": {
+          "name": "Walking Disaster",
+          "description": "Die by walking over thorns."
+        },
+        "japanese": {
+          "name": "人生は茨の道",
+          "description": "棘の上を歩いて死ぬ。"
+        },
+        "schinese": {
+          "name": "人生荆棘路",
+          "description": "在荆棘上行走时丧命。"
+        }
+      }
+    },
+    "GetAllSkill": {
+      "translations": {
+        "english": {
+          "name": "Stealer of Weapons' Souls",
+          "description": "Learn every skill."
+        },
+        "japanese": {
+          "name": "免許皆伝",
+          "description": "全てのスキルを習得。"
+        },
+        "schinese": {
+          "name": "免许皆传",
+          "description": "习得所有技能。"
+        }
+      }
+    },
+    "MaxSkillLv": {
+      "translations": {
+        "english": {
+          "name": "Stroker of Weapons' Souls",
+          "description": "Raise all of any one character's skills to max level."
+        },
+        "japanese": {
+          "name": "武の境地",
+          "description": "任意のキャラクターの全スキルをレベル10にする。"
+        },
+        "schinese": {
+          "name": "武道之境",
+          "description": "将任意 1 名角色的所有技能提升至 10 级。"
+        }
+      }
+    },
+    "BigSpender": {
+      "translations": {
+        "english": {
+          "name": "Big Spender",
+          "description": "Buy every item from the Zanzibar Firm."
+        },
+        "japanese": {
+          "name": "浪費家",
+          "description": "ザンジバル商会が売っている全アイテムを一つずつ購入する。"
+        },
+        "schinese": {
+          "name": "挥霍无度",
+          "description": "将赞基巴尔商会出售的所有商品各购买 1 件。"
+        }
+      }
+    },
+    "LiquefierofGhosts": {
+      "translations": {
+        "english": {
+          "name": "Liquefier of Ghosts",
+          "description": "Synthesize each Spirit Elixir at least once."
+        },
+        "japanese": {
+          "name": "霊薬博士",
+          "description": "霊薬を全種類作成する。"
+        },
+        "schinese": {
+          "name": "灵药博士",
+          "description": "合成全部种类的灵药（每种至少 1 次）。"
+        }
+      }
+    },
+    "AllKillTitanos": {
+      "translations": {
+        "english": {
+          "name": "Sinking of the Titanos",
+          "description": "Defeat all titanos."
+        },
+        "japanese": {
+          "name": "巨獣ハンター",
+          "description": "全ての巨獣を倒す。"
+        },
+        "schinese": {
+          "name": "巨兽猎人",
+          "description": "击败所有巨兽。"
+        }
+      }
+    },
+    "CodeGeis": {
+      "translations": {
+        "english": {
+          "name": "Code Geis",
+          "description": "Defeat Geis in one-on-one combat."
+        },
+        "japanese": {
+          "name": "不審者退治",
+          "description": "ガッシュに１対１の戦いで勝利する。"
+        },
+        "schinese": {
+          "name": "击退可疑人物",
+          "description": "在一对一战斗中击败盖修。"
+        }
+      }
+    },
+    "IWillSurvive": {
+      "translations": {
+        "english": {
+          "name": "I Will Survive",
+          "description": "Survive against a beast intended specifically to kill you."
+        },
+        "japanese": {
+          "name": "運命を切り開く力",
+          "description": "アドルの処刑用に差し向けられた魔獣と戦って勝利する。"
+        },
+        "schinese": {
+          "name": "开辟命运之力",
+          "description": "战胜专门派来处决亚特鲁的魔兽。"
+        }
+      }
+    },
+    "Buried": {
+      "translations": {
+        "english": {
+          "name": "Buried",
+          "description": "Conquer the Earth Dragon, Rada-Manj."
+        },
+        "japanese": {
+          "name": "大地を揺るがす者",
+          "description": "地竜 ラダ＝マンジュを撃破した。"
+        },
+        "schinese": {
+          "name": "震撼大地之人",
+          "description": "击败地龙「拉达·曼玖」。"
+        }
+      }
+    },
+    "Extinguished": {
+      "translations": {
+        "english": {
+          "name": "Extinguished",
+          "description": "Conquer the Flame Dragon, Angue-Barl."
+        },
+        "japanese": {
+          "name": "灼熱の炎を超えし者",
+          "description": "焔竜 アング＝バールを撃破した。"
+        },
+        "schinese": {
+          "name": "超越灼炎之人",
+          "description": "击败炎龙「安格·巴尔」。"
+        }
+      }
+    },
+    "Silenced": {
+      "translations": {
+        "english": {
+          "name": "Silenced",
+          "description": "Conquer the Wind Dragon, Mu-Anti."
+        },
+        "japanese": {
+          "name": "荒れ狂う風を纏いし者",
+          "description": "風竜 ム＝アンティを撃破した。"
+        },
+        "schinese": {
+          "name": "驾驭狂风之人",
+          "description": "击败风龙「穆·安缇」。"
+        }
+      }
+    },
+    "Desiccated": {
+      "translations": {
+        "english": {
+          "name": "Desiccated",
+          "description": "Conquer the Sea Dragon, O-Balon."
+        },
+        "japanese": {
+          "name": "猛き海を治めし者",
+          "description": "海竜 オ＝ベイロンを撃破した。"
+        },
+        "schinese": {
+          "name": "平定怒海之人",
+          "description": "击败海龙「奥·贝伦」。"
+        }
+      }
+    },
+    "Eclipsed": {
+      "translations": {
+        "english": {
+          "name": "Eclipsed",
+          "description": "Conquer the Moon Dragon, Ze-Kalion."
+        },
+        "japanese": {
+          "name": "五大竜の加護をその身に",
+          "description": "月竜 ゼ＝カリオスを撃破した。"
+        },
+        "schinese": {
+          "name": "身负五大龙加护",
+          "description": "击败月龙「泽·卡利欧斯」。"
+        }
+      }
+    },
+    "DragonBaller": {
+      "translations": {
+        "english": {
+          "name": "Dragon Baller",
+          "description": "Synthesize all Dragon Stone weapons."
+        },
+        "japanese": {
+          "name": "究極の武器",
+          "description": "全ての秘石武器を合成する。"
+        },
+        "schinese": {
+          "name": "究极武器",
+          "description": "合成所有秘石武器。"
+        }
+      }
+    },
+    "ClearAnyDifficult": {
+      "translations": {
+        "english": {
+          "name": "Dragon Warrior's Quest 'Nixed",
+          "description": "Complete the game on any difficulty."
+        },
+        "japanese": {
+          "name": "終わりなき冒険",
+          "description": "任意の難易度でゲームをクリアする。"
+        },
+        "schinese": {
+          "name": "永无止境的冒险",
+          "description": "在任意难度下通关游戏。"
+        }
+      }
+    },
+    "ClearNightmare": {
+      "translations": {
+        "english": {
+          "name": "Not Dragon Your Feet",
+          "description": "Complete the game on Nightmare difficulty."
+        },
+        "japanese": {
+          "name": "偉大なる冒険家",
+          "description": "難易度ナイトメアでゲームをクリア。"
+        },
+        "schinese": {
+          "name": "伟大的冒险家",
+          "description": "在噩梦难度下通关游戏。"
+        }
+      }
+    },
+    "UnlockAll": {
+      "translations": {
+        "english": {
+          "name": "Taking It All Ta-go",
+          "description": "Obtain all other achievements."
+        },
+        "japanese": {
+          "name": "アルタゴ通",
+          "description": "全ての実績をアンロックする。"
+        },
+        "schinese": {
+          "name": "阿尔塔戈通",
+          "description": "解锁所有其他成就。"
+        }
+      }
+    }
+  }
+}
