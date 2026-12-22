@@ -1,0 +1,892 @@
+{
+  "version": 2,
+  "app_id": "834530",
+  "variant_id": "default",
+  "languages": [
+    "english",
+    "japanese",
+    "schinese"
+  ],
+  "achievements": {
+    "00_KIWAMI": {
+      "translations": {
+        "english": {
+          "name": "KIWAMI",
+          "description": "Obtain all other achievements."
+        },
+        "japanese": {
+          "name": "極 -ＫＩＷＡＭＩ-",
+          "description": "すべての実績を取得した"
+        },
+        "schinese": {
+          "name": "极 -KIWAMI-",
+          "description": "已取得所有成就"
+        }
+      }
+    },
+    "01_Half_The_Battle": {
+      "translations": {
+        "english": {
+          "name": "Half the Battle",
+          "description": "Completed 50% of the Completion List."
+        },
+        "japanese": {
+          "name": "神室町の達人",
+          "description": "達成目録の達成率が５０%に達した"
+        },
+        "schinese": {
+          "name": "熟知神室町之人",
+          "description": "成就目录完成度达到50%"
+        }
+      }
+    },
+    "02_Perfectionist": {
+      "translations": {
+        "english": {
+          "name": "Perfectionist",
+          "description": "Completed 100% of the Completion List."
+        },
+        "japanese": {
+          "name": "神室町を極めし男",
+          "description": "達成目録の達成率が１００%になった"
+        },
+        "schinese": {
+          "name": "通晓神室町的男人",
+          "description": "成就目录完成度达到100%"
+        }
+      }
+    },
+    "03_Kiryu_Chan": {
+      "translations": {
+        "english": {
+          "name": "Kiryu-chan!",
+          "description": "Got chased by Majima."
+        },
+        "japanese": {
+          "name": "桐生ちゃーん！",
+          "description": "街で初めて真島に追いかけられた"
+        },
+        "schinese": {
+          "name": "桐生老弟——！",
+          "description": "第一次在街上被真岛追赶"
+        }
+      }
+    },
+    "04_Lets_Fight": {
+      "translations": {
+        "english": {
+          "name": "Let's Fight!",
+          "description": "Thug Majima forced his way into a fight."
+        },
+        "japanese": {
+          "name": "殴り合うでぇ！",
+          "description": "街のケンカで素手の真島が乱入してきた"
+        },
+        "schinese": {
+          "name": "来打一架！",
+          "description": "在街上干架时被空手的真岛闯入"
+        }
+      }
+    },
+    "05_Swing_For_The_Fences": {
+      "translations": {
+        "english": {
+          "name": "Swing For the Fences!",
+          "description": "Slugger Majima forced his way into a fight."
+        },
+        "japanese": {
+          "name": "ルスイングやでぇ！",
+          "description": "街のケンカでバットを持った真島が乱入してきた"
+        },
+        "schinese": {
+          "name": "看我全垒打！",
+          "description": "在街上干架时被带着球棒的真岛闯入"
+        }
+      }
+    },
+    "06_Break_It_Down": {
+      "translations": {
+        "english": {
+          "name": "Break it Down!",
+          "description": "Breaker Majima forced his way into a fight."
+        },
+        "japanese": {
+          "name": "踊ろやないかぁ！",
+          "description": "街のケンカで踊る真島が乱入してきた"
+        },
+        "schinese": {
+          "name": "一起来跳舞！",
+          "description": "在街上干架时被跳舞的真岛闯入"
+        }
+      }
+    },
+    "07_Are_Ya_Havin_Fun_Yet": {
+      "translations": {
+        "english": {
+          "name": "Are Ya Havin' Fun Yet?",
+          "description": "The Mad Dog of Shimano forced his way into a fight."
+        },
+        "japanese": {
+          "name": "楽しそうやないかぁ！？",
+          "description": "街のケンカでドスを持った真島が乱入してきた"
+        },
+        "schinese": {
+          "name": "看起来挺有意思？！",
+          "description": "在街上干架时被带着短刀的真岛闯入"
+        }
+      }
+    },
+    "08_Its_Not_Over_Yet": {
+      "translations": {
+        "english": {
+          "name": "It's Not Over Yet!",
+          "description": "Reached Rank B in Majima Everywhere."
+        },
+        "japanese": {
+          "name": "まだまだ行くでぇ！",
+          "description": "因縁ランクがＢに達した"
+        },
+        "schinese": {
+          "name": "还差得远呢！",
+          "description": "缘分等级已达到B"
+        }
+      }
+    },
+    "09_The_Dragon_Of_Dojima_Returns": {
+      "translations": {
+        "english": {
+          "name": "The Dragon of Dojima Returns!",
+          "description": "Upgraded all Majima Everywhere abilities."
+        },
+        "japanese": {
+          "name": "堂島の龍が復活やでぇ！",
+          "description": "どこでも真島での能力強化をすべて完了した"
+        },
+        "schinese": {
+          "name": "堂岛之龙复活了！",
+          "description": "利用无处不在的真岛可进行的能力强化已全部完成"
+        }
+      }
+    },
+    "10_Yui_The_Hostess": {
+      "translations": {
+        "english": {
+          "name": "Yui the Hostess",
+          "description": "Spent a steamy moment with Yui."
+        },
+        "japanese": {
+          "name": "キャバ嬢ゆいの場合",
+          "description": "キャバ嬢「ゆい」とアツいひと時を過ごした"
+        },
+        "schinese": {
+          "name": "与夜总会女孩结衣",
+          "description": "和夜总会女孩“结衣”度过了一段激情时光"
+        }
+      }
+    },
+    "11_Rina_The_Hostess": {
+      "translations": {
+        "english": {
+          "name": "Rina the Hostess",
+          "description": "Spent a steamy moment with Rina."
+        },
+        "japanese": {
+          "name": "キャバ嬢リナの場合",
+          "description": "キャバ嬢「リナ」とアツいひと時を過ごした"
+        },
+        "schinese": {
+          "name": "与夜总会女孩丽娜",
+          "description": "和夜总会女孩“丽娜”度过了一段激情时光"
+        }
+      }
+    },
+    "12_Tell_Me_A_Story": {
+      "translations": {
+        "english": {
+          "name": "Tell Me a Story",
+          "description": "Completed 10 substories."
+        },
+        "japanese": {
+          "name": "サブストーリー１０",
+          "description": "１０個のサブストーリーを「済」にした"
+        },
+        "schinese": {
+          "name": "支线剧情10",
+          "description": "完成了10个支线剧情"
+        }
+      }
+    },
+    "13_Hero_Of_The_Story": {
+      "translations": {
+        "english": {
+          "name": "Hero of the Story",
+          "description": "Completed 30 substories."
+        },
+        "japanese": {
+          "name": "サブストーリー３０",
+          "description": "３０個のサブストーリーを「済」にした"
+        },
+        "schinese": {
+          "name": "支线剧情30",
+          "description": "完成了30个支线剧情"
+        }
+      }
+    },
+    "14_Story_Of_My_Life": {
+      "translations": {
+        "english": {
+          "name": "Story of My Life",
+          "description": "Completed all substories."
+        },
+        "japanese": {
+          "name": "サブストーリー完全制覇",
+          "description": "全てのサブストーリーを「済」にした"
+        },
+        "schinese": {
+          "name": "支线剧情全收集",
+          "description": "完成了全部支线剧情"
+        }
+      }
+    },
+    "15_Komaki_Style_Master": {
+      "translations": {
+        "english": {
+          "name": "Komaki Style Master",
+          "description": "Completed all training for Komaki Style."
+        },
+        "japanese": {
+          "name": "古牧流免許皆伝！",
+          "description": "古牧流の修業を全て終わらせた"
+        },
+        "schinese": {
+          "name": "古牧流大师！",
+          "description": "完成了古牧流的所有修炼内容"
+        }
+      }
+    },
+    "16_Take_Back_Those_Ten_Years": {
+      "translations": {
+        "english": {
+          "name": "Take Back Those Ten Years!",
+          "description": "Obtained at least 10 Soul, Technique, and Body abilities."
+        },
+        "japanese": {
+          "name": "１０年を取り戻せ！",
+          "description": "心・技・体から１０個以上の能力を獲得したことを能力強化画面で確認した"
+        },
+        "schinese": {
+          "name": "找回失去的十年！",
+          "description": "在能力强化页面确认到已从心·技·体中获得至少10项能力"
+        }
+      }
+    },
+    "17_Master_Of_Body_And_Soul": {
+      "translations": {
+        "english": {
+          "name": "Master of Body and Soul",
+          "description": "Obtained all Soul, Technique, and Body abilities."
+        },
+        "japanese": {
+          "name": "心・技・体を極めし男",
+          "description": "心・技・体ですべての能力を獲得したことを能力強化画面で確認した"
+        },
+        "schinese": {
+          "name": "将心·技·体融会贯通的男人",
+          "description": "在强化能力页面确认到已获得心·技·体中所有的能力"
+        }
+      }
+    },
+    "18_The_Strongest_Fighter": {
+      "translations": {
+        "english": {
+          "name": "The Strongest Fighter",
+          "description": "Won all tournaments in the underground coliseum."
+        },
+        "japanese": {
+          "name": "喧嘩最強を極めし男",
+          "description": "地下闘技場の全ての大会で優勝した"
+        },
+        "schinese": {
+          "name": "论打架无人能敌的男人",
+          "description": "在地下竞技场的所有大赛中夺冠"
+        }
+      }
+    },
+    "19_Can_I_Call_You": {
+      "translations": {
+        "english": {
+          "name": "Can I Call You?",
+          "description": "Successfully asked a hostess out on a date."
+        },
+        "japanese": {
+          "name": "レッツアフター！",
+          "description": "アフターに誘って初めて成功した"
+        },
+        "schinese": {
+          "name": "一起出去玩吧！",
+          "description": "首次成功邀请夜总会女孩下班后约会"
+        }
+      }
+    },
+    "20_Sexy_Ron": {
+      "translations": {
+        "english": {
+          "name": "Sexy Ron",
+          "description": "Enjoyed mahjong with a hostess."
+        },
+        "japanese": {
+          "name": "セクシーにポン",
+          "description": "キャバ嬢と麻雀を楽しんだ\t"
+        },
+        "schinese": {
+          "name": "性感地碰",
+          "description": "和夜总会女孩打麻将"
+        }
+      }
+    },
+    "21_The_Dragon_Of_Pocket_Circuit_Reborn": {
+      "translations": {
+        "english": {
+          "name": "The Dragon of Pocket Circuit Reborn!",
+          "description": "Won all Pocket Circuit races."
+        },
+        "japanese": {
+          "name": "サーキットの龍、再誕！",
+          "description": "ポケットサーキットのすべての大会で優勝した\t"
+        },
+        "schinese": {
+          "name": "四驱车之龙再临！",
+          "description": "在四驱车的所有大赛中获得冠军"
+        }
+      }
+    },
+    "22_Throne_Of_The_MesuKing": {
+      "translations": {
+        "english": {
+          "name": "Throne of the MesuKing!",
+          "description": "Won against all rivals in MesuKing."
+        },
+        "japanese": {
+          "name": "昆虫大王、誕生！",
+          "description": "メスキングですべてのライバルに勝利した\t"
+        },
+        "schinese": {
+          "name": "昆虫大王诞生！",
+          "description": "在母虫王者中战胜了所有对手"
+        }
+      }
+    },
+    "23_What_A_Player": {
+      "translations": {
+        "english": {
+          "name": "What a Player",
+          "description": "Played all minigames."
+        },
+        "japanese": {
+          "name": "遊びを極めし男",
+          "description": "全てのミニゲームをプレイした\t"
+        },
+        "schinese": {
+          "name": "玩遍一切的男人",
+          "description": "游玩了所有小游戏"
+        }
+      }
+    },
+    "24_Hand_In_Hand": {
+      "translations": {
+        "english": {
+          "name": "Hand In Hand",
+          "description": "Walked 1km during Premium Adventure while holding Haruka's hand."
+        },
+        "japanese": {
+          "name": "遥に優しく",
+          "description": "プレミアム・アドベンチャーで遥と手をつないだ状態で１ｋｍ歩いた\t"
+        },
+        "schinese": {
+          "name": "对遥温柔一些",
+          "description": "在完整探索模式中牵着遥的手走了1km的路程"
+        }
+      }
+    },
+    "25_When_You_Dont_Pay_Your_Debts": {
+      "translations": {
+        "english": {
+          "name": "When You Don't Pay Your Debts...",
+          "description": "Collected the money owed."
+        },
+        "japanese": {
+          "name": "取り立て成功！",
+          "description": "借金の取り立てに成功した\t"
+        },
+        "schinese": {
+          "name": "讨债成功！",
+          "description": "成功讨回了欠下的债务"
+        }
+      }
+    },
+    "26_Things_Will_Never_Be_The_same": {
+      "translations": {
+        "english": {
+          "name": "Things Will Never Be the Same",
+          "description": "Completed chapter 1."
+        },
+        "japanese": {
+          "name": "第一章クリア",
+          "description": "第一章をクリアした\t"
+        },
+        "schinese": {
+          "name": "第一章完成",
+          "description": "完成了主线剧情第一章"
+        }
+      }
+    },
+    "27_Turmoil_In_The_Tojo_Clan": {
+      "translations": {
+        "english": {
+          "name": "Turmoil In the Tojo Clan",
+          "description": "Completed chapter 2."
+        },
+        "japanese": {
+          "name": "第二章クリア",
+          "description": "第二章をクリアした\t"
+        },
+        "schinese": {
+          "name": "第二章完成",
+          "description": "完成了主线剧情第二章"
+        }
+      }
+    },
+    "28_Funeral_For_The_Old_Ways": {
+      "translations": {
+        "english": {
+          "name": "Funeral For the Old Ways",
+          "description": "Completed chapter 3."
+        },
+        "japanese": {
+          "name": "第三章クリア",
+          "description": "第三章をクリアした\t"
+        },
+        "schinese": {
+          "name": "第三章完成",
+          "description": "完成了主线剧情第三章"
+        }
+      }
+    },
+    "29_Mother_And_Child": {
+      "translations": {
+        "english": {
+          "name": "Mother and Child",
+          "description": "Completed chapter 4."
+        },
+        "japanese": {
+          "name": "第四章クリア",
+          "description": "第四章をクリアした\t"
+        },
+        "schinese": {
+          "name": "第四章完成",
+          "description": "完成了主线剧情第四章"
+        }
+      }
+    },
+    "30_The_Price_Of_Life": {
+      "translations": {
+        "english": {
+          "name": "The Price of Life",
+          "description": "Completed chapter 5."
+        },
+        "japanese": {
+          "name": "第五章クリア",
+          "description": "第五章をクリアした\t"
+        },
+        "schinese": {
+          "name": "第五章完成",
+          "description": "完成了主线剧情第五章"
+        }
+      }
+    },
+    "31_Sins_Of_The_Father": {
+      "translations": {
+        "english": {
+          "name": "Sins of the Father",
+          "description": "Completed chapter 6."
+        },
+        "japanese": {
+          "name": "第六章クリア",
+          "description": "第六章をクリアした\t"
+        },
+        "schinese": {
+          "name": "第六章完成",
+          "description": "完成了主线剧情第六章"
+        }
+      }
+    },
+    "32_The_Dragon_And_The_Koi": {
+      "translations": {
+        "english": {
+          "name": "The Dragon and the Koi",
+          "description": "Completed chapter 7."
+        },
+        "japanese": {
+          "name": "第七章クリア",
+          "description": "第七章をクリアした\t"
+        },
+        "schinese": {
+          "name": "第七章完成",
+          "description": "完成了主线剧情第七章"
+        }
+      }
+    },
+    "33_Puppet_Masters": {
+      "translations": {
+        "english": {
+          "name": "Puppet Masters",
+          "description": "Completed chapter 8."
+        },
+        "japanese": {
+          "name": "第八章クリア",
+          "description": "第八章をクリアした\t"
+        },
+        "schinese": {
+          "name": "第八章完成",
+          "description": "完成了主线剧情第八章"
+        }
+      }
+    },
+    "34_A_Mans_Conviction": {
+      "translations": {
+        "english": {
+          "name": "A Man's Conviction",
+          "description": "Completed chapter 9."
+        },
+        "japanese": {
+          "name": "第九章クリア",
+          "description": "第九章をクリアした\t"
+        },
+        "schinese": {
+          "name": "第九章完成",
+          "description": "完成了主线剧情第九章"
+        }
+      }
+    },
+    "35_The_Dragon_Roars": {
+      "translations": {
+        "english": {
+          "name": "The Dragon Roars",
+          "description": "Completed chapter 10."
+        },
+        "japanese": {
+          "name": "第十章クリア",
+          "description": "第十章をクリアした\t"
+        },
+        "schinese": {
+          "name": "第十章完成",
+          "description": "完成了主线剧情第十章"
+        }
+      }
+    },
+    "36_Ashes_To_Ashes": {
+      "translations": {
+        "english": {
+          "name": "Ashes to Ashes",
+          "description": "Completed chapter 11."
+        },
+        "japanese": {
+          "name": "第十一章クリア",
+          "description": "第十一章をクリアした\t"
+        },
+        "schinese": {
+          "name": "第十一章完成",
+          "description": "完成了主线剧情第十一章"
+        }
+      }
+    },
+    "37_Legends_Never_Die": {
+      "translations": {
+        "english": {
+          "name": "Legends Never Die",
+          "description": "Completed chapter 12."
+        },
+        "japanese": {
+          "name": "第十二章クリア",
+          "description": "第十二章をクリアした\t"
+        },
+        "schinese": {
+          "name": "第十二章完成",
+          "description": "完成了主线剧情第十二章"
+        }
+      }
+    },
+    "38_Thank_You": {
+      "translations": {
+        "english": {
+          "name": "Thank You!",
+          "description": "Completed the final chapter."
+        },
+        "japanese": {
+          "name": "感謝-スタッフ一同-",
+          "description": "最終章をクリアした\t"
+        },
+        "schinese": {
+          "name": "来自全体制作人员的谢意",
+          "description": "完成了主线剧情最终章"
+        }
+      }
+    },
+    "39_Dragon_Of_Legend": {
+      "translations": {
+        "english": {
+          "name": "Dragon of Legend",
+          "description": "Completed the game in Legend Mode."
+        },
+        "japanese": {
+          "name": "喧嘩の達人",
+          "description": "ゲーム本編を難易度ＥＸ-ＨＡＲＤでクリアした\t"
+        },
+        "schinese": {
+          "name": "打架高手",
+          "description": "以 EX-HARD 难度通关游戏正篇"
+        }
+      }
+    },
+    "39_Majima_From_Above": {
+      "translations": {
+        "english": {
+          "name": "Majima From Above",
+          "description": "Assaulted by Majima from above."
+        },
+        "japanese": {
+          "name": "上からやでぇ！",
+          "description": "上空から真島に急襲された\t"
+        },
+        "schinese": {
+          "name": "我在上面！",
+          "description": "被从天而降的真岛偷袭"
+        }
+      }
+    },
+    "40_Majima_From_Below": {
+      "translations": {
+        "english": {
+          "name": "Majima From Below",
+          "description": "Assaulted by Majima from a manhole."
+        },
+        "japanese": {
+          "name": "下からやでぇ！",
+          "description": "マンホールから真島に急襲された\t"
+        },
+        "schinese": {
+          "name": "我在下面！",
+          "description": "被从井盖里冒出来的真岛偷袭"
+        }
+      }
+    },
+    "41_Goromi_The_Hostess": {
+      "translations": {
+        "english": {
+          "name": "Goromi the Hostess",
+          "description": "Met the mysterious lady, Goromi."
+        },
+        "japanese": {
+          "name": "ゴロ美でぇ～す！",
+          "description": "幻の女「ゴロ美」と出会った\t"
+        },
+        "schinese": {
+          "name": "我是吾朗美～！",
+          "description": "遇到了神秘女子“吾朗美”"
+        }
+      }
+    },
+    "42_Majima_On_The_Beat": {
+      "translations": {
+        "english": {
+          "name": "Majima On the Beat",
+          "description": "Met Officer Majima."
+        },
+        "japanese": {
+          "name": "止まりなさーい！",
+          "description": "警官姿の真島と出会った\t"
+        },
+        "schinese": {
+          "name": "给我站住——！",
+          "description": "遇到了身穿警服的真岛"
+        }
+      }
+    },
+    "43_Majima_Of_The_End": {
+      "translations": {
+        "english": {
+          "name": "Majima of the End",
+          "description": "Met Zombie Majima."
+        },
+        "japanese": {
+          "name": "噛ませてぇな！",
+          "description": "ゾンビ姿の真島と出会った\t"
+        },
+        "schinese": {
+          "name": "让我咬一口！",
+          "description": "遇到了僵尸真岛"
+        }
+      }
+    },
+    "44_Youll_Only_Get_Burned": {
+      "translations": {
+        "english": {
+          "name": "You'll Only Get Burned",
+          "description": "Completed \"The Price of an F-Cup.\""
+        },
+        "japanese": {
+          "name": "アァ～ん危険な感じぃ",
+          "description": "「F-cupの値段」を「済」にした\t"
+        },
+        "schinese": {
+          "name": "啊～感觉好危险",
+          "description": "完成了“F罩杯的价格”"
+        }
+      }
+    },
+    "45_Thats_A_Man": {
+      "translations": {
+        "english": {
+          "name": "That's a Man!",
+          "description": "Completed \"My Baby's a Showgirl.\""
+        },
+        "japanese": {
+          "name": "あいつ、男だ！",
+          "description": "「恋人はショーガール」を「済」にした\t"
+        },
+        "schinese": {
+          "name": "那家伙是男的！",
+          "description": "完成了“女友是艳舞女郎”"
+        }
+      }
+    },
+    "46_Sonic_Right_Hook": {
+      "translations": {
+        "english": {
+          "name": "Sonic Right Hook",
+          "description": "Completed \"Bet On A Champ.\""
+        },
+        "japanese": {
+          "name": "賭け試合じゃなくなったぜ",
+          "description": "「ボクシング賭博」を「済」にした\t"
+        },
+        "schinese": {
+          "name": "这样就和赌博没关系了",
+          "description": "完成了“拳击赌博”"
+        }
+      }
+    },
+    "47_An_Answer_Owed": {
+      "translations": {
+        "english": {
+          "name": "An Answer Owed",
+          "description": "Completed \"Wife of a Yakuza.\""
+        },
+        "japanese": {
+          "name": "一体、誰が殺ったんだい！？",
+          "description": "「極道の妻」を「済」にした\t"
+        },
+        "schinese": {
+          "name": "到底是谁杀的？！",
+          "description": "完成了“黑道之妻”"
+        }
+      }
+    },
+    "48_Kidney_Stones": {
+      "translations": {
+        "english": {
+          "name": "Kidney Stones",
+          "description": "Completed \"A Doctor's Duty.\""
+        },
+        "japanese": {
+          "name": "ケッセキ？",
+          "description": "「医者の本分」を「済」にした\t"
+        },
+        "schinese": {
+          "name": "结石？",
+          "description": "完成了“医生的本分”"
+        }
+      }
+    },
+    "49_A_Bad_Business": {
+      "translations": {
+        "english": {
+          "name": "A Bad Business",
+          "description": "Completed \"The Fake Mizuki's Truth.\""
+        },
+        "japanese": {
+          "name": "こんな商売やめとけ",
+          "description": "「偽美月の真相」を「済」にした\t"
+        },
+        "schinese": {
+          "name": "别再做这种生意了",
+          "description": "完成了“假美月的真相”"
+        }
+      }
+    },
+    "50_Shes_Worth_It": {
+      "translations": {
+        "english": {
+          "name": "She's Worth It?",
+          "description": "Completed \"Man On a Ledge.\""
+        },
+        "japanese": {
+          "name": "秋元く～ん！",
+          "description": "「死にたがる男」を「済」にした\t"
+        },
+        "schinese": {
+          "name": "秋元～！",
+          "description": "完成了“寻死的男人”"
+        }
+      }
+    },
+    "51_Amon_Defeated": {
+      "translations": {
+        "english": {
+          "name": "Amon Defeated",
+          "description": "Defeated Amon."
+        },
+        "japanese": {
+          "name": "亜門撃破",
+          "description": "亜門を撃破した\t"
+        },
+        "schinese": {
+          "name": "击败亚门",
+          "description": "成功击败了亚门"
+        }
+      }
+    },
+    "52_Death_By_Climax": {
+      "translations": {
+        "english": {
+          "name": "Death By Climax",
+          "description": "Completed all of the Climax Battles."
+        },
+        "japanese": {
+          "name": "極限を極めし男",
+          "description": "究極闘技を全てクリアした\t"
+        },
+        "schinese": {
+          "name": "问鼎极限的男人",
+          "description": "通关所有究极竞技"
+        }
+      }
+    },
+    "53_Mister_Master": {
+      "translations": {
+        "english": {
+          "name": "Mister Master",
+          "description": "Obtained EX Rank on Haruka's Requests."
+        },
+        "japanese": {
+          "name": "おじさんを極めし者",
+          "description": "遥のおねだりEXランク獲得\t"
+        },
+        "schinese": {
+          "name": "最棒的大叔",
+          "description": "实现遥的愿望，信任度到达EX级"
+        }
+      }
+    }
+  }
+}
