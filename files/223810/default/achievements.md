@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_223810.json"`
-Source SHA-256: `"0b9d06ba8daaf35922ccecf82e274f604613851e0ae482a0a5555e0bd9410c53"`
+Source SHA-256: `"accdcdd785c91178f8bfe0ade84c4500d942bd16d6af15a0b127bb5b62e895d4"`
 Added: 17; Changed: 0; Removed: 0
 
 ## Added: `"Hello, My Name Is Adol"`
@@ -98,7 +98,7 @@ Added: 17; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Drive a hard bargain with Pim."`
-- **schinese:** `"买卖物品时，分别让皮姆降低售价和提高收购价。"`
+- **schinese:** `"成功与皮姆讨价还价。"`
 
 ## Added: `"Some Kind of Sorcerer"`
 
