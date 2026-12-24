@@ -15,7 +15,7 @@ Search the [library website](https://gaboron.github.io/steam-achievement-transla
 | Your translation is complete and the App ID is already indexed | [Update an accepted translation](https://github.com/GaBoron/steam-achievement-translation-library/issues/new?template=translation_update_en.yml) |
 | A translation may be outdated or ineffective, but you have no replacement | [Report a file issue](https://github.com/GaBoron/steam-achievement-translation-library/issues/new?template=outdated_report_en.yml) |
 
-Petitions need an App ID, game name, and target Steam language codes; an original schema ZIP is optional. When public data is available, automation provides a JSON draft with blank target fields. Failed acquisition keeps the petition open awaiting a source. See [draft downloads and local generation](translation-json.md#generate-a-candidate). A petition is not a completed translation and is not published directly.
+Petitions need an App ID, game name, and target Steam language codes; an original schema ZIP is optional. When public data is available, automation provides a JSON draft with blank target fields. Failed acquisition keeps the petition open awaiting a source. See [draft downloads and local generation (Chinese)](translation-json.md#生成可翻译草稿). A petition is not a completed translation and is not published directly.
 
 ## 2. Prepare A Translation
 
@@ -24,7 +24,7 @@ These tools can produce files in the expected submission format:
 - [Steam Achievement Translation Manager](https://github.com/GaBoron/SATLI): a visual local editor that exports standard BIN files and submission ZIP files.
 - [Steam Achievement Localizer Skill](https://github.com/GaBoron/steam-achievement-localizer-skill): researches, translates, and validates files; completed files are written to the project's `final/` directory.
 
-Upload [standalone format 2 JSON](translation-json.md#english) directly, or a ZIP containing BIN or JSON. See that guide for format distinctions, conversion of format 1 text for independent submission, and text limits.
+Upload [standalone format 2 JSON (Chinese)](translation-json.md#文件结构) directly, or a ZIP containing BIN or JSON. See that guide for format distinctions, conversion of format 1 text for independent submission, and text limits.
 
 Other editors are also supported, but every submission must meet these requirements:
 
@@ -110,4 +110,4 @@ UserGameStatsSchema_123456.zip
 
 An update submission or `/update doc` can upgrade a JSON-only variant with a real BIN while retaining its variant ID, contributors, and first submission time. The BIN must preserve accepted text in every declared language; automation then generates format 1 JSON. An existing BIN variant cannot be replaced by standalone JSON; add another variant to keep both. Submissions identical to accepted files are rejected.
 
-For repository scripts, workflows, and publication maintenance, see [development and maintenance](development.md#english). For client consumption, see [data integration](integration.md#english).
+For repository scripts, workflows, and publication maintenance, see [development and maintenance (Chinese)](development.md). For client consumption, see [data integration (Chinese)](integration.md).

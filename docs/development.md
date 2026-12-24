@@ -1,6 +1,6 @@
 # 开发与维护
 
-[返回首页](../README.md) · [English](#english)
+[返回首页](../README.md)
 
 本指南面向修改脚本、前端和投稿自动化的开发者与维护者。分享译本使用 [贡献指南](CONTRIBUTING.md)；客户端读取数据使用 [接入指南](integration.md)；网站预览与部署见 [网站维护](website.md)。
 
@@ -73,61 +73,3 @@ python workflow-scripts/check_repository.py
 - **网站构建失败：** 按 [网站维护](website.md) 的本地构建方式复现，检查 Catalog、文件校验与资源路径；不要直接修改生成的网站目录来修复源数据。
 
 GitHub 事件处理脚本会修改 issue、PR 或仓库，不应当作普通本地检查直接运行。工作流触发条件与权限以 [.github/workflows/](../.github/workflows/) 为准。
-
-## English
-
-This guide is for developers and maintainers changing scripts, the frontend, or submission automation. Use [Contributing](CONTRIBUTING_EN.md) to share translations, [integration](integration.md#english) to consume data, and [website maintenance](website.md#english) for previews and deployment.
-
-### Environment and validation
-
-CI uses Python 3.13 and Node.js 24. Data checks and static builds use the Python standard library, without npm dependencies. Local maintenance that recycles obsolete repository files needs `pywin32` on Windows or working `gio trash` on Linux. If recycling fails, retain the file and use the exact path in the error to resolve it.
-
-Run the compile and repository-check commands above from the repository root. They check the catalog, actual BIN/JSON files, language and achievement metadata, derived JSON, and statistics. The default check can warn about incomplete languages in existing BINs; new submissions and changed games receive strict coverage checks. Do not loosen validation to bypass errors.
-
-CI also checks every JavaScript module's syntax and builds the whole website for non-translation PRs. Translation PRs instead validate an in-memory catalog overlaid with pending metadata, without changing the shared catalog early. Changes to authorization, `/update`, or `/force-refresh` need checks of the affected event path. Compilation and file validation do not establish real GitHub-event or Steam-display behavior.
-
-### Code and data responsibilities
-
-The code map above identifies the owning modules:
-
-- `catalog_v2.py` owns public catalog validation, paths, and serialization.
-- `steam_schema.py`, `standalone_translation.py`, and `translation_json.py` own lossless BIN handling, independent format 2 validation, and format 1 generation from real BINs.
-- Submission input, validation, and package modules read forms and attachments and validate and store variants. `library_submission_bot.py` and `translation_pr_maintenance.py` dispatch issue and PR events to their handlers.
-- `pr_submission_data.py`, `catalog_refresh.py`, and `catalog_finalization.py` own pending proposals, generated data, and post-merge publication. Repository and translation-PR validation have separate boundaries.
-- `web/` and `website_build.py` own the interface and static packaging; see [website maintenance](website.md#english).
-
-`index-v2.json` is the only public catalog. Published files live under `files/<app_id>/<variant_id>/`: a BIN with derived format 1 JSON, or standalone format 2 JSON. Clients read only published variants listed in the catalog.
-
-Preserve these constraints when changing the relevant processing:
-
-- BIN parsing and serialization require byte-identical roundtrips, preserving node order, repeated keys, numeric bytes, and non-target content.
-- Check names and descriptions independently for each achievement: a field is populated in every detected language or empty in all of them.
-- Derive App IDs, store links, languages, counts, and artifact metadata from reliable file/package data. Format 1 JSON is derived from BIN; format 2 JSON is itself source data.
-- Keep variant IDs and public paths stable. Do not restore V1 `index.json`, game-root BIN copies, or per-game `manifest.json`.
-- Keep Chinese and English public documentation semantically aligned and retain [licenses and third-party notices](../LICENSE.md).
-
-### From submission to public catalog
-
-1. Issue templates collect submissions, updates, petitions, and reports. **Translation library automation** handles issues, comment commands, PR review, and post-merge publication. It uses the built-in `github-actions[bot]` identity to create and maintain PRs.
-2. A validated submission creates a review PR limited to `files/<app_id>/`. Generated `submission.json` holds the game's pending catalog proposal, and per-variant `achievements.md` files support review. **Repository checks** provides early feedback when the submission branch is created or updated. A maintainer's approval triggers the same workflow to report the required `validate` check on the PR for the approved commit. Contributors can submit without using Actions directly.
-3. PR checks overlay proposals in memory and compare them with the actual files. Pending files can differ from the published catalog; changing the shared index early is not a way to fix this.
-4. Automation merges the PR after maintainer approval and required checks pass, then starts publication on `main`. Publication consumes all pending proposals on current `main`, refreshes the catalog, derived JSON, and statistics, and removes published temporary review metadata. The job pushes the catalog commit using a deploy key. That push triggers Pages deployment.
-
-Different games can be reviewed independently. Push races regenerate shared data from current `main`; do not replay old PR bodies over published entries. Real conflicts within one game need maintainer resolution; `/force-refresh` does not guarantee a resolution.
-
-Submission content commits credit the source issue author, and content commits created by `/update` credit the account that ran the command. Automated merge commits add `Co-authored-by` trailers for the source issue author and the people who authored content commits in that PR, using GitHub `noreply` addresses. Automation authors main-branch sync and catalog publication commits.
-
-Preserve submission ownership, user authorization, and open-state checks on `/update` and `/force-refresh`. PR refresh merges main while preserving history. App ID corrections apply only to new, unpublished games and also update standalone JSON IDs. See [Contributing](CONTRIBUTING_EN.md#format-restrictions-on-updates) for text-preservation requirements when upgrading JSON-only variants to BIN.
-
-### Maintenance and diagnosis
-
-In repository settings, add a deploy key with write access and store its private key as the `CATALOG_DEPLOY_KEY` secret in the `catalog-publication` environment. Restrict the environment to the `main` branch. In the **Require PR and checks** ruleset, give **Deploy keys** the **Always allow** bypass. The exception covers every write-enabled deploy key in the repository, so keep only the write-enabled key used for catalog publication. **Protect main** enforces deletion and non-fast-forward restrictions.
-
-After changing source data, use `catalog_refresh.py` and then `check_repository.py` as shown above when generated data needs updating. Refresh writes the catalog, JSON, and statistics; inspect the complete diff. Do not hand-edit BIN-derived format 1 JSON or the statistics SVG. Documentation-only changes do not need regeneration.
-
-- **Submission check fails.** Follow the issue or PR error to the attachment, form, or validation module. If the required `validate` is missing after approval, check **Repository checks** for that review and verify that the approval applies to the current commit. For contributor corrections, see [Contributing](CONTRIBUTING_EN.md).
-- **Merged translation is missing from the site.** Check the `finalize-merged-pr` job in **Translation library automation**, then check deployment in **Translation library website**. If an older approval run missed the publication request, **Catalog publication recovery** verifies the merged PR and commit before requesting publication on `main`.
-- **Publication did not complete.** A maintainer can run **Translation library automation** on `main` with the merged translation `pr_number` or submission `head_branch`. This publishes pending data and completes the PR notification and locking.
-- **Website build fails:** Reproduce with the [local build](website.md#english), checking catalog data, artifact validation, and resource paths. Editing generated output does not repair source data.
-
-GitHub event handlers modify issues, PRs, or the repository; do not run them as ordinary local checks. [.github/workflows/](../.github/workflows/) is authoritative for event triggers and permissions.

@@ -36,12 +36,12 @@ For a standalone visual editor, see [PanVena/SteamAchievementLocalizer](https://
 
 ## Integration And Development
 
-The public interface consists of `index-v2.json` and the BIN/JSON files it references, available anonymously.
+The public interface consists of `index-v2.json` and the BIN/JSON files it references, available anonymously. The technical documentation below is available in Simplified Chinese.
 
-- [Data integration](docs/integration.md#english): catalog fields, pinned snapshots, download validation, and a client example.
-- [Translation JSON format](docs/translation-json.md#english): format contracts, standalone submissions, and draft generation.
-- [Development and maintenance](docs/development.md#english): code responsibilities, submission automation, and validation entry points.
-- [Website maintenance](docs/website.md#english): local previews, frontend modules, and Pages deployment.
+- [Data integration](docs/integration.md): catalog fields, pinned snapshots, download validation, and a client example.
+- [Translation JSON format](docs/translation-json.md): format contracts, standalone submissions, and draft generation.
+- [Development and maintenance](docs/development.md): code responsibilities, submission automation, and validation entry points.
+- [Website maintenance](docs/website.md): local previews, frontend modules, and Pages deployment.
 
 ## Library Statistics
 

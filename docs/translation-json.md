@@ -1,6 +1,6 @@
 # 翻译 JSON 格式
 
-[返回首页](../README.md) · [English](#english)
+[返回首页](../README.md)
 
 本格式提供按成就 API name 索引的多语言显示文本。格式 1 由真实 BIN 派生，格式 2 可以独立投稿；二者共用文本结构。Catalog、下载路径与文件校验见 [数据接入指南](integration.md)，投稿入口见 [贡献指南](CONTRIBUTING.md)。
 
@@ -73,52 +73,3 @@ python workflow-scripts/steam_public_achievements.py 440 --targets schinese --ou
 候选文件采用同一格式 2 结构：获取到的原文保留一次，目标语言留空。填写并审核译文后按 [贡献指南](CONTRIBUTING.md) 上传；空白目标字段会被语言覆盖检查拒绝，不会自动把原文复制成译文。命令输出会记录来源页面、原文语言和获取时间，请随投稿保留来源说明。
 
 无附件请愿采用相同获取流程，通过 `petition-json` 工作流附件提供候选文件，保留 30 天，下载需要登录 GitHub。请愿回复记录来源；获取失败时保留请愿并说明待补充来源。附件过期后可用本地命令重新尝试获取，结果取决于届时公开页面的可用数据。
-
-## English
-
-[Home](../README_EN.md)
-
-This format supplies multilingual display text keyed by achievement API name. Format 1 is generated from a real BIN; format 2 can be submitted independently. Both share the text structure above. See [integration](integration.md#english) for catalog, paths, and download checks, and [Contributing](CONTRIBUTING_EN.md) for submission routes. The example is illustrative, not real game data.
-
-### File structure
-
-Both formats contain `version`, `app_id`, `variant_id`, `languages`, and `achievements`:
-
-- `version` is JSON format `1` or `2`, independent of the catalog version.
-- `app_id` is a numeric string matching the filename and catalog. `variant_id` is the catalog variant ID, normally `default`, matching `[a-z0-9][a-z0-9-]{0,63}`.
-- `languages` is a sorted, unique list of Steam language codes; format 2 supports 1–64 languages.
-- Each unique achievement API name maps to an object containing only `translations`. Its keys cover exactly the declared languages, each with string `name` and `description` fields.
-- Format 1 additionally contains `source_sha256`, identifying the source BIN rather than the JSON's own hash.
-
-Format 2 contains exactly the five shared top-level fields. It has no `source_sha256`, duplicate source snapshot, target-language list, or draft status. Retain originals once as ordinary translation languages; put sources, terminology, and test information in submission notes.
-
-Published files use UTF-8, LF, and a final newline, named `UserGameStatsSchema_<app_id>.json` under `files/<app_id>/<variant_id>/`. Format 1 is generated alongside BIN and must not be hand-edited. Format 2 is itself source data, validated and canonicalized by submission automation. Both share the catalog.
-
-### Validation and scope
-
-Standalone format 2 submissions require:
-
-- 1–10000 achievements; nonempty API names of at most 512 characters, without control characters.
-- Text fields of at most 65536 characters, without NUL; at most 32 MiB per file.
-- No duplicate JSON keys, extra structural fields, undeclared languages, mismatched IDs, or unknown versions. Language codes match `[a-z][a-z0-9_]{1,31}`.
-- Independent coverage checks for each achievement's name and description: a field is populated in every declared language or empty in all. A name without a description, or the reverse, is valid; do not invent text for unused fields.
-
-Automation canonicalizes valid submissions and checks files and metadata during review and publication. Structural validity does not prove translation accuracy or real Steam display compatibility.
-
-JSON has display text, without unlock state, progress, icons, or complete Binary KeyValues nodes. It cannot be installed as BIN or used to change stats or unlock data. Standalone format 2 needs a client supporting JSON-only variants; SATLI lite 0.2.0+ supports formats 1 and 2. See [integration](integration.md#check-before-applying) for download checks and older-client limitations.
-
-### Submit existing text independently
-
-Save a separate copy of format 1 text, change `version` to `2`, remove `source_sha256`, retain the five shared fields, and check app and variant IDs, languages, and translations. Do not change a repository format 1 file that remains paired with a BIN.
-
-Standalone JSON needs no source BIN or ZIP. Follow [Contributing](CONTRIBUTING_EN.md) for multi-variant packages and restrictions on upgrading JSON-only variants to real BIN. Conversion does not reconstruct a schema or verify translation provenance; include the sources actually used in the notes.
-
-### Generate a candidate
-
-Run the standard-library command above from the repository root, choosing a new output path. `--targets` takes comma-separated Steam language codes. `--language` selects the source language, defaulting to `english`; targets must differ from it. The output must not exist, preserving existing translations.
-
-The tool anonymously reads structured data from Steam's current public achievement page and checks App ID, language, and API names. This is not a stable official API. Unavailable data or changed page structure causes an error without a candidate file. Visible data is not a complete schema, and hidden or unavailable achievements are not invented.
-
-Candidates use the same format 2 structure, retain original text once, and leave targets blank. Complete and review the translation, then [submit it](CONTRIBUTING_EN.md). Coverage checks reject blank target fields; originals are never automatically copied as completed translations. CLI output records the source URL, source language, and retrieval time; retain that provenance in submission notes.
-
-Attachment-free petitions use the same acquisition process and provide a `petition-json` workflow artifact retained for 30 days, requiring GitHub sign-in to download. The reply records provenance. Failed acquisition keeps the petition open awaiting source data. After artifact expiry, the local command can attempt a fresh acquisition using the public data available at that time.
