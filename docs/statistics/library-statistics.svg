@@ -61,6 +61,33 @@
       .label { font-size: 21px; }
       .small { font-size: 17px; }
       .ink { fill: none; stroke: #252525; stroke-linecap: round; stroke-linejoin: round; }
+      [fill="#fbf7ec"] { fill: none; filter: none; }
+      @media (prefers-color-scheme: dark) {
+        .hand { fill: #e6edf3; }
+        .ink, [stroke="#242424"], [stroke="#262626"] { stroke: #c9d1d9; }
+        [fill="#fffdf7"] { fill: #161b22; }
+        .panel-border { fill: #161b22; fill-opacity: 1; stroke: #30363d; }
+        [stroke="#b8bdba"] { stroke: #484f58; opacity: 0.85; }
+        #trend-line { stroke: #79c0ff; }
+        [fill="#d9edf9"] { fill: #253b55; }
+        [stroke="#2b80bd"], [stroke="#3588c4"] { stroke: #79c0ff; }
+        [fill="#ffe28a"] { fill: #735318; }
+        [stroke="#e2aa15"] { stroke: #e3b341; }
+        [stroke="#456"] { stroke: #8b949e; }
+        .contributor-bar { stroke: #8b949e; }
+        #blue-hatch rect { fill: #203b56; }
+        #blue-hatch path { stroke: #79c0ff; }
+        #mint-hatch rect { fill: #244636; }
+        #mint-hatch path { stroke: #56d364; }
+        #peach-hatch rect { fill: #503a22; }
+        #peach-hatch path { stroke: #e3b341; }
+        #lilac-hatch rect { fill: #3b2c55; }
+        #lilac-hatch path { stroke: #bc8cff; }
+        #rose-hatch rect { fill: #502c3d; }
+        #rose-hatch path { stroke: #ff9bce; }
+        #sand-hatch rect { fill: #494232; }
+        #sand-hatch path { stroke: #b8ab8e; }
+      }
     </style>
   </defs>
   <rect width="1440" height="760" fill="#fbf7ec" filter="url(#paper)"/>

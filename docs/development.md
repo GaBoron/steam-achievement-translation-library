@@ -52,7 +52,7 @@ python workflow-scripts/check_repository.py
 
 投稿内容提交以来源 issue 的 GitHub 账号署名，通过 `/update` 写入的内容提交以执行命令的账号署名。自动合并时为来源 issue 作者和本次 PR 的内容提交者添加 `Co-authored-by`，使用 GitHub 的 `noreply` 地址。同步主分支和发布 Catalog 的提交由自动化署名。
 
-`/update` 与 `/force-refresh` 有投稿归属、用户权限和打开状态检查。保留这些边界；PR 刷新通过合并主分支保留历史。App ID 修正仅适用于尚未入库的新游戏，并须同步独立 JSON 内的 ID。JSON-only 升级 BIN 的文本保留约束见 [贡献指南](CONTRIBUTING.md#-更新时的格式限制)。
+`/update` 与 `/force-refresh` 有投稿归属、用户权限和打开状态检查。保留这些边界；PR 刷新通过合并主分支保留历史。App ID 修正仅适用于尚未入库的新游戏，并须同步独立 JSON 内的 ID。JSON-only 升级 BIN 的文本保留约束见 [贡献指南](CONTRIBUTING.md#更新时的格式限制)。
 
 ## 维护与故障定位
 
@@ -117,7 +117,7 @@ Different games can be reviewed independently. Push races regenerate shared data
 
 Submission content commits credit the source issue author, and content commits created by `/update` credit the account that ran the command. Automated merge commits add `Co-authored-by` trailers for the source issue author and the people who authored content commits in that PR, using GitHub `noreply` addresses. Automation authors main-branch sync and catalog publication commits.
 
-Preserve submission ownership, user authorization, and open-state checks on `/update` and `/force-refresh`. PR refresh merges main while preserving history. App ID corrections apply only to new, unpublished games and also update standalone JSON IDs. See [Contributing](CONTRIBUTING_EN.md#-format-restrictions-on-updates) for text-preservation requirements when upgrading JSON-only variants to BIN.
+Preserve submission ownership, user authorization, and open-state checks on `/update` and `/force-refresh`. PR refresh merges main while preserving history. App ID corrections apply only to new, unpublished games and also update standalone JSON IDs. See [Contributing](CONTRIBUTING_EN.md#format-restrictions-on-updates) for text-preservation requirements when upgrading JSON-only variants to BIN.
 
 ### Maintenance and diagnosis
 
