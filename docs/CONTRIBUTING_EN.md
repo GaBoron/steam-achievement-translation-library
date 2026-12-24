@@ -2,70 +2,265 @@
 
 [Home](../README_EN.md) · [简体中文](CONTRIBUTING.md)
 
-Share translations through an issue form. Automation validates the attachment and creates a PR for maintainer review; you normally do not need to fork the repository. Submit only content you may share. See [LICENSE.md](../LICENSE.md) for contribution terms.
+Anyone can share Steam achievement translations, including people who have never written code or used GitHub before. You only need a suitable translation file and a GitHub account. The bot checks your file and creates a review request; maintainers review it and automation publishes accepted translations. You do not normally need to fork the repository.
 
-## 1. Choose An Entry
+If you only want to download translations, start with the [library website](https://gaboron.github.io/steam-achievement-translation-library/?lang=en).
 
-Search the [library website](https://gaboron.github.io/steam-achievement-translation-library/?lang=en) and [open PRs](https://github.com/GaBoron/steam-achievement-translation-library/pulls) by App ID first to avoid duplicate submissions.
+## Choose the right form
 
-| Situation | Entry |
+First search the [library website](https://gaboron.github.io/steam-achievement-translation-library/?lang=en) and [open PRs](https://github.com/GaBoron/steam-achievement-translation-library/pulls) by the game's App ID.
+
+| What you have or want | Form |
 | --- | --- |
-| You want a translation, with or without original files | [Translation petition](https://github.com/GaBoron/steam-achievement-translation-library/issues/new?template=translation_petition_en.yml) |
-| Your translation is complete, the App ID is not indexed, and no submission is under review | [Submit a new translation](https://github.com/GaBoron/steam-achievement-translation-library/issues/new?template=translation_contribution_en.yml) |
-| Your translation is complete and the App ID is already indexed | [Update an accepted translation](https://github.com/GaBoron/steam-achievement-translation-library/issues/new?template=translation_update_en.yml) |
-| A translation may be outdated or ineffective, but you have no replacement | [Report a file issue](https://github.com/GaBoron/steam-achievement-translation-library/issues/new?template=outdated_report_en.yml) |
+| No translation; you would like someone to make one | [Translation petition](https://github.com/GaBoron/steam-achievement-translation-library/issues/new?template=translation_petition_en.yml) |
+| A completed translation for a game not yet in the library, with no pending submission | [Submit a new translation](https://github.com/GaBoron/steam-achievement-translation-library/issues/new?template=translation_contribution_en.yml) |
+| A revised translation for a game already in the library | [Update an accepted translation](https://github.com/GaBoron/steam-achievement-translation-library/issues/new?template=translation_update_en.yml) |
+| An accepted translation that may be outdated or ineffective, but no replacement file | [Report a file issue](https://github.com/GaBoron/steam-achievement-translation-library/issues/new?template=outdated_report_en.yml) |
 
-Petitions need an App ID, game name, and target Steam language codes; an original schema ZIP is optional. When public data is available, automation provides a JSON draft with blank target fields. Failed acquisition keeps the petition open awaiting a source. See [draft downloads and local generation (Chinese)](translation-json.md#生成可翻译草稿). A petition is not a completed translation and is not published directly.
+**An open PR is not an accepted translation.** If your submission is already under review, update the existing PR rather than opening another submission.
 
-## 2. Prepare A Translation
+## Before you start
 
-These tools can produce files in the expected submission format:
-
-- [Steam Achievement Translation Manager](https://github.com/GaBoron/SATLI): a visual local editor that exports standard BIN files and submission ZIP files.
-- [Steam Achievement Localizer Skill](https://github.com/GaBoron/steam-achievement-localizer-skill): researches, translates, and validates files; completed files are written to the project's `final/` directory.
-
-Upload [standalone format 2 JSON (Chinese)](translation-json.md#文件结构) directly, or a ZIP containing BIN or JSON. See that guide for format distinctions, conversion of format 1 text for independent submission, and text limits.
-
-Other editors are also supported, but every submission must meet these requirements:
-
-| Check | Requirement |
+| Term | Meaning |
 | --- | --- |
-| Steam app ID | Matches JSON/BIN content and attachment filenames; automation derives the store URL from it |
-| Standalone JSON | `UserGameStatsSchema_<app_id>.json`, format 2 with complete coverage for declared languages; no BIN or ZIP required |
-| BIN name | `UserGameStatsSchema_<app_id>.bin` |
-| ZIP name | `UserGameStatsSchema_<app_id>.zip` |
-| Single-version ZIP | Contains only the matching BIN or format 2 JSON at its root |
-| Size | At most 32 MiB per attachment and per BIN/JSON; at most 64 MiB of uncompressed schema data in a multi-version ZIP |
-| Languages | Detected from the BIN or JSON; for each achievement, names and descriptions are checked independently and each field must either contain text in every detected language or be empty in every detected language |
-| Game name | Uses the Steam store name; a Chinese translation may follow the original name when useful |
+| App ID | Steam's numeric identifier for a game, not your Steam account ID. |
+| Achievement API name | The internal identifier of an achievement, such as `ACH_FIRST`. It identifies the achievement; it is not display text to translate. |
+| BIN (achievement schema) | Steam's original binary achievement data, including more than display text. |
+| JSON | A readable, editable file containing multilingual achievement text. Compatible clients such as SATLI lite can display it. |
+| ZIP | A compressed package used to upload a BIN or multiple translation variants. |
+| Issue | A GitHub form for requests, submissions, or reports. |
+| PR (Pull Request) | The review page created by the bot. A translation is published after the PR is approved and merged. |
 
-Use the notes for sources, terminology, and actual test results. Updates also need a summary of added, removed, or changed content. Passing structural checks must not be presented as confirmation that a file works in Steam.
+### Find the game's App ID
 
-## 3. Submit And Correct
+Open the game's Steam store page. In an illustrative URL like this:
 
-1. Complete the matching issue form and attach standalone JSON or a ZIP.
-2. Wait for attachment structure, API name, and language coverage checks. BIN files also require a byte-identical Binary KeyValues roundtrip; format 2 JSON is canonicalized before storage.
-3. After validation, automation creates a PR and closes and locks the source issue. Maintainers review the notes and achievement comparison. After merge, automation publishes the catalog and website.
+```text
+https://store.steampowered.com/app/123456/Example_Game/
+```
 
-Follow the bot's response when validation fails. While the source issue is open, edit its field values while preserving the `###` field headings. After a PR is created, comment on that PR:
+The number after `/app/` is the App ID. The form, filename, and JSON's internal App ID must all identify the same game. Enter only the number, not an entire URL, a DLC's ID, or a Steam account ID.
 
-| Command | Purpose |
+Use the game's Steam store name. Prefer the official Simplified Chinese name when it exists; otherwise, a Chinese translation may follow the original name, separated by a space.
+
+## 1. Request a missing translation
+
+**You do not need to own or install the game, or prepare a file.**
+
+1. Sign in to GitHub and open the [translation petition form](https://github.com/GaBoron/steam-achievement-translation-library/issues/new?template=translation_petition_en.yml).
+2. Replace the placeholder game name and App ID in the title.
+3. Enter the game name, Steam App ID, and requested target languages.
+4. If you have the original BIN, put it in a ZIP with the matching filename and attach it. This is optional.
+5. Add terminology preferences or references in the notes, if useful, and submit the issue.
+
+Use Steam language codes rather than ordinary language names or locale codes:
+
+| Language | Code |
 | --- | --- |
-| `/update doc` plus a JSON or ZIP attachment | Replace the submitted file or complete multi-version package |
-| `/update doc <variant_id>` plus a JSON or ZIP attachment | Replace one existing variant |
-| `/update id <App ID>` | Correct the ID of a new, unpublished game; an accepted-game update cannot change its ID |
-| `/update name <game name>` | Change the game name |
-| `/update summary <summary>` | Change the summary for an accepted-file update |
-| `/force-refresh` | Resync with the base branch, refresh current schema metadata and achievement review tables, and retry checks when automation state is stale |
+| English | `english` |
+| Simplified Chinese | `schinese` |
+| Traditional Chinese | `tchinese` |
+| Japanese | `japanese` |
+| Korean | `koreana` |
 
-> [!IMPORTANT]
-> Put the command and attachment in the same comment. Only the original issue author, contributors listed in the PR, or maintainers can modify a submission. The bot's response is the source of truth for a specific error and its available commands.
+Separate multiple languages with commas, for example `schinese,tchinese`.
 
-Review generated `achievements.md` files in the PR's **Files changed**. Languages appear together by achievement and field; updates show changed achievements and before/after values. These files are removed after publication; published text can be previewed on the website. File validation does not judge translation quality or replace real Steam verification.
+The bot attempts to obtain public achievement data from Steam. When available, its reply links to a `petition-json` workflow artifact containing a draft with blank target-language fields. Download requires a GitHub account, and the artifact expires after 30 days. If data is unavailable, the petition stays open awaiting a source. For an already indexed game or a pending PR, the bot links to the existing entry and closes the duplicate petition.
+
+A draft is not a completed translation and cannot be submitted while target fields remain blank. Translate it yourself or wait for another contributor. The petition is notified and closed after a corresponding translation PR is merged. See [draft generation (Chinese)](translation-json.md#生成可翻译草稿) for alternatives.
+
+## 2. Make a translation
+
+### Choose a file format
+
+For a first contribution, standalone **format 2 JSON** is recommended. You do not need to install the game, edit Steam files, or compress the JSON if you can obtain reliable achievement text.
+
+| Your starting material | Recommended route | Upload |
+| --- | --- | --- |
+| App ID or a petition draft | SATLI's translation creation workspace or the Localizer Skill | `UserGameStatsSchema_123456.json` |
+| Original, real Steam BIN | Edit with SATLI or the Skill; keep the original | Standalone format 2 JSON or a ZIP containing the real BIN |
+| Completed standalone JSON | Verify its format, IDs, and language coverage | Matching JSON |
+| Existing format 1 JSON from the library | Make a separate copy and [convert it to format 2 (Chinese)](translation-json.md#独立投稿已有文本) | Matching JSON; do not replace an existing BIN variant with it |
+
+Replace illustrative `123456` with the actual App ID throughout. JSON contains display text, not unlock state, progress, icons, or complete BIN schema data. Changing its extension cannot turn it into a BIN. Public achievement lists may omit hidden achievements; do not invent missing data.
+
+### Method A: SATLI for Windows
+
+[Download SATLI](https://github.com/GaBoron/SATLI/releases/latest) or install it from the Microsoft Store. See the [SATLI user guide (Chinese)](https://github.com/GaBoron/SATLI/blob/main/docs/USAGE.md) for details.
+
+1. Open SATLI and select its translation creation workspace.
+2. Create a project from Steam's public achievement data, import an existing JSON, or start from an online translation. If you have a real BIN, you can also edit the corresponding game in the local library.
+3. Add the target language and translate each achievement's name and description.
+4. Optionally use the editor's AI translation feature. You can copy prompts into a chat application you already use and paste the complete JSON response back; a paid API is not required to contribute.
+5. Review the translation against the original and game references. Export standalone JSON or, for a BIN submission, a standard submission ZIP.
+
+Exporting does not submit anything to GitHub or write a JSON project into a BIN. Keep your editable draft and original file in case a review requests corrections.
+
+### Method B: Steam Achievement Localizer Skill
+
+[Read the Skill installation guide](https://github.com/GaBoron/steam-achievement-localizer-skill). You need an AI coding assistant capable of installing and executing the Skill; ordinary chat applications may not be able to run its scripts.
+
+1. Install the latest published Skill using its README.
+2. Give the assistant the actual App ID or real BIN and the target language.
+3. Ask it to acquire reliable source text, research the game's terminology, translate, and validate the files.
+4. Review the project's `final/` directory. The standalone JSON can be submitted directly; projects based on a real BIN also produce a BIN and standard ZIP.
+5. Keep source references, translation notes, and validation reports for your submission notes.
+
+Example prompt for a compatible assistant (replace the sample App ID):
+
+```text
+Use the steam-achievement-localizer Skill to translate achievements for Steam App ID 123456 into Simplified Chinese.
+Use reliable source achievement data and check official in-game terminology, other languages, and relevant references.
+Keep the real achievement IDs, unlock conditions, numbers, and placeholders; do not invent hidden achievements or missing original text.
+Validate and export standalone format 2 JSON, and report the sources and checks actually performed.
+Do not submit the translation automatically; I will review it first.
+```
+
+If your assistant cannot execute a Skill, use SATLI's manual copy-and-paste AI translation option. Do not ask a model to guess an entire list of achievement IDs or fabricate a BIN.
+
+### Method C: another editor or manual JSON
+
+Any editor is acceptable if the resulting file meets the format requirements. The following is a **fictional structure example**, not a real game's data:
+
+```json
+{
+  "version": 2,
+  "app_id": "123456",
+  "variant_id": "default",
+  "languages": ["english", "schinese"],
+  "achievements": {
+    "ACH_FIRST": {
+      "translations": {
+        "english": {
+          "name": "First step",
+          "description": "Complete the tutorial."
+        },
+        "schinese": {
+          "name": "第一步",
+          "description": "完成教程。"
+        }
+      }
+    }
+  }
+}
+```
+
+- `version` is the number `2`; `app_id` is the actual game's numeric string.
+- For an ordinary single-variant game, `variant_id` is `default`. Use the appropriate ID for an existing multi-variant game.
+- Keep the full, sorted, duplicate-free language list.
+- Use each real API name as its achievement key. Translate the text inside `name` and `description`, not the structural keys or achievement identifiers.
+- Format 2 has no `source_sha256` or extra fields, and does not repeat the source data in a separate top-level object.
+
+See the full [JSON format reference (Chinese)](translation-json.md). Do not submit the fictional example as real game data.
+
+### Review translation quality
+
+Passing the bot's structural checks does not establish translation accuracy. Before submitting:
+
+- Use reliable original data and real IDs; do not omit known achievements or invent missing achievements or text. A public achievement list is not necessarily a complete schema.
+- Research the game context. Prefer official in-game terminology; check characters, items, locations, abilities, levels, mechanics, and series conventions. Record references when needed.
+- Preserve numeric values, units, thresholds, cumulative versus single attempts, time limits, prerequisites, and placeholders.
+- For each achievement, check the name and description separately. A field must have text in every declared language or be empty in every language. If all original descriptions are empty, do not invent a description.
+- Review AI translations yourself, particularly game terminology and unlock conditions. Do not copy the original into the target language as a fake translation, or claim real Steam testing that you did not perform.
+
+## 3. Prepare the attachment
+
+### Ordinary single-variant games
+
+Choose **one** of these attachments:
+
+| Submission type | Filename | Contents |
+| --- | --- | --- |
+| Standalone JSON (recommended) | `UserGameStatsSchema_123456.json` | Completed format 2 JSON meeting the [format requirements (Chinese)](translation-json.md) |
+| BIN ZIP | `UserGameStatsSchema_123456.zip` | Only `UserGameStatsSchema_123456.bin` at the archive root |
+| JSON ZIP | `UserGameStatsSchema_123456.zip` | Only matching format 2 `UserGameStatsSchema_123456.json` at the archive root |
+
+Example:
+
+```text
+UserGameStatsSchema_123456.zip
+└── UserGameStatsSchema_123456.bin
+```
+
+Do not place the file inside an extra parent directory or include screenshots, documentation, other games, or `report.json`. Include notes and references in the form. Watch for hidden Windows extensions such as `.json.txt` or `.zip.zip`.
+
+- At most 32 MiB per attachment and per BIN/JSON file.
+- At most 64 MiB of uncompressed schema data in a multi-variant ZIP.
+- Submit only content you have the right to share; see [LICENSE.md](../LICENSE.md).
+- Submit different games separately. See [multiple versions for one game](#multiple-versions-for-one-game) for variants.
+
+## 4. Submit through GitHub
+
+### New translations
+
+1. Check the [library website](https://gaboron.github.io/steam-achievement-translation-library/?lang=en) and [open PRs](https://github.com/GaBoron/steam-achievement-translation-library/pulls) for duplicates.
+2. Open the [new translation form](https://github.com/GaBoron/steam-achievement-translation-library/issues/new?template=translation_contribution_en.yml).
+3. Fill the fields:
+
+| Field | What to enter |
+| --- | --- |
+| Title | Replace the placeholder with the actual game name and App ID (e.g. `Game name (123456)`). |
+| Game name | The actual Steam store name. |
+| Steam app ID | Just the numeric ID, e.g. `123456`. |
+| Translation JSON or schema ZIP | Drag the prepared file into the attachment field or select upload; wait for the attachment link to appear. |
+| Notes (optional) | Original source, translation method, terminology references, actual test results, or anything reviewers should know. |
+
+Check that the upload is complete and the IDs match, then click **Create / Submit new issue**. Do not paste an entire JSON file into the form or open a PR manually.
+
+### Update an accepted translation
+
+If the game is already in the library, use the [update form](https://github.com/GaBoron/steam-achievement-translation-library/issues/new?template=translation_update_en.yml).
+
+- Enter the game name, App ID, attachment, and notes as in a new submission.
+- In the required update summary, describe meaningful changes, e.g. "Added three achievements, fixed two descriptions, and completed Simplified Chinese."
+- Fill in the optional variant ID only if you are replacing one variant of an existing multi-variant game. Leave it blank for single-variant submissions or full-package updates.
+- Identical submissions are rejected. Follow the [format restrictions on updates](#format-restrictions-on-updates).
+
+### Report an issue without a new file
+
+Open the [file issue report](https://github.com/GaBoron/steam-achievement-translation-library/issues/new?template=outdated_report_en.yml). Identify an already accepted game, choose "possibly outdated" or "may not work", describe the date and observed differences or reproduction steps, and add relevant supporting links if available. The report changes the index status, not the file itself; use the update form if you have a replacement.
+
+## 5. Track your submission
+
+1. **Issue submitted:** the bot checks the attachment, structure, achievement API names, and language coverage. A BIN must also roundtrip byte-for-byte through the Binary KeyValues reader/writer; format 2 JSON is normalized before storage.
+2. **Checks pass:** the bot creates a review PR and closes and locks the source issue. Follow its link to the PR. Closing the issue at this stage does not mean rejection.
+3. **Human review:** maintainers check your notes, references, and the generated `achievements.md` comparison under **Files changed**. Updates include before/after differences.
+4. **Accepted and published:** after approval and required checks, automation merges the PR and publishes the catalog and website. Review-only `achievements.md` files are removed after publication; the published translation is available on the website.
+
+You do not need to run GitHub Actions, edit the official index, or create commits yourself. Follow the bot's reply and the PR's status rather than submitting another issue.
+
+## 6. Correct a submission after review
+
+### Before a PR exists
+
+If the source issue is open, edit its field values or replace the attachment as directed by the bot. Preserve the form's generated `###` headings. Wait for processing rather than creating a duplicate.
+
+### After a PR exists
+
+Work in the original PR's **Conversation**. To replace a translation, first correct and re-export the file, then enter:
+
+```text
+/update doc
+```
+
+**Attach the new JSON or ZIP to that same comment**, wait for upload, and click **Comment**. The bot validates it and updates the existing PR. A comment that merely says "fixed", or a command and attachment in different comments, is not an automatic replacement.
+
+| Command | When to use it |
+| --- | --- |
+| `/update doc` plus a JSON or ZIP attachment | Replace the submitted file or full multi-variant package. |
+| `/update doc beta` plus an attachment | Replace one existing variant; use the actual variant ID instead of the example. |
+| `/update id 123456` | Correct a new, unpublished game's App ID; accepted-game updates cannot change ID. |
+| `/update name Game name` | Correct the game name. |
+| `/update summary Corrected descriptions` | Update the summary for an accepted-file update. |
+| `/force-refresh` | Resync with the base branch, refresh schema metadata and review tables, and retry checks if automation state is stale and the content is correct. |
+
+Only the original issue author, listed contributors, or maintainers can modify a submission. Replace sample arguments with your actual values and follow the bot's specific error messages. Correct invalid files rather than repeatedly requesting a forced refresh.
 
 ## Multiple Versions For One Game
 
-For translations targeting different game branches or versions under one App ID, put the complete set in a ZIP with `translation-variants.json` at the root. Each translation already contains its languages; separate variants are not needed for each language.
+Most games only need a `default` variant. Use multiple variants only when different game branches or versions within one App ID need separate translations. **Multiple languages do not require multiple variants.**
+
+For a full multi-variant submission, put the set in a ZIP with `translation-variants.json` at its root. The default file is at the root; other files are in subdirectories matching their variant IDs:
 
 ```text
 UserGameStatsSchema_123456.zip
@@ -108,6 +303,20 @@ UserGameStatsSchema_123456.zip
 
 ## Format Restrictions On Updates
 
-An update submission or `/update doc` can upgrade a JSON-only variant with a real BIN while retaining its variant ID, contributors, and first submission time. The BIN must preserve accepted text in every declared language; automation then generates format 1 JSON. An existing BIN variant cannot be replaced by standalone JSON; add another variant to keep both. Submissions identical to accepted files are rejected.
+An accepted JSON-only variant can be upgraded with a real BIN using an update submission or `/update doc`. Retain the same variant ID; initial submission time and contributors are preserved. The BIN must preserve accepted text in every declared language, and automation regenerates its format 1 JSON.
 
-For repository scripts, workflows, and publication maintenance, see [development and maintenance (Chinese)](development.md). For client consumption, see [data integration (Chinese)](integration.md).
+An existing BIN variant cannot be replaced by standalone JSON. If both are necessary for different applicable versions, add a variant following the multi-variant rules. Updates identical to accepted files are rejected.
+
+## Common questions
+
+**Do I need to know how to code?** No. Use SATLI to export JSON and upload it using the GitHub form.
+
+**Do I need to own the game or have its BIN?** No. Reliable public achievement text can be used for standalone JSON, but disclose the source and any completeness limitations.
+
+**Why did a correctly named attachment fail validation?** Names alone are not enough. Check the bot's error for the App ID, variant ID, format, achievement API names, language coverage, and ZIP layout.
+
+**Why is a valid submission not published yet?** Structural validation is distinct from human translation review and final merge/publication.
+
+**Should I open an issue or update the PR?** For accepted files, use the update or error report form. For a submission already under review, correct the existing PR with the commands above.
+
+Technical references (Chinese): [Translation JSON format](translation-json.md) · [Data integration](integration.md) · [Development and maintenance](development.md)
