@@ -4,12 +4,7 @@
 
 社区维护的 Steam 成就译本库，提供游戏检索、多语言文本预览和文件下载。你可以选择已有译本，也可以请愿或贡献翻译。
 
-<p align="center">
-  <a href="https://gaboron.github.io/steam-achievement-translation-library/?lang=zh"><img alt="浏览翻译库" src="docs/assets/badges/library-zh.svg"></a>
-  <a href="https://github.com/GaBoron/SATLI"><img alt="查看翻译管理器" src="docs/assets/badges/manager-zh.svg"></a>
-  <a href="https://github.com/GaBoron/steam-achievement-localizer-skill"><img alt="使用翻译 Skill 制作翻译" src="docs/assets/badges/skill-zh.svg"></a>
-  <a href="docs/CONTRIBUTING.md"><img alt="阅读投稿指南" src="docs/assets/badges/contribute-zh.svg"></a>
-</p>
+<p align="center"><a href="https://gaboron.github.io/steam-achievement-translation-library/?lang=zh"><img src="docs/badges/library.svg" alt="浏览翻译库"></a> <a href="https://github.com/GaBoron/SATLI"><img src="docs/badges/manager.svg" alt="翻译管理器"></a> <a href="https://github.com/GaBoron/steam-achievement-localizer-skill"><img src="docs/badges/skill.svg" alt="翻译 Skill"></a> <a href="docs/CONTRIBUTING.md"><img src="docs/badges/submission.svg" alt="投稿指南"></a></p>
 
 ## 查找与使用译本
 

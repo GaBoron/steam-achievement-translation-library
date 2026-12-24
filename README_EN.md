@@ -4,12 +4,7 @@
 
 A community-maintained library of Steam achievement translations, with game search, multilingual text previews, and downloads. Find a translation, request one, or contribute your own.
 
-<p align="center">
-  <a href="https://gaboron.github.io/steam-achievement-translation-library/?lang=en"><img alt="Browse the translation library" src="docs/assets/badges/library-en.svg"></a>
-  <a href="https://github.com/GaBoron/SATLI"><img alt="View the translation manager" src="docs/assets/badges/manager-en.svg"></a>
-  <a href="https://github.com/GaBoron/steam-achievement-localizer-skill"><img alt="Create a translation with the translation Skill" src="docs/assets/badges/skill-en.svg"></a>
-  <a href="docs/CONTRIBUTING_EN.md"><img alt="Read the submission guide" src="docs/assets/badges/contribute-en.svg"></a>
-</p>
+<p align="center"><a href="https://gaboron.github.io/steam-achievement-translation-library/?lang=en"><img src="docs/badges/library.svg" alt="浏览翻译库"></a> <a href="https://github.com/GaBoron/SATLI"><img src="docs/badges/manager.svg" alt="翻译管理器"></a> <a href="https://github.com/GaBoron/steam-achievement-localizer-skill"><img src="docs/badges/skill.svg" alt="翻译 Skill"></a> <a href="docs/CONTRIBUTING_EN.md"><img src="docs/badges/submission.svg" alt="投稿指南"></a></p>
 
 ## Find And Use A Translation
 
