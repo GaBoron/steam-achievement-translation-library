@@ -2,7 +2,7 @@
 
 [返回首页](../README.md)
 
-本指南面向修改脚本、前端和投稿自动化的开发者与维护者。分享译本使用 [贡献指南](CONTRIBUTING.md)；客户端读取数据使用 [接入指南](integration.md)；网站预览与部署见 [网站维护](website.md)。
+本指南面向修改脚本、前端和投稿自动化的开发者与维护者。分享译本使用 [贡献指南](CONTRIBUTING.md)；客户端读取数据使用 [接入指南](integration.md)。
 
 ## 环境与验证入口
 
@@ -29,7 +29,7 @@ python workflow-scripts/check_repository.py
 | [library_submission_bot.py](../workflow-scripts/library_submission_bot.py)、[translation_pr_maintenance.py](../workflow-scripts/translation_pr_maintenance.py) | issue 和 PR 事件入口；评论命令由相应 issue/PR 处理模块执行 |
 | [pr_submission_data.py](../workflow-scripts/pr_submission_data.py)、[catalog_refresh.py](../workflow-scripts/catalog_refresh.py)、[catalog_finalization.py](../workflow-scripts/catalog_finalization.py) | 待入库元数据、派生数据刷新、合并后的 Catalog 发布 |
 | [repository_validation.py](../workflow-scripts/repository_validation.py)、[translation_pr_validation.py](../workflow-scripts/translation_pr_validation.py) | 已发布仓库与投稿 PR 的不同验证边界 |
-| [web/](../web/)、[website_build.py](../workflow-scripts/website_build.py) | 网站界面与静态资源打包，具体模块见 [网站维护](website.md) |
+| [web/](../web/)、[website_build.py](../workflow-scripts/website_build.py) | 网站界面与静态资源打包，具体模块见 [前端职责与约束](#前端职责与约束) |
 
 `index-v2.json` 是唯一公开 Catalog。正式文件位于 `files/<app_id>/<variant_id>/`，包括 BIN 与派生格式 1 JSON，或独立格式 2 JSON。客户端只读取 Catalog 列出的已发布版本。
 
@@ -39,7 +39,7 @@ python workflow-scripts/check_repository.py
 - 每项成就的名称与描述独立检查：每个字段在所有检测到的语言中都有内容，或在所有语言中均为空。
 - App ID、商店链接、语言、成就数和文件元数据从可靠的文件或包数据推导。格式 1 JSON 来自 BIN；格式 2 JSON 自身是源数据。
 - 版本 ID 和公开路径保持稳定。不要恢复 V1 `index.json`、游戏根目录 BIN 副本或逐游戏 `manifest.json`。
-- 修改中文与英文公开文档时保持语义一致；保留 [许可证及第三方声明](../LICENSE.md)。
+- README 与贡献指南的中英文版本保持语义一致；保留 [许可证及第三方声明](../LICENSE.md)。
 
 ## 投稿如何进入公开目录
 
@@ -53,6 +53,67 @@ python workflow-scripts/check_repository.py
 投稿内容提交以来源 issue 的 GitHub 账号署名，通过 `/update` 写入的内容提交以执行命令的账号署名。自动合并时为来源 issue 作者和本次 PR 的内容提交者添加 `Co-authored-by`，使用 GitHub 的 `noreply` 地址。同步主分支和发布 Catalog 的提交由自动化署名。
 
 `/update` 与 `/force-refresh` 有投稿归属、用户权限和打开状态检查。保留这些边界；PR 刷新通过合并主分支保留历史。App ID 修正仅适用于尚未入库的新游戏，并须同步独立 JSON 内的 ID。JSON-only 升级 BIN 的文本保留约束见 [贡献指南](CONTRIBUTING.md#更新时的格式限制)。
+
+## 网站构建与部署
+
+[翻译库网站](https://gaboron.github.io/steam-achievement-translation-library/) 的源码位于 `web/`，使用原生 JavaScript 模块，无需 npm、框架或后端。网站消费已发布 Catalog 和译本。
+
+### 本地构建与预览
+
+在仓库根目录运行：
+
+```bash
+python workflow-scripts/build_website.py
+python -m http.server 8000 --directory _site
+```
+
+打开 `http://localhost:8000/`。模块需要通过 HTTP 加载，不能直接打开 HTML 文件。构建输出默认是已被 Git 忽略的 `_site/`，不修改源文件。
+
+构建要求输出目录不存在或为空，不会清空已有文件。再次构建时，将旧输出移至系统回收站，或选择新的空目录：
+
+```bash
+python workflow-scripts/build_website.py --output _site/preview
+python -m http.server 8000 --directory _site/preview
+```
+
+仓库内的自定义输出必须位于 `_site/` 下，也可使用仓库外的新目录；服务器的 `--directory` 与构建路径保持一致。`--refresh-covers` 会联网刷新输出中的 Steam 封面地址，失败时保留快照；默认构建无需联网。
+
+### 前端职责与约束
+
+| 模块 | 职责 |
+| --- | --- |
+| `app.js`、`preferences.js`、`i18n.js` | 路由与页面组合、界面偏好、中英文文案 |
+| `catalog.js`、`translation-integrity.js` | Catalog 适配、检索、预览读取与格式对应的完整性校验 |
+| `list.js`、`detail.js`、`detail-tabs.js`、`preview.js` | 检索列表、游戏详情、下载与预览标签页、语言文本预览 |
+| `translation-files.js`、`compatibility.js` | 文件下载项、校验信息、已发布客户端的格式兼容性 |
+| `controls.js`、`filter-group.js`、`select.js`、`pagination.js` | 筛选、选择菜单与共用分页 |
+| `tokens.css`、`styles.css`、`catalog.css`、`detail.css` | 设计变量、共用控件与页面布局 |
+| `game-covers.js`、`steam-covers.json` | 列表和详情共用的封面加载与地址快照 |
+
+资源使用相对路径，保证仓库子路径部署正常。分享链接采用 `#/game/<app_id>`，指定版本时追加 `/<variant_id>`；界面语言使用 `?lang=zh` 或 `?lang=en`。
+
+修改界面时保留浅深主题、窄屏布局、可见焦点和减弱动态效果支持。可选菜单、分页和过渡复用现有模块；尺寸与样式以 CSS 为准，避免在文档中维护另一份样式规格。Inter 字体自托管，字体来源与完整许可见 [LICENSE.md](../LICENSE.md#bundled-fonts)。
+
+`compatibility.js` 是下载项客户端兼容性说明的来源。它按文件类型显示真实最低发布版本，未适配客户端省略，没有适配客户端时显示“暂无适配”。只在兼容客户端正式发布后更新登记；格式定义与旧客户端限制见 [接入指南](integration.md)。
+
+### 构建的数据边界
+
+`build_website.py` 调用 `website_build.py`，先检查资源引用和 Catalog，再打包网站及其引用的译本：
+
+- BIN 校验大小、SHA-256、语言与成就数；格式 1 JSON 与 BIN 派生内容逐字节比较。
+- 独立格式 2 JSON 按 Catalog 中的 JSON 大小、哈希、语言和成就数校验，不要求不存在的 BIN。
+- Windows checkout 扩展的 JSON 换行在输出中恢复为标准 LF，源文件不变。
+- 输出仅含网站资源、Catalog、引用的 BIN/JSON 和构建元数据。`site-meta.json` 记录构建提交，用于固定 GitHub 源文件链接；构建不处理投稿或更新源 Catalog。
+
+运行 [仓库检查](#环境与验证入口) 可先定位数据错误。成功构建和 JavaScript 语法检查不替代实际页面验收；界面修改需在本地检查检索、筛选、详情、两类 JSON 预览与下载，兼顾中英文、浅深主题和窄屏。
+
+### GitHub Pages 部署
+
+维护者首次配置时，在仓库 **Settings → Pages → Build and deployment → Source** 选择 **GitHub Actions**，再在 Actions 手动运行 **Translation library website**。`github-pages` 环境如有部署分支限制，应允许 `main`。继续使用仓库子路径，无需额外发布分支或自定义域名；参阅 [GitHub Pages 配置说明](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)。
+
+有提交推送到 `main`（包括 Catalog 发布），或维护者在 `main` 上手动运行时，[pages.yml](../.github/workflows/pages.yml) 构建并部署网站。
+
+构建总是检出最新 `main`，不执行触发工作流的 PR 代码或读取其构件。构建与部署共用串行队列，重复触发不取消已有运行。Pages 构件保存在 Actions，不提交到主分支；失败构建不覆盖已发布网站。该静态构建无需 `configure-pages` 步骤，Pages 仍须按上述方式启用。
 
 ## 维护与故障定位
 
@@ -70,6 +131,9 @@ python workflow-scripts/check_repository.py
 - **投稿检查失败时**，从 issue/PR 的具体错误定位附件、表单或对应校验模块。若批准后缺少必需的 `validate`，查看由该 PR 审核触发的 **Repository checks**，确认审核指向当前提交。提交者的修正入口见 [贡献指南](CONTRIBUTING.md)。
 - **PR 已合并但网站未出现译本时**，先检查 **Translation library automation** 的 `finalize-merged-pr` 是否完成 Catalog 发布，再检查 **Translation library website** 的部署。旧投稿的审批运行若漏发发布请求，**Catalog publication recovery** 会核对已合并的 PR 和提交，再从 `main` 补发请求。
 - **发布未完成时**，维护者可在 `main` 上手动运行 **Translation library automation**，指定已合并的翻译 PR 编号 `pr_number` 或投稿分支 `head_branch`。此操作会发布待入库数据并完成该 PR 的通知和锁定。
-- **网站构建失败：** 按 [网站维护](website.md) 的本地构建方式复现，检查 Catalog、文件校验与资源路径；不要直接修改生成的网站目录来修复源数据。
+- **网站构建失败：** 按[本地构建与预览](#本地构建与预览)的方式复现，检查 Catalog、文件校验与资源路径；不要直接修改生成的网站目录来修复源数据。
+- **输出目录非空：** 选择新的输出路径或回收旧输出，不要清理源目录来重试。
+- **本地预览无法加载：** 确认使用 HTTP，服务器指向实际构建目录；查看开发者工具中的具体资源或 Catalog 错误。
+- **封面或头像加载失败：** 检查远程图片可达性。封面有旧地址与占位图回退，头像失败时保留用户图标；这不等同于译本下载失败。
 
 GitHub 事件处理脚本会修改 issue、PR 或仓库，不应当作普通本地检查直接运行。工作流触发条件与权限以 [.github/workflows/](../.github/workflows/) 为准。

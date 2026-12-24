@@ -40,8 +40,7 @@
 
 - [数据接入指南](docs/integration.md)：Catalog 字段、固定快照、下载校验和客户端示例。
 - [翻译 JSON 格式](docs/translation-json.md)：格式约定、独立投稿和草稿生成。
-- [开发与维护](docs/development.md)：代码职责、投稿自动化和验证入口。
-- [网站维护](docs/website.md)：本地预览、前端模块和 Pages 部署。
+- [开发与维护](docs/development.md)：代码职责、投稿自动化、验证入口、网站本地构建与 Pages 部署。
 
 ## 收录统计
 

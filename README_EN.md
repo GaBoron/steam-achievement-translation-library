@@ -40,8 +40,7 @@ The public interface consists of `index-v2.json` and the BIN/JSON files it refer
 
 - [Data integration](docs/integration.md): catalog fields, pinned snapshots, download validation, and a client example.
 - [Translation JSON format](docs/translation-json.md): format contracts, standalone submissions, and draft generation.
-- [Development and maintenance](docs/development.md): code responsibilities, submission automation, and validation entry points.
-- [Website maintenance](docs/website.md): local previews, frontend modules, and Pages deployment.
+- [Development and maintenance](docs/development.md): code responsibilities, submission automation, validation, website previews, and Pages deployment.
 
 ## Library Statistics
 
