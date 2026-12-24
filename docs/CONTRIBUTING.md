@@ -17,6 +17,8 @@
 | 已完成新版译本，游戏已经在库中 | [更新已有翻译](https://github.com/GaBoron/steam-achievement-translation-library/issues/new?template=translation_update_zh.yml) |
 | 已入库译本可能过期或不生效，但你没有修正版 | [报告文件错误](https://github.com/GaBoron/steam-achievement-translation-library/issues/new?template=outdated_report_zh.yml) |
 
+每种表单最前面都有两个必勾选的确认项：先确认游戏的收录或投稿状态，再确认已完整阅读本指南。请核实后再勾选。
+
 **正在审核的 PR 不算已入库。** 如果同一游戏已有你提交的 PR，需要修改时直接在原 PR 操作，不需要重新投稿。
 
 ## 开始之前：认识几个名词

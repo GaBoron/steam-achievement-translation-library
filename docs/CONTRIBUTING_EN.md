@@ -17,6 +17,8 @@ First search the [library website](https://gaboron.github.io/steam-achievement-t
 | A revised translation for a game already in the library | [Update an accepted translation](https://github.com/GaBoron/steam-achievement-translation-library/issues/new?template=translation_update_en.yml) |
 | An accepted translation that may be outdated or ineffective, but no replacement file | [Report a file issue](https://github.com/GaBoron/steam-achievement-translation-library/issues/new?template=outdated_report_en.yml) |
 
+Each form begins with two required confirmations: verify the game's submission or library status, and confirm that you have read this guide. Check them only after verifying both statements.
+
 **An open PR is not an accepted translation.** If your submission is already under review, update the existing PR rather than opening another submission.
 
 ## Before you start

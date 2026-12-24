@@ -6,14 +6,23 @@ body:
   - type: markdown
     attributes:
       value: |
-        此模板用于报告库中已经收录的文件可能过期，或文件替换后可能不生效。
+        用于报告已收录译本的问题。请先阅读[贡献指南](https://github.com/GaBoron/steam-achievement-translation-library/blob/main/docs/CONTRIBUTING.md)，并在[翻译库](https://gaboron.github.io/steam-achievement-translation-library/?lang=zh)确认游戏。
 
-        此操作只会修改索引状态，不会替换文件。若你已经有新版文件，请使用“更新已有 Steam 成就翻译”模板。
+        如果有新版文件，请使用[更新已有翻译](https://github.com/GaBoron/steam-achievement-translation-library/issues/new?template=translation_update_zh.yml)；此表单只修改索引状态，不会替换译本。
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: 提交前确认
+      options:
+        - label: "我已确认此游戏和译本在翻译库正式收录，目前没有可直接投稿的修正版文件。"
+          required: true
+        - label: "我已经完整阅读了贡献指南，了解本表单的用途和后续处理流程。"
+          required: true
   - type: input
     id: game_name
     attributes:
       label: 游戏名
-      description: 按 Steam 商店显示填写；如果 Steam 显示名不是中文，可以在原名后空格间隔加上中文译名。
+      description: "填写 Steam 商店实际显示的游戏名；没有官方简体中文名称时，可在原名后空格补充中文译名。"
       placeholder: Steam 原名 中文译名
     validations:
       required: true
@@ -21,7 +30,7 @@ body:
     id: app_id
     attributes:
       label: Steam app ID
-      description: 必须是库里已经收录的 Steam app ID。
+      description: "填写已经在翻译库正式收录的游戏 App ID，只填数字。"
       placeholder: "123456"
     validations:
       required: true
@@ -29,7 +38,7 @@ body:
     id: error_type
     attributes:
       label: 错误类型
-      description: 选择最符合当前情况的类型。
+      description: "按实际情况选择。文件可能过期指游戏更新后成就有变化；可能不生效指安装或显示结果异常。"
       options:
         - 文件可能过期
         - 文件可能不生效
@@ -39,7 +48,7 @@ body:
     id: reason
     attributes:
       label: 错误说明
-      description: 说明观察到的问题；过期类可提供游戏更新或成就变化证据，不生效类请提供替换步骤、实际结果和复现环境。
+      description: "说明观察到的问题及时间。过期时提供成就变化或更新证据；不生效时提供所用客户端版本、操作步骤及实际结果。"
       placeholder: 请写清观察到的变化、日期、版本号或复现信息。
     validations:
       required: true
@@ -47,5 +56,5 @@ body:
     id: reference
     attributes:
       label: 参考来源
-      description: 可填写 Steam 新闻、更新公告、截图链接、讨论链接或本地文件时间；没有可留空。
+      description: "可选。粘贴 Steam 更新公告、截图、讨论链接或本地文件时间等实际参考。"
       placeholder: https://store.steampowered.com/news/app/123456/

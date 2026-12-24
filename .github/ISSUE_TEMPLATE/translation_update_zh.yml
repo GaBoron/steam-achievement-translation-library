@@ -6,14 +6,23 @@ body:
   - type: markdown
     attributes:
       value: |
-        此模板只用于更新已经合并进库的游戏。机器人会按 Steam app ID 检查 Catalog V2；正在打开的 PR 不算已收录。
+        仅用于已经正式收录的游戏。如果你之前的投稿还在审核，请到原 PR 按[贡献指南](https://github.com/GaBoron/steam-achievement-translation-library/blob/main/docs/CONTRIBUTING.md)中的命令修正，不要重新提交。
 
-        如果上传文件与库里的当前文件完全相同，自动检查会拒绝创建 PR。机器人会根据 app ID 生成商店地址，并从 schema 自动识别语言。
+        先在[翻译库](https://gaboron.github.io/steam-achievement-translation-library/?lang=zh)确认游戏及适用的版本。上传真正有变动的新译本，并写清新增、删除或修改内容。与当前收录文件完全相同的附件会被拒绝。
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: 提交前确认
+      options:
+        - label: "我已确认此游戏在翻译库正式收录，本次提交的译本确实有更新。"
+          required: true
+        - label: "我已经完整阅读了贡献指南，了解本表单的用途和后续处理流程。"
+          required: true
   - type: input
     id: game_name
     attributes:
       label: 游戏名
-      description: 按 Steam 商店显示填写；如果 Steam 显示名不是中文，可以在原名后空格间隔加上中文译名。
+      description: "填写 Steam 商店实际显示的游戏名；没有官方简体中文名称时，可在原名后空格补充中文译名。"
       placeholder: Steam 原名 中文译名
     validations:
       required: true
@@ -21,6 +30,7 @@ body:
     id: app_id
     attributes:
       label: Steam app ID
+      description: "只填数字。Steam 商店地址中的 /app/123456/，123456 就是 App ID。附件和 JSON 内部的 ID 也必须一致。"
       placeholder: "123456"
     validations:
       required: true
@@ -28,7 +38,7 @@ body:
     id: update_summary
     attributes:
       label: 更新内容摘要
-      description: 说明这次更新了什么，例如游戏更新后新增成就、删除旧成就、修正翻译、补充语言字段等。
+      description: "具体说明哪些成就新增、删除、翻译修正或语言补充，不要只写“更新了”。"
       placeholder: 请简要列出新增、删除、修改或修正的内容。
     validations:
       required: true
@@ -36,13 +46,13 @@ body:
     id: variant_id
     attributes:
       label: 要更新的版本 ID
-      description: 仅在游戏已有多个版本、且本次只替换其中一个版本时填写；整包更新或单版本游戏留空。
+      description: "只有已有多个游戏版本、本次只替换其中一个时才填实际版本 ID。单版本游戏或完整多版本 ZIP 留空。"
       placeholder: version-description
   - type: textarea
     id: schema_zip
     attributes:
       label: 翻译 JSON 或 schema ZIP
-      description: 上传 UserGameStatsSchema_<app_id>.json（格式 2，完成声明语言的译文）或同名 ZIP；多版本 ZIP 包含 translation-variants.json，每个版本选择 BIN 或 JSON。
+      description: "上传 UserGameStatsSchema_<app_id>.json（格式 2）或 UserGameStatsSchema_<app_id>.zip，等待附件链接出现。普通 ZIP 根目录只有同名 BIN 或 JSON；多版本按贡献指南打包。附件及单文件不超过 32 MiB。"
       placeholder: 请把 JSON 或 ZIP 拖到这里。
     validations:
       required: true
@@ -50,4 +60,4 @@ body:
     id: notes
     attributes:
       label: 备注
-      description: 可填写来源、测试情况，或维护者需要额外核对的内容。
+      description: "可填写原文及翻译来源、游戏术语参考、实际测试情况。没有实机测试时请注明；不要填写账号、密钥等私人信息。"
