@@ -4,7 +4,7 @@
 
 通过 issue 表单分享译本。机器人校验附件后创建审核 PR，由维护者审核；通常不需要手工 fork 仓库。只提交你有权分享的内容，贡献许可见 [LICENSE.md](../LICENSE.md)。
 
-## 🧭 1. 选择入口
+## 1. 选择入口
 
 先在 [翻译库网站](https://gaboron.github.io/steam-achievement-translation-library/?lang=zh) 和 [待审核 PR](https://github.com/GaBoron/steam-achievement-translation-library/pulls) 中搜索 App ID，避免重复投稿。
 
@@ -17,12 +17,12 @@
 
 翻译请愿填写 App ID、游戏名和目标 Steam 语言代码即可，原始 schema ZIP 可选。公开数据可获取时，机器人提供目标语言留空的 JSON 草稿；获取失败时保留请愿并标记待补充来源。草稿下载和本地生成见 [JSON 格式说明](translation-json.md#生成可翻译草稿)。请愿不是已完成的译本，不会直接入库。
 
-## 🧰 2. 准备译本
+## 2. 准备译本
 
 推荐使用以下工具生成符合投稿格式的文件：
 
-- 🖥️ [Steam 成就翻译管理器](https://github.com/GaBoron/SATLI)：适合本地可视化编辑，可直接导出标准 BIN 或投稿 ZIP。
-- 🤖 [Steam Achievement Localizer Skill](https://github.com/GaBoron/steam-achievement-localizer-skill)：适合研究、翻译和验证，成品位于项目的 `final/` 目录。
+- [Steam 成就翻译管理器](https://github.com/GaBoron/SATLI)：适合本地可视化编辑，可直接导出标准 BIN 或投稿 ZIP。
+- [Steam Achievement Localizer Skill](https://github.com/GaBoron/steam-achievement-localizer-skill)：适合研究、翻译和验证，成品位于项目的 `final/` 目录。
 
 可以直接上传 [格式 2 的独立 JSON](translation-json.md)，也可以上传包含 BIN 或 JSON 的 ZIP。格式选择、格式 1 的独立投稿转换及文本限制以该格式说明为准。
 
@@ -41,7 +41,7 @@
 
 来源、术语说明和实际测试结果填写在备注中；更新投稿还需说明新增、删除或修改了哪些内容。不要将结构检查通过写成 Steam 内已验证有效。
 
-## 📤 3. 提交与修正
+## 3. 提交与修正
 
 1. 填写对应 issue 表单，上传独立 JSON 或 ZIP。
 2. 等待机器人检查附件结构、成就 API name 与语言覆盖；BIN 额外检查 Binary KeyValues 字节级 roundtrip。格式 2 JSON 会规范化后保存。
@@ -63,7 +63,7 @@
 
 在 PR 的 **Files changed** 中查看自动生成的 `achievements.md`：各语言按成就和字段相邻排列，更新投稿列出变化及前后值。合并发布后，该文件不再保留，已收录译文可在网站预览。文件校验不判断翻译质量，也不替代真实 Steam 验证。
 
-## 🗂️ 多版本游戏
+## 多版本游戏
 
 同一 App ID 需要保留适用于不同游戏分支或版本的译本时，将完整版本集合放进一个 ZIP，并在根目录加入 `translation-variants.json`。语言直接保存在每个译本中，不必为每种语言另建版本。
 
@@ -106,7 +106,7 @@ UserGameStatsSchema_123456.zip
 - 每个版本可以使用 BIN 或格式 2 JSON，目录与示例相同，只将对应文件扩展名改为 `.json`；同一版本不能同时上传两者，BIN 的格式 1 JSON 由机器人生成。JSON 的 `variant_id` 必须与目录一致。
 - 每个版本分别自动识别语言和成就数；它们可以因适用的游戏版本不同而不同。
 
-## 🔄 更新时的格式限制
+## 更新时的格式限制
 
 已有 JSON-only 版本可通过更新投稿或 `/update doc` 补充真实 BIN，保留版本 ID、贡献者和首次收录时间。BIN 必须保留已接受的各语言文字，随后由自动化重新生成格式 1 JSON。已有 BIN 版本不能被独立 JSON 替换；需要并存时增加新版本。与已收录文件相同的投稿会被拒绝。
 

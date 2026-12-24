@@ -4,7 +4,7 @@
 
 Share translations through an issue form. Automation validates the attachment and creates a PR for maintainer review; you normally do not need to fork the repository. Submit only content you may share. See [LICENSE.md](../LICENSE.md) for contribution terms.
 
-## 🧭 1. Choose An Entry
+## 1. Choose An Entry
 
 Search the [library website](https://gaboron.github.io/steam-achievement-translation-library/?lang=en) and [open PRs](https://github.com/GaBoron/steam-achievement-translation-library/pulls) by App ID first to avoid duplicate submissions.
 
@@ -17,12 +17,12 @@ Search the [library website](https://gaboron.github.io/steam-achievement-transla
 
 Petitions need an App ID, game name, and target Steam language codes; an original schema ZIP is optional. When public data is available, automation provides a JSON draft with blank target fields. Failed acquisition keeps the petition open awaiting a source. See [draft downloads and local generation](translation-json.md#generate-a-candidate). A petition is not a completed translation and is not published directly.
 
-## 🧰 2. Prepare A Translation
+## 2. Prepare A Translation
 
 These tools can produce files in the expected submission format:
 
-- 🖥️ [Steam Achievement Translation Manager](https://github.com/GaBoron/SATLI): a visual local editor that exports standard BIN files and submission ZIP files.
-- 🤖 [Steam Achievement Localizer Skill](https://github.com/GaBoron/steam-achievement-localizer-skill): researches, translates, and validates files; completed files are written to the project's `final/` directory.
+- [Steam Achievement Translation Manager](https://github.com/GaBoron/SATLI): a visual local editor that exports standard BIN files and submission ZIP files.
+- [Steam Achievement Localizer Skill](https://github.com/GaBoron/steam-achievement-localizer-skill): researches, translates, and validates files; completed files are written to the project's `final/` directory.
 
 Upload [standalone format 2 JSON](translation-json.md#english) directly, or a ZIP containing BIN or JSON. See that guide for format distinctions, conversion of format 1 text for independent submission, and text limits.
 
@@ -41,7 +41,7 @@ Other editors are also supported, but every submission must meet these requireme
 
 Use the notes for sources, terminology, and actual test results. Updates also need a summary of added, removed, or changed content. Passing structural checks must not be presented as confirmation that a file works in Steam.
 
-## 📤 3. Submit And Correct
+## 3. Submit And Correct
 
 1. Complete the matching issue form and attach standalone JSON or a ZIP.
 2. Wait for attachment structure, API name, and language coverage checks. BIN files also require a byte-identical Binary KeyValues roundtrip; format 2 JSON is canonicalized before storage.
@@ -63,7 +63,7 @@ Follow the bot's response when validation fails. While the source issue is open,
 
 Review generated `achievements.md` files in the PR's **Files changed**. Languages appear together by achievement and field; updates show changed achievements and before/after values. These files are removed after publication; published text can be previewed on the website. File validation does not judge translation quality or replace real Steam verification.
 
-## 🗂️ Multiple Versions For One Game
+## Multiple Versions For One Game
 
 For translations targeting different game branches or versions under one App ID, put the complete set in a ZIP with `translation-variants.json` at the root. Each translation already contains its languages; separate variants are not needed for each language.
 
@@ -106,7 +106,7 @@ UserGameStatsSchema_123456.zip
 - Each variant may contain a BIN or format 2 JSON; use the same layout with `.json` instead of `.bin` for JSON variants. Do not upload both for a variant: the bot generates BIN-derived format 1 JSON. JSON `variant_id` must match its directory.
 - Languages and achievement counts are detected for each variant independently and may differ when the variants target different game versions.
 
-## 🔄 Format Restrictions On Updates
+## Format Restrictions On Updates
 
 An update submission or `/update doc` can upgrade a JSON-only variant with a real BIN while retaining its variant ID, contributors, and first submission time. The BIN must preserve accepted text in every declared language; automation then generates format 1 JSON. An existing BIN variant cannot be replaced by standalone JSON; add another variant to keep both. Submissions identical to accepted files are rejected.
 
