@@ -6,14 +6,23 @@ body:
   - type: markdown
     attributes:
       value: |
-        请先在 [翻译库网站](https://gaboron.github.io/steam-achievement-translation-library/?lang=zh) 和正在打开的翻译投稿 PR 中搜索 Steam app ID，确认没有相同游戏。自动化发现重复 ID 后会评论并关闭此 issue。
+        第一次投稿也不用 Fork 仓库或写代码。请先阅读[贡献指南](https://github.com/GaBoron/steam-achievement-translation-library/blob/main/docs/CONTRIBUTING.md)，在[翻译库](https://gaboron.github.io/steam-achievement-translation-library/?lang=zh)和[待审核 PR](https://github.com/GaBoron/steam-achievement-translation-library/pulls)中查询游戏。
 
-        可直接上传格式 2 的 `UserGameStatsSchema_<app_id>.json`，或上传原有 BIN ZIP；多版本 ZIP 使用 `translation-variants.json`。机器人校验语言覆盖并创建审核 PR。独立 JSON 仅用于兼容客户端的文字显示，不能安装为 BIN。
+        推荐直接上传完成翻译的格式 2 JSON；也可以上传符合规范的 ZIP。文件必须是你有权分享的译本。提交后机器人检查并创建审核 PR，不需要你手动创建 PR。JSON 仅用于兼容客户端显示文字，不能作为 BIN 安装。
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: 提交前确认
+      options:
+        - label: "我已在翻译库和待审核 PR 中按 App ID 查询此游戏，确认尚未收录，也没有正在审核的翻译投稿。"
+          required: true
+        - label: "我已经完整阅读了贡献指南，了解本表单的用途和后续处理流程。"
+          required: true
   - type: input
     id: game_name
     attributes:
       label: 游戏名
-      description: 按 Steam 商店显示填写；如果 Steam 显示名不是中文，可以在原名后空格间隔加上中文译名。
+      description: "填写 Steam 商店实际显示的游戏名；没有官方简体中文名称时，可在原名后空格补充中文译名。"
       placeholder: Steam 原名 中文译名
     validations:
       required: true
@@ -21,7 +30,7 @@ body:
     id: app_id
     attributes:
       label: Steam app ID
-      description: 只填写数字，可从 Steam 商店地址 `/app/<id>/` 取得。
+      description: "只填数字。Steam 商店地址中的 /app/123456/，123456 就是 App ID。附件和 JSON 内部的 ID 也必须一致。"
       placeholder: "123456"
     validations:
       required: true
@@ -29,7 +38,7 @@ body:
     id: schema_zip
     attributes:
       label: 翻译 JSON 或 schema ZIP
-      description: 上传 UserGameStatsSchema_<app_id>.json（格式 2，完成声明语言的译文）或同名 ZIP；多版本 ZIP 包含 translation-variants.json，每个版本选择 BIN 或 JSON。
+      description: "上传 UserGameStatsSchema_<app_id>.json（格式 2）或 UserGameStatsSchema_<app_id>.zip，等待附件链接出现。普通 ZIP 根目录只有同名 BIN 或 JSON；多版本按贡献指南打包。附件及单文件不超过 32 MiB。"
       placeholder: 请把 JSON 或 ZIP 拖到这里。
     validations:
       required: true
@@ -37,4 +46,4 @@ body:
     id: notes
     attributes:
       label: 备注
-      description: 可填写翻译来源、术语说明、已自行测试的结果，或需要维护者注意的内容。
+      description: "可填写原文及翻译来源、游戏术语参考、实际测试情况。没有实机测试时请注明；不要填写账号、密钥等私人信息。"

@@ -6,14 +6,23 @@ body:
   - type: markdown
     attributes:
       value: |
-        Use this template only for games already accepted into Catalog V2. Open PRs do not count as accepted entries.
+        Only use this form for an already accepted game. If your earlier submission is still under review, follow the correction commands in the [contribution guide](https://github.com/GaBoron/steam-achievement-translation-library/blob/main/docs/CONTRIBUTING_EN.md) on that PR instead.
 
-        If the uploaded file is identical to the current library file, automation will reject the update. Automation derives the store URL from the app ID and detects languages from the schema.
+        Check the game and applicable variant on the [library website](https://gaboron.github.io/steam-achievement-translation-library/?lang=en), upload the revised translation and describe the changes. An attachment identical to the accepted file will be rejected.
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: Before submitting
+      options:
+        - label: "I have verified that the game is already accepted and that my replacement translation contains actual changes."
+          required: true
+        - label: "I have read the entire contribution guide and understand this form and what happens after submission."
+          required: true
   - type: input
     id: game_name
     attributes:
       label: Game name
-      description: Use the Steam store name. If the store name is not Chinese, you may append a Chinese translation after a space.
+      description: "Use the actual Steam store name. If there is no official Simplified Chinese name, you may append a Chinese translation after a space."
       placeholder: Steam store name optional translated name
     validations:
       required: true
@@ -21,6 +30,7 @@ body:
     id: app_id
     attributes:
       label: Steam app ID
+      description: "Digits only. In a Steam store URL containing /app/123456/, 123456 is the App ID. The attachment filename and JSON ID must match."
       placeholder: "123456"
     validations:
       required: true
@@ -28,7 +38,7 @@ body:
     id: update_summary
     attributes:
       label: Update summary
-      description: Describe what changed, such as new achievements, removed achievements, translation fixes, or added language fields.
+      description: "Explain the actual additions, removals, translation corrections, or language updates; do not merely write 'updated'."
       placeholder: List the additions, removals, changes, or fixes.
     validations:
       required: true
@@ -36,13 +46,13 @@ body:
     id: variant_id
     attributes:
       label: Version ID to update
-      description: Fill this only when replacing one version of a game that already has multiple versions. Leave it blank for a full package update or a single-version game.
+      description: "Fill in the actual existing variant ID only when replacing one variant of a multi-variant game. Leave blank for single-variant or full-package updates."
       placeholder: version-description
   - type: textarea
     id: schema_zip
     attributes:
       label: Translation JSON or schema ZIP
-      description: Upload UserGameStatsSchema_<app_id>.json (format 2, complete all declared languages) or the matching ZIP. Multi-version ZIPs include translation-variants.json; each variant contains BIN or JSON.
+      description: "Upload UserGameStatsSchema_<app_id>.json (format 2) or UserGameStatsSchema_<app_id>.zip and wait for its link. A normal ZIP contains only the matching BIN or JSON at its root; follow the guide for multi-variant ZIPs. Limit: 32 MiB per attachment and file."
       placeholder: Drag the JSON or ZIP here.
     validations:
       required: true
@@ -50,4 +60,4 @@ body:
     id: notes
     attributes:
       label: Notes
-      description: Source, local testing notes, or details maintainers should verify.
+      description: "Optional: original or translation sources, terminology references, and actual testing results. State if not tested in Steam; do not include account credentials or API keys."

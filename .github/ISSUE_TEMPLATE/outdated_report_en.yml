@@ -6,14 +6,23 @@ body:
   - type: markdown
     attributes:
       value: |
-        Use this template to report that an accepted library file may be outdated or may not work after replacement.
+        Report an issue with an accepted translation. Read the [contribution guide](https://github.com/GaBoron/steam-achievement-translation-library/blob/main/docs/CONTRIBUTING_EN.md) and locate the game in the [library](https://gaboron.github.io/steam-achievement-translation-library/?lang=en).
 
-        This only changes the index status. To replace the file, use the update template.
+        If you have a replacement file, use the [update form](https://github.com/GaBoron/steam-achievement-translation-library/issues/new?template=translation_update_en.yml). This form only changes the index status; it does not replace the file.
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: Before submitting
+      options:
+        - label: "I have confirmed that this game and translation are accepted into the library, and I do not have a corrected file to submit."
+          required: true
+        - label: "I have read the entire contribution guide and understand this form and what happens after submission."
+          required: true
   - type: input
     id: game_name
     attributes:
       label: Game name
-      description: Use the Steam store name. If the store name is not Chinese, you may append a Chinese translation after a space.
+      description: "Use the actual Steam store name. If there is no official Simplified Chinese name, you may append a Chinese translation after a space."
       placeholder: Steam store name optional translated name
     validations:
       required: true
@@ -21,7 +30,7 @@ body:
     id: app_id
     attributes:
       label: Steam app ID
-      description: Must already exist in the accepted library index.
+      description: "Enter the numeric App ID of a game already accepted into the library."
       placeholder: "123456"
     validations:
       required: true
@@ -29,7 +38,7 @@ body:
     id: error_type
     attributes:
       label: Issue type
-      description: Select the option that best matches the problem.
+      description: "Choose the observed issue: outdated means changed achievements after an update; may not work means installation or display problems."
       options:
         - File may be outdated
         - File may not work
@@ -39,7 +48,7 @@ body:
     id: reason
     attributes:
       label: Issue details
-      description: For outdated files, include update or achievement-change evidence. For files that may not work, include replacement steps, observed behavior, and environment details.
+      description: "Describe what happened and when. For outdated files provide evidence of achievement changes; for ineffective files include client version, reproduction steps, and observed results."
       placeholder: Describe the evidence.
     validations:
       required: true
@@ -47,5 +56,5 @@ body:
     id: reference
     attributes:
       label: Reference or source
-      description: Steam news, update notes, screenshots, discussion links, or local file timestamp. Leave blank if unavailable.
+      description: "Optional. Add an update announcement, screenshot, discussion link, or local file timestamp."
       placeholder: https://store.steampowered.com/news/app/123456/

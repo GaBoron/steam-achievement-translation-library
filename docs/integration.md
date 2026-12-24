@@ -1,6 +1,6 @@
 # 数据接入指南
 
-[返回首页](../README.md) · [English](#english)
+[返回首页](../README.md)
 
 本指南面向读取社区译本的客户端开发者。公开接口是 `index-v2.json` 与其引用的 `files/` 文件，可匿名读取，无需密钥或 fork。文本结构见 [翻译 JSON 格式](translation-json.md)，浏览译本使用 [网站](https://gaboron.github.io/steam-achievement-translation-library/?lang=zh)。
 
@@ -136,42 +136,3 @@ for api_name, achievement in text["achievements"].items():
 ```
 
 生产客户端还需处理限流、重试、完整格式验证、缓存与界面转义。展示时保留贡献者和翻译库来源链接，遵守 [LICENSE.md](../LICENSE.md) 中适用于译文和第三方内容的条款；修改译文时也应保留相应说明。
-
-## English
-
-[Home](../README_EN.md)
-
-This guide is for client developers consuming community translations. The public interface is `index-v2.json` and its referenced `files/` data, available anonymously without a key or fork. See the [JSON format](translation-json.md#english) for text structure and the [website](https://gaboron.github.io/steam-achievement-translation-library/?lang=en) for browsing.
-
-### Select a game, variant, and artifact
-
-Catalog `version` is `2`. `games` is keyed by string App ID, with each game's `variants` keyed by variant ID. Use keys, not object order. Clients may tolerate additional metadata but must stop applying unsupported versions, unknown artifact types, or entries missing required fields.
-
-Game fields are `name`, GitHub usernames in `contributors`, ISO 8601 `submitted_at` and `updated_at`, and `variants`. Optional `status` is `current`, `possibly_ineffective`, or `outdated`, defaulting to `current`.
-
-There are 1–16 variants, including `default`. IDs match `[a-z0-9][a-z0-9-]{0,63}`. A variant is not a language: each has its own sorted, unique Steam `languages` and `achievements` count. Multi-variant entries have bilingual `label` and optional `description` fields identifying their scope; a single variant may omit its label.
-
-| Artifact | Metadata and validation |
-| --- | --- |
-| BIN (`format` omitted or `bin`) | Download `.bin`; verify its raw byte count and hash against top-level `size` and `sha256` |
-| BIN-derived JSON | Download `.json` if declared; require `json.version == 1`, verify `json.size` and text metadata, and match `source_sha256` to the BIN's `variant.sha256` |
-| Standalone JSON (`format: "json"`) | No BIN or top-level BIN `size`/`sha256`; require `json.version == 2` and verify the JSON's own bytes against `json.size` and `json.sha256`, then its text metadata |
-
-Format 1 `source_sha256` identifies the BIN, not the JSON's own hash. Do not invent BIN metadata for JSON-only variants or install JSON as BIN.
-
-### Fetch one consistent snapshot
-
-The curl examples above support one-off reads from `main`. For consistent multi-file downloads or caching, resolve `main` to a full commit SHA using the [GitHub Commit API](https://docs.github.com/en/rest/commits/commits#get-a-commit), then use that SHA for the catalog and every downloaded file, including CDN requests. Download only files declared in the catalog.
-
-Replace a cached group only after all files pass validation. Retain validated caches on failure and use conditional requests for update checks. If a direct `main` read races with publication, fetch the catalog and files again. Derive store links from the App ID. Pending `submission.json` proposals are not a public client interface.
-
-### Check before applying
-
-Each BIN or JSON is limited to 32 MiB. Published JSON uses UTF-8, LF, and a final newline. Measure received bytes before decoding or reserializing. JSON format version, app and variant IDs, the full language list, and achievement count must match the selected catalog variant, followed by the artifact-specific checks above.
-
-Match text by `(app_id, API name, language)` and preserve empty fields. Apply the full [JSON contract](translation-json.md#english). Display `possibly_ineffective` and `outdated` status; `current` is a library status, not guaranteed compatibility in every Steam environment. Missing files or languages, unknown formats, timeouts, and failed checks stop application of the download while retaining a working cache. Display JSON has no unlock state, progress, icons, or complete nodes for writing a BIN.
-
-> [!IMPORTANT]
-> Standalone format 2 requires support for JSON-only catalog entries. SATLI lite 0.2.0+ supports formats 1 and 2. Versions 0.1.x support only format 1 and may reject an entire catalog containing JSON-only entries; upgrade first. Other clients must be checked against their released support.
-
-The standard-library Python example above demonstrates a pinned snapshot, artifact-specific checks, and selected-language text access. It does not implement installation, a complete schema validator, or caching. Production clients also need rate-limit, retry, validation, cache, and UI-escaping handling. Retain contributor attribution and a library source link, follow the applicable translation and third-party terms in [LICENSE.md](../LICENSE.md), and keep notices of changes when modifying translations.
