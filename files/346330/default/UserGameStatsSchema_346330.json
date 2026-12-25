@@ -1,0 +1,1628 @@
+{
+  "version": 2,
+  "app_id": "346330",
+  "variant_id": "default",
+  "languages": [
+    "english",
+    "schinese",
+    "tchinese"
+  ],
+  "achievements": {
+    "ACH_LEVEL_5": {
+      "translations": {
+        "english": {
+          "name": "Getting Started",
+          "description": "Reach level 5"
+        },
+        "schinese": {
+          "name": "初出茅庐",
+          "description": "达到 5 级"
+        },
+        "tchinese": {
+          "name": "初出茅廬",
+          "description": "達到5級"
+        }
+      }
+    },
+    "ACH_ZOMBIE_FIRST_BLOOD": {
+      "translations": {
+        "english": {
+          "name": "I have plans for you!",
+          "description": "Your first zombie kill"
+        },
+        "schinese": {
+          "name": "开斋！",
+          "description": "杀死第一只丧尸"
+        },
+        "tchinese": {
+          "name": "開齋!",
+          "description": "殺死第一隻喪屍"
+        }
+      }
+    },
+    "ACH_SURVIVOR_CAPTURE_BRIEFCASE": {
+      "translations": {
+        "english": {
+          "name": "I wonder what's inside...",
+          "description": "Get the briefcase"
+        },
+        "schinese": {
+          "name": "内有乾坤",
+          "description": "拿到公文包"
+        },
+        "tchinese": {
+          "name": "內有乾坤",
+          "description": "拿到公事包"
+        }
+      }
+    },
+    "ACH_SURVIVOR_KILL_FRED": {
+      "translations": {
+        "english": {
+          "name": "David VS Goliath",
+          "description": "Kill Fred"
+        },
+        "schinese": {
+          "name": "进击的巨人",
+          "description": "杀死费特（Fred）"
+        },
+        "tchinese": {
+          "name": "進擊巨人",
+          "description": "殺死費特(Fred)"
+        }
+      }
+    },
+    "ACH_ZOMBIE_KILL_HUMAN": {
+      "translations": {
+        "english": {
+          "name": "A fresh kill",
+          "description": "Kill a human"
+        },
+        "schinese": {
+          "name": "嗜血",
+          "description": "杀死一名人类"
+        },
+        "tchinese": {
+          "name": "嗜血",
+          "description": "殺死一個人類"
+        }
+      }
+    },
+    "ACH_SURVIVOR_KILL_25_ZOMBIES": {
+      "translations": {
+        "english": {
+          "name": "Advancing",
+          "description": "Kill 25 zombies"
+        },
+        "schinese": {
+          "name": "陆续有来",
+          "description": "杀死 25 只丧尸"
+        },
+        "tchinese": {
+          "name": "陸續有來",
+          "description": "殺死25隻喪屍"
+        }
+      }
+    },
+    "ACH_SURVIVOR_KILL_100_ZOMBIES": {
+      "translations": {
+        "english": {
+          "name": "Confidence",
+          "description": "Kill 100 zombies"
+        },
+        "schinese": {
+          "name": "进步神速",
+          "description": "杀死 100 只丧尸"
+        },
+        "tchinese": {
+          "name": "進步神速",
+          "description": "殺死100隻喪屍"
+        }
+      }
+    },
+    "ACH_SURVIVOR_KILL_1000_ZOMBIES": {
+      "translations": {
+        "english": {
+          "name": "You just stay there... I'm about to...",
+          "description": "Kill 1,000 zombies"
+        },
+        "schinese": {
+          "name": "杀尸如麻",
+          "description": "杀死 1000 只丧尸"
+        },
+        "tchinese": {
+          "name": "殺屍如麻",
+          "description": "殺死1000隻喪屍"
+        }
+      }
+    },
+    "ACH_SURVIVOR_KILL_20000_ZOMBIES": {
+      "translations": {
+        "english": {
+          "name": "Left 4 Dead",
+          "description": "Kill 20,000 zombies"
+        },
+        "schinese": {
+          "name": "赶尽杀绝",
+          "description": "杀死 20000 只丧尸"
+        },
+        "tchinese": {
+          "name": "趕盡殺絕",
+          "description": "殺死20000隻喪屍"
+        }
+      }
+    },
+    "ACH_SKILL_PERK_ROCKET": {
+      "translations": {
+        "english": {
+          "name": "Escape your fate",
+          "description": "Activate the Reality Phase special"
+        },
+        "schinese": {
+          "name": "健步如飞",
+          "description": "发动大招：玲珑浮凸"
+        },
+        "tchinese": {
+          "name": "健步如飛",
+          "description": "發動大絕:玲瓏浮凸"
+        }
+      }
+    },
+    "ACH_GM_SURVIVAL_PROPANE": {
+      "translations": {
+        "english": {
+          "name": "Is this safe?",
+          "description": "Kill someone with a propane tank"
+        },
+        "schinese": {
+          "name": "阿盖达",
+          "description": "用丙烷罐炸死一名敌人"
+        },
+        "tchinese": {
+          "name": "阿蓋達",
+          "description": "用油桶炸飛一名敵人"
+        }
+      }
+    },
+    "ACH_WEAPON_AXE": {
+      "translations": {
+        "english": {
+          "name": "May I axe you a question?",
+          "description": "Get 50 kills with the axe"
+        },
+        "schinese": {
+          "name": "大刀阔斧",
+          "description": "用斧头击杀 50 名敌人"
+        },
+        "tchinese": {
+          "name": "大刀闊斧",
+          "description": "用斧頭殺死50人"
+        }
+      }
+    },
+    "ACH_WEAPON_KNIFE": {
+      "translations": {
+        "english": {
+          "name": "I told you it was sharp",
+          "description": "Get 35 kills with the combat knife"
+        },
+        "schinese": {
+          "name": "锋芒毕露",
+          "description": "用战斗刀击杀 35 名敌人"
+        },
+        "tchinese": {
+          "name": "鋒芒畢露",
+          "description": "刀殺35人"
+        }
+      }
+    },
+    "ACH_WEAPON_GRENADE_FAIL": {
+      "translations": {
+        "english": {
+          "name": "Is it too late to holster?",
+          "description": "Don't throw the grenade just yet!"
+        },
+        "schinese": {
+          "name": "覆水难收",
+          "description": "拔开手榴弹拉环却没扔出去"
+        },
+        "tchinese": {
+          "name": "潑水難收",
+          "description": "拔開了手榴彈拉環但不扔出"
+        }
+      }
+    },
+    "ACH_LEVEL_50": {
+      "translations": {
+        "english": {
+          "name": "Overpower",
+          "description": "Reach level 50"
+        },
+        "schinese": {
+          "name": "小有名气",
+          "description": "达到 50 级"
+        },
+        "tchinese": {
+          "name": "小有名氣",
+          "description": "達到50級"
+        }
+      }
+    },
+    "ACH_WEP_DOUBLEBARREL": {
+      "translations": {
+        "english": {
+          "name": "Boom-Stick Time",
+          "description": "Get 200 kills with the Double Barrel"
+        },
+        "schinese": {
+          "name": "双管齐下",
+          "description": "用双管霰弹枪击杀 200 名敌人"
+        },
+        "tchinese": {
+          "name": "雙管齊下",
+          "description": "用雙管散彈殺200人"
+        }
+      }
+    },
+    "ACH_WEP_SLEDGE": {
+      "translations": {
+        "english": {
+          "name": "Ban Hammer",
+          "description": "Get 280 kills with the Sledgehammer"
+        },
+        "schinese": {
+          "name": "封禁之锤",
+          "description": "用大锤击杀 280 名敌人"
+        },
+        "tchinese": {
+          "name": "Ban Hammer",
+          "description": "用大錘殺280人"
+        }
+      }
+    },
+    "ACH_WEP_MACHETE": {
+      "translations": {
+        "english": {
+          "name": "Dismemberment",
+          "description": "Get 280 kills with the Machete"
+        },
+        "schinese": {
+          "name": "圆月弯刀",
+          "description": "用砍刀击杀 280 名敌人"
+        },
+        "tchinese": {
+          "name": "圓月彎刀",
+          "description": "用彎刀殺280人"
+        }
+      }
+    },
+    "ACH_WEP_AK74": {
+      "translations": {
+        "english": {
+          "name": "Kalashnikorv",
+          "description": "Get 300 kills with the AK-74"
+        },
+        "schinese": {
+          "name": "俄国名枪",
+          "description": "用 AK-74 击杀 300 名敌人"
+        },
+        "tchinese": {
+          "name": "俄國名槍",
+          "description": "用AK74殺300人"
+        }
+      }
+    },
+    "ACH_WEP_EXPLOSIVE": {
+      "translations": {
+        "english": {
+          "name": "DANGER: Explosive material!",
+          "description": "Get 200 kills with any explosive material"
+        },
+        "schinese": {
+          "name": "爆破专家",
+          "description": "用任意爆炸物击杀 200 名敌人"
+        },
+        "tchinese": {
+          "name": "爆破專家",
+          "description": "用爆炸品殺200人"
+        }
+      }
+    },
+    "ACH_ENDGAME_NOFIREARMS": {
+      "translations": {
+        "english": {
+          "name": "Specialist",
+          "description": "Survive an entire game in Arena without using any firearms"
+        },
+        "schinese": {
+          "name": "刀光剑影",
+          "description": "在竞技场模式中不借助任何枪械撑过一整局"
+        },
+        "tchinese": {
+          "name": "刀光劍影",
+          "description": "不用任何槍械完全一章"
+        }
+      }
+    },
+    "ACH_WEP_DEAGLE": {
+      "translations": {
+        "english": {
+          "name": "Dangerous Eagle",
+          "description": "Get 200 kills with the Desert Eagle"
+        },
+        "schinese": {
+          "name": "危险的鹰",
+          "description": "用沙漠之鹰击杀 200 名敌人"
+        },
+        "tchinese": {
+          "name": "Juan Deag",
+          "description": "用沙漠之鷹手槍殺200人"
+        }
+      }
+    },
+    "ACH_WEP_BERETTA": {
+      "translations": {
+        "english": {
+          "name": "Slippery Slide",
+          "description": "Get 150 kills with the Beretta"
+        },
+        "schinese": {
+          "name": "打手枪",
+          "description": "用贝瑞塔手枪击杀 150 名敌人"
+        },
+        "tchinese": {
+          "name": "打手槍",
+          "description": "用貝瑞塔手槍殺150人"
+        }
+      }
+    },
+    "ACH_WEP_GLOCK": {
+      "translations": {
+        "english": {
+          "name": "Eight 'o Glock",
+          "description": "Get 200 kills with the Glock17"
+        },
+        "schinese": {
+          "name": "格洛克",
+          "description": "用格洛克 17 手枪击杀 200 名敌人"
+        },
+        "tchinese": {
+          "name": "格洛克",
+          "description": "用GLOCK手槍殺200人"
+        }
+      }
+    },
+    "ACH_WEP_DUAL": {
+      "translations": {
+        "english": {
+          "name": "Double the gun, double the fun",
+          "description": "Get 500 kills with any dual weapon"
+        },
+        "schinese": {
+          "name": "英雄本色",
+          "description": "用任意双持武器击杀 500 名敌人"
+        },
+        "tchinese": {
+          "name": "英雄本色",
+          "description": "用任何雙槍殺500人"
+        }
+      }
+    },
+    "ACH_WEP_WINCHESTER": {
+      "translations": {
+        "english": {
+          "name": "But it's not loaded Shaun!",
+          "description": "Get total of 240 kills with the Winchester"
+        },
+        "schinese": {
+          "name": "西部牛仔",
+          "description": "用温彻斯特步枪累计击杀 240 名敌人"
+        },
+        "tchinese": {
+          "name": "西部牛仔",
+          "description": "用溫徹斯特步槍殺240人"
+        }
+      }
+    },
+    "ACH_WEP_FAMAS": {
+      "translations": {
+        "english": {
+          "name": "Bon jour",
+          "description": "Get 240 kills with the Famas"
+        },
+        "schinese": {
+          "name": "法国特产",
+          "description": "用 FAMAS 步枪击杀 240 名敌人"
+        },
+        "tchinese": {
+          "name": "法國特產",
+          "description": "用FAMAS步槍殺240人"
+        }
+      }
+    },
+    "ACH_WEP_G36C": {
+      "translations": {
+        "english": {
+          "name": "Where's your head at?",
+          "description": "Get 300 kills with the G36c"
+        },
+        "schinese": {
+          "name": "德意志科技",
+          "description": "用 G36C 步枪击杀 300 名敌人"
+        },
+        "tchinese": {
+          "name": "德意志科技",
+          "description": "用G36C步槍殺300人"
+        }
+      }
+    },
+    "ACH_WEP_UZI": {
+      "translations": {
+        "english": {
+          "name": "Uzi the man?",
+          "description": "Get 300 kills with the Uzi"
+        },
+        "schinese": {
+          "name": "横冲直撞",
+          "description": "用乌兹冲锋枪击杀 300 名敌人"
+        },
+        "tchinese": {
+          "name": "橫衝直撞",
+          "description": "用UZI衝鋒槍殺300人"
+        }
+      }
+    },
+    "ACH_WEP_HKMP5": {
+      "translations": {
+        "english": {
+          "name": "Machinenpistole",
+          "description": "Get 300 kills with the HK MP5"
+        },
+        "schinese": {
+          "name": "CS 经典",
+          "description": "用 MP5 冲锋枪击杀 300 名敌人"
+        },
+        "tchinese": {
+          "name": "CS經典",
+          "description": "用MP5衝鋒槍殺300人"
+        }
+      }
+    },
+    "ACH_WEP_HKMP7": {
+      "translations": {
+        "english": {
+          "name": "Shooter Mcgavin",
+          "description": "Get 300 kills with the HK MP7"
+        },
+        "schinese": {
+          "name": "密集式攻击",
+          "description": "用 MP7 冲锋枪击杀 300 名敌人"
+        },
+        "tchinese": {
+          "name": "密集式攻擊",
+          "description": "用MP7衝鋒槍殺300人"
+        }
+      }
+    },
+    "ACH_WEP_700": {
+      "translations": {
+        "english": {
+          "name": "Hunting season",
+          "description": "Get 150 kills with the Remington 700"
+        },
+        "schinese": {
+          "name": "打猎",
+          "description": "用雷明顿 700 步枪击杀 150 名敌人"
+        },
+        "tchinese": {
+          "name": "打獵",
+          "description": "用雷明登700步槍殺200人"
+        }
+      }
+    },
+    "ACH_WEP_MINIGUN": {
+      "translations": {
+        "english": {
+          "name": "Zombie Slaughter House",
+          "description": "Get 12,000 kills with the Minigun"
+        },
+        "schinese": {
+          "name": "横扫千军",
+          "description": "用转管机枪（Minigun）击杀 12000 名敌人"
+        },
+        "tchinese": {
+          "name": "橫掃千軍",
+          "description": "用迷你砲Minigun殺12000人"
+        }
+      }
+    },
+    "ACH_WEP_BASEBALLBAT": {
+      "translations": {
+        "english": {
+          "name": "Baseball Bat Boy",
+          "description": "Get 80 kills with a Baseball Bat"
+        },
+        "schinese": {
+          "name": "三振出局",
+          "description": "用棒球棍击杀 80 名敌人"
+        },
+        "tchinese": {
+          "name": "三振出局",
+          "description": "用棒球棍殺80人"
+        }
+      }
+    },
+    "ACH_WEP_FISTS": {
+      "translations": {
+        "english": {
+          "name": "My fist, your face",
+          "description": "Get 100 kills with the fists"
+        },
+        "schinese": {
+          "name": "拳王",
+          "description": "用拳头击杀 100 名敌人"
+        },
+        "tchinese": {
+          "name": "拳王",
+          "description": "用拳頭殺100人"
+        }
+      }
+    },
+    "ACH_SECRET_GIVEALL": {
+      "translations": {
+        "english": {
+          "name": "Give me everything!",
+          "description": "and you get nothing instead.."
+        },
+        "schinese": {
+          "name": "打劫！",
+          "description": "结果你空手而回"
+        },
+        "tchinese": {
+          "name": "打劫!",
+          "description": "空手而回"
+        }
+      }
+    },
+    "ACH_SECRET_TFO": {
+      "translations": {
+        "english": {
+          "name": "Schienzel",
+          "description": "At least he ain't a zombie"
+        },
+        "schinese": {
+          "name": "Schienzel",
+          "description": "至少他不是丧尸"
+        },
+        "tchinese": {
+          "name": "Schienzel",
+          "description": "至少他不是喪屍"
+        }
+      }
+    },
+    "ACH_GM_ARENA_WIN": {
+      "translations": {
+        "english": {
+          "name": "Gladiator",
+          "description": "Win a match in the Arena"
+        },
+        "schinese": {
+          "name": "角斗士",
+          "description": "赢得一场竞技场对局"
+        },
+        "tchinese": {
+          "name": "角鬥士",
+          "description": "嬴得一場Arena模式"
+        }
+      }
+    },
+    "ACH_SECRET_WATCHYOURSTEP": {
+      "translations": {
+        "english": {
+          "name": "Watch your step!",
+          "description": "Jump off the roof on 'The Rooftops'"
+        },
+        "schinese": {
+          "name": "步步惊心",
+          "description": "在 'The Rooftops' 地图上从楼顶跳下去"
+        },
+        "tchinese": {
+          "name": "步步驚心",
+          "description": "一不留神就..."
+        }
+      }
+    },
+    "ACH_LEVEL_100": {
+      "translations": {
+        "english": {
+          "name": "I'm a big boy now!",
+          "description": "Reach Level 100"
+        },
+        "schinese": {
+          "name": "身经百战",
+          "description": "达到 100 级"
+        },
+        "tchinese": {
+          "name": "身經百戰",
+          "description": "達到100級"
+        }
+      }
+    },
+    "ACH_LEVEL_150": {
+      "translations": {
+        "english": {
+          "name": "The Protector",
+          "description": "Reach Level 150"
+        },
+        "schinese": {
+          "name": "老江湖",
+          "description": "达到 150 级"
+        },
+        "tchinese": {
+          "name": "老江湖",
+          "description": "達到150級"
+        }
+      }
+    },
+    "ACH_LEVEL_500": {
+      "translations": {
+        "english": {
+          "name": "The Final Solution",
+          "description": "Reach Level 500"
+        },
+        "schinese": {
+          "name": "终极战士",
+          "description": "达到 500 级"
+        },
+        "tchinese": {
+          "name": "終極戰士",
+          "description": "達到500級"
+        }
+      }
+    },
+    "ACH_LEVEL_350": {
+      "translations": {
+        "english": {
+          "name": "The Survivalist",
+          "description": "Reach Level 350"
+        },
+        "schinese": {
+          "name": "大名鼎鼎",
+          "description": "达到 350 级"
+        },
+        "tchinese": {
+          "name": "大名鼎鼎",
+          "description": "達到350級"
+        }
+      }
+    },
+    "ACH_WEP_870": {
+      "translations": {
+        "english": {
+          "name": "Cock that bastard!",
+          "description": "Get 210 kills with the Remington 870"
+        },
+        "schinese": {
+          "name": "分散投资",
+          "description": "用雷明顿 870 霰弹枪击杀 210 名敌人"
+        },
+        "tchinese": {
+          "name": "分散投資",
+          "description": "用雷明登700散彈槍殺210人"
+        }
+      }
+    },
+    "ACH_WEP_BRICK": {
+      "translations": {
+        "english": {
+          "name": "I LOVE MY BRICK",
+          "description": "Find the brick and kill a zombie by throwing it with the right mouse button"
+        },
+        "schinese": {
+          "name": "我爱我的砖头！",
+          "description": "找到砖头，用鼠标右键把它扔出去砸死一只丧尸"
+        },
+        "tchinese": {
+          "name": "I LOVE MY BRICK",
+          "description": "找到磚頭，用滑鼠右鍵把它扔出去砸死一隻喪屍"
+        }
+      }
+    },
+    "ACH_SECRET_TURTLE": {
+      "translations": {
+        "english": {
+          "name": "Turtle Lover",
+          "description": "You can't stop this hump train"
+        },
+        "schinese": {
+          "name": "海龟爱好者",
+          "description": "你挡不住这列驼峰列车"
+        },
+        "tchinese": {
+          "name": "Turtle Lover",
+          "description": "You can't stop this hump train"
+        }
+      }
+    },
+    "ACH_TUTORIAL_COMPLETE": {
+      "translations": {
+        "english": {
+          "name": "Noob Camp",
+          "description": "Complete The tutorial"
+        },
+        "schinese": {
+          "name": "初露锋芒",
+          "description": "完成教程"
+        },
+        "tchinese": {
+          "name": "初露鋒芒",
+          "description": "完成教學"
+        }
+      }
+    },
+    "ACH_MAP_ROOFTOP": {
+      "translations": {
+        "english": {
+          "name": "No Mercy",
+          "description": "Complete the 'The Rooftops' with 4 or more people"
+        },
+        "schinese": {
+          "name": "泰山之巅",
+          "description": "与 4 名或更多玩家一起完成 'The Rooftops'"
+        },
+        "tchinese": {
+          "name": "泰山之巔",
+          "description": "在4名玩家或以上，完成'The Rooftops' "
+        }
+      }
+    },
+    "ACH_MAP_COLOSSEUM": {
+      "translations": {
+        "english": {
+          "name": "The Champion",
+          "description": "Complete 'Colosseum' with 4 or more people"
+        },
+        "schinese": {
+          "name": "生还者",
+          "description": "与 4 名或更多玩家一起完成 'Colosseum'"
+        },
+        "tchinese": {
+          "name": "生還者",
+          "description": "在4名玩家或以上，完成 'Colosseum' "
+        }
+      }
+    },
+    "ACH_MAP_LASTSTAND": {
+      "translations": {
+        "english": {
+          "name": "Lastman standing",
+          "description": "Complete 'Laststand' with 4 or more people"
+        },
+        "schinese": {
+          "name": "绝地逢生",
+          "description": "与 4 名或更多玩家一起完成 'Laststand'"
+        },
+        "tchinese": {
+          "name": "絕地逢生",
+          "description": "在4名玩家或以上，完成 'Laststand' "
+        }
+      }
+    },
+    "ACH_MAP_BARRACKS_ARENA": {
+      "translations": {
+        "english": {
+          "name": "Footsoldier",
+          "description": "Complete 'Barracks' with 4 or more people"
+        },
+        "schinese": {
+          "name": "风声鹤唳",
+          "description": "与 4 名或更多玩家一起完成 'Barracks'"
+        },
+        "tchinese": {
+          "name": "風聲鶴唳",
+          "description": "在4名玩家或以上，完成 'Barracks"
+        }
+      }
+    },
+    "ACH_WEP_HATCHET": {
+      "translations": {
+        "english": {
+          "name": "HERE'S JONNY",
+          "description": " Get 120 kills with the Hatchet"
+        },
+        "schinese": {
+          "name": "闪灵之斧",
+          "description": "用短斧击杀 120 名敌人"
+        },
+        "tchinese": {
+          "name": "閃靈之斧",
+          "description": "用短斧殺120人"
+        }
+      }
+    },
+    "ACH_MAP_CARGO": {
+      "translations": {
+        "english": {
+          "name": "Heavyload",
+          "description": "Complete 'Cargo' with 4 or more people"
+        },
+        "schinese": {
+          "name": "杀人越货",
+          "description": "与 4 名或更多玩家一起完成 'Cargo'"
+        },
+        "tchinese": {
+          "name": "殺人越貨",
+          "description": "在4名玩家或以上，完成 'Cargo'"
+        }
+      }
+    },
+    "ACH_WEP_MAC11": {
+      "translations": {
+        "english": {
+          "name": "Sprayer Mc'elleven",
+          "description": "Get 300 kills with the MAC11"
+        },
+        "schinese": {
+          "name": "扫射麦克十一",
+          "description": "用 MAC11 击杀 300 名敌人"
+        },
+        "tchinese": {
+          "name": "掃射麥克十一",
+          "description": "用MAC11殺300人"
+        }
+      }
+    },
+    "ACH_MAP_TERMOIL": {
+      "translations": {
+        "english": {
+          "name": "Turmoil",
+          "description": "Complete 'Termoil' with 4 or more people"
+        },
+        "schinese": {
+          "name": "动荡不安",
+          "description": "与 4 名或更多玩家一起完成 'Termoil'"
+        },
+        "tchinese": {
+          "name": "動盪不安",
+          "description": "在4名玩家或以上，完成 'Termoil'"
+        }
+      }
+    },
+    "ACH_MAP_SWAMPTROUBLE": {
+      "translations": {
+        "english": {
+          "name": "Get out of my swamp!",
+          "description": "Complete 'Swamp Trouble' Arena with 4 or more people"
+        },
+        "schinese": {
+          "name": "滚出我的沼泽！",
+          "description": "与 4 名或更多玩家一起完成 'Swamp Trouble'（竞技场模式）"
+        },
+        "tchinese": {
+          "name": "滾出我的沼澤！",
+          "description": "在4名玩家或以上，完成 'Swamp Trouble'（Arena模式）"
+        }
+      }
+    },
+    "ACH_MAP_DEVILSCRYPT": {
+      "translations": {
+        "english": {
+          "name": "Tomb Raider",
+          "description": "Complete 'Devils Crypt' with 4 or more people"
+        },
+        "schinese": {
+          "name": "古墓丽影",
+          "description": "与 4 名或更多玩家一起完成 'Devils Crypt'"
+        },
+        "tchinese": {
+          "name": "古墓奇兵",
+          "description": "在4名玩家或以上，完成 'Devils Crypt'"
+        }
+      }
+    },
+    "ACH_OBJ_NOFIREARMS": {
+      "translations": {
+        "english": {
+          "name": "Guns are for pussies",
+          "description": "Survive an entire game in Objective without using any firearms"
+        },
+        "schinese": {
+          "name": "枪是给怂包用的",
+          "description": "在目标模式中不借助任何枪械撑过一整局"
+        },
+        "tchinese": {
+          "name": "槍是給膽小鬼用的",
+          "description": "在Objective模式中不用任何槍械撐過一整場遊戲"
+        }
+      }
+    },
+    "ACH_MAP_SALVAGE": {
+      "translations": {
+        "english": {
+          "name": "King of the Junkyard!",
+          "description": "Complete 'Salvage' with 4 or more people"
+        },
+        "schinese": {
+          "name": "废品场之王！",
+          "description": "与 4 名或更多玩家一起完成 'Salvage'"
+        },
+        "tchinese": {
+          "name": "廢物場之王！",
+          "description": "在4名玩家或以上，完成 'Salvage'"
+        }
+      }
+    },
+    "ACH_MAP_CARNAGE": {
+      "translations": {
+        "english": {
+          "name": "Cybercon's Ground Zero",
+          "description": "Complete 'Carnage' with 4 or more people"
+        },
+        "schinese": {
+          "name": "赛博康的爆炸中心",
+          "description": "与 4 名或更多玩家一起完成 'Carnage'"
+        },
+        "tchinese": {
+          "name": "賽博康的爆炸中心",
+          "description": "在4名玩家或以上，完成 'Carnage'"
+        }
+      }
+    },
+    "ACH_MAP_COLTEC_A": {
+      "translations": {
+        "english": {
+          "name": "Chernobyl Diaries",
+          "description": "Complete 'Coltec: Arena' with 4 or more people"
+        },
+        "schinese": {
+          "name": "切尔诺贝利日记",
+          "description": "与 4 名或更多玩家一起完成 'Coltec: Arena'"
+        },
+        "tchinese": {
+          "name": "切爾諾貝爾日記",
+          "description": "在4名玩家或以上，完成 'Coltec: Arena'"
+        }
+      }
+    },
+    "ACH_MAP_MECKLENBURG": {
+      "translations": {
+        "english": {
+          "name": "A New Dawn",
+          "description": "Complete 'Mecklenburg' with 4 or more people"
+        },
+        "schinese": {
+          "name": "新的黎明",
+          "description": "与 4 名或更多玩家一起完成 'Mecklenburg'"
+        },
+        "tchinese": {
+          "name": "新的黎明",
+          "description": "在4名玩家或以上，完成 'Mecklenburg'"
+        }
+      }
+    },
+    "ACH_WEP_BENELLIM4": {
+      "translations": {
+        "english": {
+          "name": "Cock it faster!",
+          "description": "Get 275 kills with the Benelli-M4"
+        },
+        "schinese": {
+          "name": "上膛再快点！",
+          "description": "用贝内利 M4 击杀 275 名敌人"
+        },
+        "tchinese": {
+          "name": "上膛再快點！",
+          "description": "用貝內利M4殺275人"
+        }
+      }
+    },
+    "ACH_WEP_FLAMETHROWER": {
+      "translations": {
+        "english": {
+          "name": "Ooof, can you smell that?",
+          "description": "Get 340 kills with the Flamethrower"
+        },
+        "schinese": {
+          "name": "哎哟，你闻到那味儿了吗？",
+          "description": "用火焰喷射器击杀 340 名敌人"
+        },
+        "tchinese": {
+          "name": "噢，你聞到那陣味了嗎？",
+          "description": "用火焰噴射器殺340人"
+        }
+      }
+    },
+    "ACH_WEP_BRICKED": {
+      "translations": {
+        "english": {
+          "name": "BRICKED to death!",
+          "description": "Get 99 kills with the Brick"
+        },
+        "schinese": {
+          "name": "被砖头砸死！",
+          "description": "用砖头击杀 99 名敌人"
+        },
+        "tchinese": {
+          "name": "被磚頭砸死！",
+          "description": "用磚頭殺99人"
+        }
+      }
+    },
+    "ACH_WEP_TRICKSTER": {
+      "translations": {
+        "english": {
+          "name": "Bruce Lee would be proud!",
+          "description": "Get 35 kills by kicking"
+        },
+        "schinese": {
+          "name": "李小龙会为你骄傲！",
+          "description": "用踢击击杀 35 名敌人"
+        },
+        "tchinese": {
+          "name": "李小龍會為你驕傲！",
+          "description": "用踢擊殺35人"
+        }
+      }
+    },
+    "ACH_MAP_COMPOUND": {
+      "translations": {
+        "english": {
+          "name": "Nostalgic Factories",
+          "description": "Complete 'Compound' with 4 or more people"
+        },
+        "schinese": {
+          "name": "怀旧工厂",
+          "description": "与 4 名或更多玩家一起完成 'Compound'"
+        },
+        "tchinese": {
+          "name": "懷舊工廠",
+          "description": "在4名玩家或以上，完成 'Compound'"
+        }
+      }
+    },
+    "ACH_MAP_ISLAND_A": {
+      "translations": {
+        "english": {
+          "name": "Island of Dread",
+          "description": "Complete 'Island' with 4 or more people"
+        },
+        "schinese": {
+          "name": "恐惧之岛",
+          "description": "与 4 名或更多玩家一起完成 'Island'"
+        },
+        "tchinese": {
+          "name": "恐懼之島",
+          "description": "在4名玩家或以上，完成 'Island'"
+        }
+      }
+    },
+    "ACH_QUEST_PROG_5": {
+      "translations": {
+        "english": {
+          "name": "Fetching more than just milk",
+          "description": "Complete 5 quests"
+        },
+        "schinese": {
+          "name": "不止是跑腿买牛奶",
+          "description": "完成 5 个任务"
+        },
+        "tchinese": {
+          "name": "不止是跑腿買牛奶",
+          "description": "完成5個任務"
+        }
+      }
+    },
+    "ACH_QUEST_PROG_25": {
+      "translations": {
+        "english": {
+          "name": "Chores, bloody CHORES!",
+          "description": "Complete 25 quests"
+        },
+        "schinese": {
+          "name": "杂活，该死的杂活！",
+          "description": "完成 25 个任务"
+        },
+        "tchinese": {
+          "name": "雜活，該死的雜活！",
+          "description": "完成25個任務"
+        }
+      }
+    },
+    "ACH_RAZ_HEALTH_ADDICT": {
+      "translations": {
+        "english": {
+          "name": "Health Addict",
+          "description": "Use at least 10 healthkits in a single life"
+        },
+        "schinese": {
+          "name": "医疗包成瘾",
+          "description": "在一条命内使用至少 10 个医疗包"
+        },
+        "tchinese": {
+          "name": "醫療包成癮",
+          "description": "在一條命內使用至少10個醫療包"
+        }
+      }
+    },
+    "ACH_RAZ_KUNG_FLU": {
+      "translations": {
+        "english": {
+          "name": "Kung Flu Fighting",
+          "description": "Kick 25, punch 20 and uppercut 15 zombies to death in a single life"
+        },
+        "schinese": {
+          "name": "功夫流感",
+          "description": "在一条命内踢死 25 只、拳击打死 20 只、上勾拳打死 15 只丧尸"
+        },
+        "tchinese": {
+          "name": "功夫流感",
+          "description": "在一條命內踢死25隻、拳擊打死20隻、上勾拳打死15隻喪屍"
+        }
+      }
+    },
+    "ACH_RAZ_MAZELTOV": {
+      "translations": {
+        "english": {
+          "name": "Mazel Tov",
+          "description": "Get 69 headshots in a single life"
+        },
+        "schinese": {
+          "name": "恭喜恭喜",
+          "description": "在一条命内取得 69 次爆头"
+        },
+        "tchinese": {
+          "name": "恭喜恭喜",
+          "description": "在一條命內取得69次爆頭"
+        }
+      }
+    },
+    "ACH_RAZ_SWEEPER": {
+      "translations": {
+        "english": {
+          "name": "Sweeper",
+          "description": "Kill three zombie players with headshots in a single life"
+        },
+        "schinese": {
+          "name": "清道夫",
+          "description": "在一条命内爆头击杀三名丧尸玩家"
+        },
+        "tchinese": {
+          "name": "清道夫",
+          "description": "在一條命內爆頭擊殺三名喪屍玩家"
+        }
+      }
+    },
+    "ACH_RAZ_TRAUMA": {
+      "translations": {
+        "english": {
+          "name": "Head Trauma",
+          "description": "Slice off, or explode at least 250 zombie heads"
+        },
+        "schinese": {
+          "name": "头部创伤",
+          "description": "砍下或炸飞至少 250 只丧尸的脑袋"
+        },
+        "tchinese": {
+          "name": "頭部創傷",
+          "description": "砍下或炸飛至少250隻喪屍的腦袋"
+        }
+      }
+    },
+    "ACH_RAZ_PRESCRIBED_PAIN": {
+      "translations": {
+        "english": {
+          "name": "Prescribed Pain",
+          "description": "Deal a total amount of 1.000.000 damage to your foes!"
+        },
+        "schinese": {
+          "name": "处方之痛",
+          "description": "对敌人造成总计 1,000,000 点伤害！"
+        },
+        "tchinese": {
+          "name": "處方之痛",
+          "description": "對敵人造成總計1,000,000點傷害！"
+        }
+      }
+    },
+    "ACH_MAP_NIGHTCLUB": {
+      "translations": {
+        "english": {
+          "name": "Saturday Clubbin' at xXxHub",
+          "description": "Complete 'Nightclub' with 4 or more people"
+        },
+        "schinese": {
+          "name": "周六去 xXxHub 蹦迪",
+          "description": "与 4 名或更多玩家一起完成 'Nightclub'"
+        },
+        "tchinese": {
+          "name": "週六到xXxHub蒲吧",
+          "description": "在4名玩家或以上，完成 'Nightclub'"
+        }
+      }
+    },
+    "ACH_BANDIT_KILL_500": {
+      "translations": {
+        "english": {
+          "name": "Bandit Massacre!",
+          "description": "Kill 500 bandits"
+        },
+        "schinese": {
+          "name": "土匪大屠杀！",
+          "description": "击杀 500 名土匪"
+        },
+        "tchinese": {
+          "name": "土匪大屠殺！",
+          "description": "殺死500名土匪"
+        }
+      }
+    },
+    "ACH_BANDIT_KILL_1000": {
+      "translations": {
+        "english": {
+          "name": "Psychopathic Tendencies?",
+          "description": "Kill 1,000 bandits"
+        },
+        "schinese": {
+          "name": "精神病倾向？",
+          "description": "击杀 1000 名土匪"
+        },
+        "tchinese": {
+          "name": "精神病傾向？",
+          "description": "殺死1,000名土匪"
+        }
+      }
+    },
+    "ACH_MAP_SWAMPTROUBLE_OBJ": {
+      "translations": {
+        "english": {
+          "name": "A Swampy Adventure",
+          "description": "Complete 'Swamp Trouble' Objective with 4 or more people"
+        },
+        "schinese": {
+          "name": "沼泽历险记",
+          "description": "与 4 名或更多玩家一起完成 'Swamp Trouble'（目标模式）"
+        },
+        "tchinese": {
+          "name": "沼澤歷險記",
+          "description": "在4名玩家或以上，完成 'Swamp Trouble'（Objective模式）"
+        }
+      }
+    },
+    "ACH_MAP_COLTEC_C": {
+      "translations": {
+        "english": {
+          "name": "A Preacher's Demise",
+          "description": "Complete 'Coltec: Objective' with 4 or more people"
+        },
+        "schinese": {
+          "name": "传教士之死",
+          "description": "与 4 名或更多玩家一起完成 'Coltec: Objective'"
+        },
+        "tchinese": {
+          "name": "傳教士之死",
+          "description": "在4名玩家或以上，完成 'Coltec: Objective'"
+        }
+      }
+    },
+    "ACH_MAP_FEVER": {
+      "translations": {
+        "english": {
+          "name": "Cybercon's Area 51",
+          "description": "Complete 'Fever: Objective' with 4 or more people"
+        },
+        "schinese": {
+          "name": "赛博康的 51 区",
+          "description": "与 4 名或更多玩家一起完成 'Fever: Objective'"
+        },
+        "tchinese": {
+          "name": "賽博康的51區",
+          "description": "在4名玩家或以上，完成 'Fever: Objective'"
+        }
+      }
+    },
+    "ACH_MAP_SURGERY_A": {
+      "translations": {
+        "english": {
+          "name": "Hospital of Pain",
+          "description": "Complete 'Surgery' with 4 or more people"
+        },
+        "schinese": {
+          "name": "痛苦医院",
+          "description": "与 4 名或更多玩家一起完成 'Surgery'"
+        },
+        "tchinese": {
+          "name": "痛苦醫院",
+          "description": "在4名玩家或以上，完成 'Surgery'"
+        }
+      }
+    },
+    "ACH_ZOMBIE_KILL_HUMANOIDS": {
+      "translations": {
+        "english": {
+          "name": "Zombie Rampage",
+          "description": "Kill 25 Humans when playing as a zombie"
+        },
+        "schinese": {
+          "name": "丧尸暴走",
+          "description": "扮演丧尸时杀死 25 名人类"
+        },
+        "tchinese": {
+          "name": "喪屍暴走",
+          "description": "扮演喪屍時殺死25名人類"
+        }
+      }
+    },
+    "ACH_SKILL_PERK_GUNSLINGER": {
+      "translations": {
+        "english": {
+          "name": "Shout n Spray!",
+          "description": "Activate the Gunslinger special"
+        },
+        "schinese": {
+          "name": "边喊边射！",
+          "description": "发动大招：枪手"
+        },
+        "tchinese": {
+          "name": "邊喊邊射！",
+          "description": "發動大絕：槍手"
+        }
+      }
+    },
+    "ACH_SKILL_PERK_BLOODRAGE": {
+      "translations": {
+        "english": {
+          "name": "Inner Frenzy",
+          "description": "Activate the Blood Rage special"
+        },
+        "schinese": {
+          "name": "内心狂怒",
+          "description": "发动大招：鲜血之怒"
+        },
+        "tchinese": {
+          "name": "內心狂怒",
+          "description": "發動大絕：鮮血之怒"
+        }
+      }
+    },
+    "ACH_SKILL_PERK_ZOMBIERAGE": {
+      "translations": {
+        "english": {
+          "name": "Anger Issues",
+          "description": "Activate Zombie Rage"
+        },
+        "schinese": {
+          "name": "暴脾气",
+          "description": "发动丧尸之怒"
+        },
+        "tchinese": {
+          "name": "暴脾氣",
+          "description": "發動喪屍之怒"
+        }
+      }
+    },
+    "ACH_SURVIVOR_INFECTED": {
+      "translations": {
+        "english": {
+          "name": "You don't seem to be doing too well, dear",
+          "description": "Become infected"
+        },
+        "schinese": {
+          "name": "亲爱的，你看起来不太妙",
+          "description": "被感染"
+        },
+        "tchinese": {
+          "name": "親愛的，你看起來不太妙",
+          "description": "被感染"
+        }
+      }
+    },
+    "ACH_MAP_DAYCITY": {
+      "translations": {
+        "english": {
+          "name": "The Dead City",
+          "description": "Complete 'Dead City' with 4 or more people"
+        },
+        "schinese": {
+          "name": "死亡之城",
+          "description": "与 4 名或更多玩家一起完成 'Dead City'"
+        },
+        "tchinese": {
+          "name": "死亡之城",
+          "description": "在4名玩家或以上，完成 'Dead City'"
+        }
+      }
+    },
+    "ACH_MAP_AMBIT": {
+      "translations": {
+        "english": {
+          "name": "Summoner's Trouble",
+          "description": "Complete 'Ambit' with 4 or more people"
+        },
+        "schinese": {
+          "name": "召唤师的麻烦",
+          "description": "与 4 名或更多玩家一起完成 'Ambit'"
+        },
+        "tchinese": {
+          "name": "召喚師的麻煩",
+          "description": "在4名玩家或以上，完成 'Ambit'"
+        }
+      }
+    },
+    "ACH_MAP_BACKYARD_A": {
+      "translations": {
+        "english": {
+          "name": "Rat Infestation",
+          "description": "Complete 'Backyard: Arena' with 4 or more people"
+        },
+        "schinese": {
+          "name": "鼠患成灾",
+          "description": "与 4 名或更多玩家一起完成 'Backyard: Arena'"
+        },
+        "tchinese": {
+          "name": "鼠患成災",
+          "description": "在4名玩家或以上，完成 'Backyard: Arena'"
+        }
+      }
+    },
+    "ACH_MAP_MECKLENBURG_A": {
+      "translations": {
+        "english": {
+          "name": "Crash Course",
+          "description": "Complete 'Mecklenburg: Arena' with 4 or more people"
+        },
+        "schinese": {
+          "name": "速成课程",
+          "description": "与 4 名或更多玩家一起完成 'Mecklenburg: Arena'"
+        },
+        "tchinese": {
+          "name": "速成課程",
+          "description": "在4名玩家或以上，完成 'Mecklenburg: Arena'"
+        }
+      }
+    },
+    "ACH_MAP_RISHIKA_A": {
+      "translations": {
+        "english": {
+          "name": "Curse of Rishika",
+          "description": "Complete 'Rishika: Arena' with 4 or more people"
+        },
+        "schinese": {
+          "name": "里希卡的诅咒",
+          "description": "与 4 名或更多玩家一起完成 'Rishika: Arena'"
+        },
+        "tchinese": {
+          "name": "裏希卡的詛咒",
+          "description": "在4名玩家或以上，完成 'Rishika: Arena'"
+        }
+      }
+    },
+    "ACH_MAP_FORGOTTEN_MANSION": {
+      "translations": {
+        "english": {
+          "name": "Manor of Malice",
+          "description": "Complete 'Forgotten Mansion' with 4 or more people"
+        },
+        "schinese": {
+          "name": "恶意庄园",
+          "description": "与 4 名或更多玩家一起完成 'Forgotten Mansion'"
+        },
+        "tchinese": {
+          "name": "惡意莊園",
+          "description": "在4名玩家或以上，完成 'Forgotten Mansion'"
+        }
+      }
+    },
+    "ACH_SURVIVOR_KILL_FRED_HALLOWEEN": {
+      "translations": {
+        "english": {
+          "name": "Fred the Farmer",
+          "description": "Kill Fred during the Halloween event"
+        },
+        "schinese": {
+          "name": "农夫弗雷德",
+          "description": "在万圣节活动期间杀死弗雷德"
+        },
+        "tchinese": {
+          "name": "農夫費特",
+          "description": "在萬聖節活動期間殺死費特"
+        }
+      }
+    },
+    "ACH_TURTLE_RAVAGE": {
+      "translations": {
+        "english": {
+          "name": "Vicious Turtle Love",
+          "description": "Get viciously ravaged by a turtle"
+        },
+        "schinese": {
+          "name": "凶残的海龟之爱",
+          "description": "被海龟狠狠蹂躏"
+        },
+        "tchinese": {
+          "name": "兇殘的海龜之愛",
+          "description": "被海龜狠狠蹂躪"
+        }
+      }
+    },
+    "ACH_MAP_FRED_FARM": {
+      "translations": {
+        "english": {
+          "name": "Fred's Farm",
+          "description": "Complete 'Fred's Farm' with 4 or more people"
+        },
+        "schinese": {
+          "name": "弗雷德的农场",
+          "description": "与 4 名或更多玩家一起完成 'Fred's Farm'"
+        },
+        "tchinese": {
+          "name": "費特的農場",
+          "description": "在4名玩家或以上，完成 'Fred's Farm'"
+        }
+      }
+    },
+    "ACH_WEP_357": {
+      "translations": {
+        "english": {
+          "name": "Magnum Tweeker",
+          "description": "Get 430 kills with the MP-412 REX"
+        },
+        "schinese": {
+          "name": "马格南狂人",
+          "description": "用 MP-412 REX 击杀 430 名敌人"
+        },
+        "tchinese": {
+          "name": "馬格南狂人",
+          "description": "用MP-412 REX殺430人"
+        }
+      }
+    },
+    "ACH_MAP_HOSPITAL": {
+      "translations": {
+        "english": {
+          "name": "Zed Clinic",
+          "description": "Complete 'Hospital' with 4 or more people"
+        },
+        "schinese": {
+          "name": "丧尸诊所",
+          "description": "与 4 名或更多玩家一起完成 'Hospital'"
+        },
+        "tchinese": {
+          "name": "喪屍診所",
+          "description": "在4名玩家或以上，完成 'Hospital'"
+        }
+      }
+    },
+    "ACH_MAP_HALLOWEVE25": {
+      "translations": {
+        "english": {
+          "name": "brain'o'ween 2025",
+          "description": "Complete brain'o'ween 2025 with 4 or more people"
+        },
+        "schinese": {
+          "name": "脑瓜万圣夜 2025",
+          "description": "与 4 名或更多玩家一起完成 brain'o'ween 2025"
+        },
+        "tchinese": {
+          "name": "腦瓜萬聖夜 2025",
+          "description": "在4名玩家或以上，完成 brain'o'ween 2025"
+        }
+      }
+    },
+    "ACH_MAP_HALLOWEVE26": {
+      "translations": {
+        "english": {
+          "name": "brain'o'ween 2026",
+          "description": "Complete brain'o'ween 2026 with 4 or more people"
+        },
+        "schinese": {
+          "name": "脑瓜万圣夜 2026",
+          "description": "与 4 名或更多玩家一起完成 brain'o'ween 2026"
+        },
+        "tchinese": {
+          "name": "腦瓜萬聖夜 2026",
+          "description": "在4名玩家或以上，完成 brain'o'ween 2026"
+        }
+      }
+    }
+  }
+}
