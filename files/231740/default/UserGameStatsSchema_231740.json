@@ -1,0 +1,684 @@
+{
+  "version": 2,
+  "app_id": "231740",
+  "variant_id": "default",
+  "languages": [
+    "english",
+    "schinese",
+    "tchinese"
+  ],
+  "achievements": {
+    "knightspp.achievement.knight": {
+      "translations": {
+        "english": {
+          "name": "Class: Knight",
+          "description": "Unlock the Knight class."
+        },
+        "schinese": {
+          "name": "职业：骑士",
+          "description": "解锁骑士职业"
+        },
+        "tchinese": {
+          "name": "職業：騎士",
+          "description": "解鎖騎士職業"
+        }
+      }
+    },
+    "knightspp.achievement.necromancer": {
+      "translations": {
+        "english": {
+          "name": "Class: Necromancer",
+          "description": "Unlock the Necromancer class."
+        },
+        "schinese": {
+          "name": "职业：死灵法师",
+          "description": "解锁死灵法师职业"
+        },
+        "tchinese": {
+          "name": "職業：死靈法師",
+          "description": "解鎖死靈法師職業"
+        }
+      }
+    },
+    "knightspp.achievement.barbarian": {
+      "translations": {
+        "english": {
+          "name": "Class: Barbarian",
+          "description": "Unlock the Barbarian class."
+        },
+        "schinese": {
+          "name": "职业：野蛮人",
+          "description": "解锁野蛮人职业"
+        },
+        "tchinese": {
+          "name": "職業：野蠻人",
+          "description": "解鎖野蠻人職業"
+        }
+      }
+    },
+    "knightspp.achievement.hunter": {
+      "translations": {
+        "english": {
+          "name": "Class: Hunter",
+          "description": "Unlock the Hunter class."
+        },
+        "schinese": {
+          "name": "职业：猎人",
+          "description": "解锁猎人职业"
+        },
+        "tchinese": {
+          "name": "職業：獵人",
+          "description": "解鎖獵人職業"
+        }
+      }
+    },
+    "knightspp.achievement.shaman": {
+      "translations": {
+        "english": {
+          "name": "Class: Shaman",
+          "description": "Unlock the Shaman class."
+        },
+        "schinese": {
+          "name": "职业：萨满",
+          "description": "解锁萨满职业"
+        },
+        "tchinese": {
+          "name": "職業：薩滿",
+          "description": "解鎖薩滿職業"
+        }
+      }
+    },
+    "knightspp.achievement.bard": {
+      "translations": {
+        "english": {
+          "name": "Class: Bard",
+          "description": "Unlock the Bard class."
+        },
+        "schinese": {
+          "name": "职业：吟游诗人",
+          "description": "解锁吟游诗人职业"
+        },
+        "tchinese": {
+          "name": "職業：吟遊詩人",
+          "description": "解鎖吟遊詩人職業"
+        }
+      }
+    },
+    "knightspp.achievement.dragon": {
+      "translations": {
+        "english": {
+          "name": "Dragon Slayer",
+          "description": "Kill a dragon."
+        },
+        "schinese": {
+          "name": "屠龙者",
+          "description": "杀死一条龙"
+        },
+        "tchinese": {
+          "name": "屠龍者",
+          "description": "殺死一條龍"
+        }
+      }
+    },
+    "knightspp.achievement.rats": {
+      "translations": {
+        "english": {
+          "name": "Already Dead?",
+          "description": "We know it may be frustrating to die so we've just rewarded you with this achievement. Do not give up, the game is about to begin!"
+        },
+        "schinese": {
+          "name": "已经死了？",
+          "description": "我们知道死亡可能会让人沮丧，所以就用这个成就来奖励你。别放弃，游戏才刚刚开始！"
+        },
+        "tchinese": {
+          "name": "已經死了？",
+          "description": "我們知道死亡可能會令人沮喪，所以就用這個成就來獎勵你。別放棄，遊戲才剛剛開始！"
+        }
+      }
+    },
+    "knightspp.achievement.die1": {
+      "translations": {
+        "english": {
+          "name": "Unlucky",
+          "description": "Roll 1 in any random roll."
+        },
+        "schinese": {
+          "name": "倒霉蛋",
+          "description": "在任何一次随机掷骰中掷出 1"
+        },
+        "tchinese": {
+          "name": "倒楣蛋",
+          "description": "在任何一次隨機擲骰中擲出 1"
+        }
+      }
+    },
+    "knightspp.achievement.die20": {
+      "translations": {
+        "english": {
+          "name": "Lucky",
+          "description": "Roll 20 in any random roll."
+        },
+        "schinese": {
+          "name": "幸运儿",
+          "description": "在任何一次随机掷骰中掷出 20"
+        },
+        "tchinese": {
+          "name": "幸運兒",
+          "description": "在任何一次隨機擲骰中擲出 20"
+        }
+      }
+    },
+    "knightspp.achievement.potwaste": {
+      "translations": {
+        "english": {
+          "name": "What a Waste!",
+          "description": "Use a potion while full health."
+        },
+        "schinese": {
+          "name": "真浪费！",
+          "description": "在满血时使用药水"
+        },
+        "tchinese": {
+          "name": "真浪費！",
+          "description": "在滿血時使用藥水"
+        }
+      }
+    },
+    "knightspp.achievement.gameover": {
+      "translations": {
+        "english": {
+          "name": "Rise From Your Grave",
+          "description": "Continue the game after a game over."
+        },
+        "schinese": {
+          "name": "从坟墓中崛起",
+          "description": "游戏失败后继续游戏"
+        },
+        "tchinese": {
+          "name": "從墳墓中崛起",
+          "description": "遊戲失敗後繼續遊戲"
+        }
+      }
+    },
+    "knightspp.achievement.gamedev": {
+      "translations": {
+        "english": {
+          "name": "Say Hi to the Game Devs!",
+          "description": "Unlock the Game Developers that made the game."
+        },
+        "schinese": {
+          "name": "向游戏开发者问好！",
+          "description": "解锁制作本游戏的开发者"
+        },
+        "tchinese": {
+          "name": "向遊戲開發者問好！",
+          "description": "解鎖製作本遊戲的開發者"
+        }
+      }
+    },
+    "knightspp.achievement.gamedevgame": {
+      "translations": {
+        "english": {
+          "name": "Thanks For Choosing Us <3",
+          "description": "Complete a campaign using all 5 Game Developers as characters."
+        },
+        "schinese": {
+          "name": "感谢选择我们 <3",
+          "description": "使用全部 5 名游戏开发者角色完成一个战役"
+        },
+        "tchinese": {
+          "name": "感謝選擇我們 <3",
+          "description": "使用全部 5 名遊戲開發者角色完成一個戰役"
+        }
+      }
+    },
+    "knightspp.achievement.allclasses": {
+      "translations": {
+        "english": {
+          "name": "The Open Minded",
+          "description": "Play with all classes in game."
+        },
+        "schinese": {
+          "name": "思想开明",
+          "description": "使用游戏中的所有职业进行游戏"
+        },
+        "tchinese": {
+          "name": "思想開明",
+          "description": "使用遊戲中的所有職業進行遊戲"
+        }
+      }
+    },
+    "knightspp.achievement.allcharacters": {
+      "translations": {
+        "english": {
+          "name": "Indecisive Person",
+          "description": "Play with all characters in game."
+        },
+        "schinese": {
+          "name": "选择困难户",
+          "description": "使用游戏中的所有角色进行游戏"
+        },
+        "tchinese": {
+          "name": "選擇困難戶",
+          "description": "使用遊戲中的所有角色進行遊戲"
+        }
+      }
+    },
+    "knightspp.achievement.monsters7": {
+      "translations": {
+        "english": {
+          "name": "Tough Battle!",
+          "description": "Win a battle with 7 monsters."
+        },
+        "schinese": {
+          "name": "恶战！",
+          "description": "在一场战斗中战胜 7 只怪物"
+        },
+        "tchinese": {
+          "name": "惡戰！",
+          "description": "在一場戰鬥中戰勝 7 隻怪物"
+        }
+      }
+    },
+    "knightspp.achievement.elitekill": {
+      "translations": {
+        "english": {
+          "name": "Elite Kill",
+          "description": "Kill an elite minion."
+        },
+        "schinese": {
+          "name": "精英击杀",
+          "description": "杀死一名精英随从"
+        },
+        "tchinese": {
+          "name": "精英擊殺",
+          "description": "殺死一名精英隨從"
+        }
+      }
+    },
+    "knightspp.achievement.kitchen": {
+      "translations": {
+        "english": {
+          "name": "Is This My Kitchen?",
+          "description": "Visit your Kitchen inside the game."
+        },
+        "schinese": {
+          "name": "这是我的厨房吗？",
+          "description": "在游戏中造访你的厨房"
+        },
+        "tchinese": {
+          "name": "這是我的廚房嗎？",
+          "description": "在遊戲中造訪你的廚房"
+        }
+      }
+    },
+    "knightspp.achievement.goldspent": {
+      "translations": {
+        "english": {
+          "name": "The Big Spender",
+          "description": "Spend 9.001 golds."
+        },
+        "schinese": {
+          "name": "挥金如土",
+          "description": "花费 9,001 金币"
+        },
+        "tchinese": {
+          "name": "揮金如土",
+          "description": "花費 9,001 金幣"
+        }
+      }
+    },
+    "knightspp.achievement.goldearned": {
+      "translations": {
+        "english": {
+          "name": "What Is Your Gold Level?",
+          "description": "Earn 9.001 golds."
+        },
+        "schinese": {
+          "name": "你的金币等级是多少？",
+          "description": "赚取 9,001 金币"
+        },
+        "tchinese": {
+          "name": "你的金幣等級是多少？",
+          "description": "賺取 9,001 金幣"
+        }
+      }
+    },
+    "knightspp.achievement.weaponmaxlvl": {
+      "translations": {
+        "english": {
+          "name": "Epic Weapon",
+          "description": "Buy the highest weapon upgrade available."
+        },
+        "schinese": {
+          "name": "史诗武器",
+          "description": "购买可用的最高级武器升级"
+        },
+        "tchinese": {
+          "name": "史詩武器",
+          "description": "購買可用的最高級武器升級"
+        }
+      }
+    },
+    "knightspp.achievement.armormaxlvl": {
+      "translations": {
+        "english": {
+          "name": "Epic Armor",
+          "description": "Buy the highest armor upgrade available."
+        },
+        "schinese": {
+          "name": "史诗护甲",
+          "description": "购买可用的最高级护甲升级"
+        },
+        "tchinese": {
+          "name": "史詩護甲",
+          "description": "購買可用的最高級護甲升級"
+        }
+      }
+    },
+    "knightspp.achievement.level5": {
+      "translations": {
+        "english": {
+          "name": "Level 5",
+          "description": "Reach Level 5 in any character."
+        },
+        "schinese": {
+          "name": "5 级",
+          "description": "将任意角色升到 5 级"
+        },
+        "tchinese": {
+          "name": "5 級",
+          "description": "將任意角色升到 5 級"
+        }
+      }
+    },
+    "knightspp.achievement.level15": {
+      "translations": {
+        "english": {
+          "name": "Level 15",
+          "description": "Reach Level 15 in any character."
+        },
+        "schinese": {
+          "name": "15 级",
+          "description": "将任意角色升到 15 级"
+        },
+        "tchinese": {
+          "name": "15 級",
+          "description": "將任意角色升到 15 級"
+        }
+      }
+    },
+    "knightspp.achievement.level30": {
+      "translations": {
+        "english": {
+          "name": "Level 30",
+          "description": "Reach Level 30 in any character."
+        },
+        "schinese": {
+          "name": "30 级",
+          "description": "将任意角色升到 30 级"
+        },
+        "tchinese": {
+          "name": "30 級",
+          "description": "將任意角色升到 30 級"
+        }
+      }
+    },
+    "knightspp.achievement.level30trio": {
+      "translations": {
+        "english": {
+          "name": "Level 30 (x3)",
+          "description": "Reach Level 30 in a trio."
+        },
+        "schinese": {
+          "name": "30 级（×3）",
+          "description": "在三人小队中达到 30 级"
+        },
+        "tchinese": {
+          "name": "30 級（×3）",
+          "description": "在三人小隊中達到 30 級"
+        }
+      }
+    },
+    "knightspp.achievement.level30group": {
+      "translations": {
+        "english": {
+          "name": "Level 30 Elite Group",
+          "description": "Reach Level 30 in every character of your group."
+        },
+        "schinese": {
+          "name": "30 级精英团队",
+          "description": "队伍中的每个角色都达到 30 级"
+        },
+        "tchinese": {
+          "name": "30 級精英團隊",
+          "description": "隊伍中的每個角色都達到 30 級"
+        }
+      }
+    },
+    "knightspp.achievement.campaign1": {
+      "translations": {
+        "english": {
+          "name": "Where the Journey Begins",
+          "description": "Finished the campaign."
+        },
+        "schinese": {
+          "name": "旅程开始的地方",
+          "description": "完成战役"
+        },
+        "tchinese": {
+          "name": "旅程開始的地方",
+          "description": "完成戰役"
+        }
+      }
+    },
+    "knightspp.achievement.weird": {
+      "translations": {
+        "english": {
+          "name": "Weird Combination",
+          "description": "Choose a weird combination of character and class."
+        },
+        "schinese": {
+          "name": "奇葩组合",
+          "description": "选择一种奇怪的角色与职业组合"
+        },
+        "tchinese": {
+          "name": "奇葩組合",
+          "description": "選擇一種奇怪的角色與職業組合"
+        }
+      }
+    },
+    "knightspp.achievement.skill15": {
+      "translations": {
+        "english": {
+          "name": "Wow, You Must Love That Spell!",
+          "description": "Reach Level 15 in a specific Spell."
+        },
+        "schinese": {
+          "name": "哇，你一定很爱那个法术！",
+          "description": "将某个法术升到 15 级"
+        },
+        "tchinese": {
+          "name": "哇，你一定很愛那個法術！",
+          "description": "將某個法術升到 15 級"
+        }
+      }
+    },
+    "knightspp.achievement.blacksmith1": {
+      "translations": {
+        "english": {
+          "name": "Blacksmith Level Up!",
+          "description": "Make the blacksmith dance."
+        },
+        "schinese": {
+          "name": "铁匠升级啦！",
+          "description": "让铁匠跳支舞"
+        },
+        "tchinese": {
+          "name": "鐵匠升級啦！",
+          "description": "讓鐵匠跳支舞"
+        }
+      }
+    },
+    "knightspp.achievement.master1": {
+      "translations": {
+        "english": {
+          "name": "Here Comes a New Challenger!",
+          "description": "Unlock a new master."
+        },
+        "schinese": {
+          "name": "新挑战者登场！",
+          "description": "解锁一位新的地下城主"
+        },
+        "tchinese": {
+          "name": "新挑戰者登場！",
+          "description": "解鎖一位新的地下城主"
+        }
+      }
+    },
+    "knightspp.achievemenet.master5": {
+      "translations": {
+        "english": {
+          "name": "Group of Masters",
+          "description": "Unlock all masters."
+        },
+        "schinese": {
+          "name": "城主天团",
+          "description": "解锁所有地下城主"
+        },
+        "tchinese": {
+          "name": "城主天團",
+          "description": "解鎖所有地下城主"
+        }
+      }
+    },
+    "knightspp.achievement.mining1": {
+      "translations": {
+        "english": {
+          "name": "Hit That Vein",
+          "description": "Gather a grindstone by mining veins."
+        },
+        "schinese": {
+          "name": "挖到矿脉",
+          "description": "开采矿脉获得一块磨刀石"
+        },
+        "tchinese": {
+          "name": "挖到礦脈",
+          "description": "開採礦脈獲得一塊磨刀石"
+        }
+      }
+    },
+    "knightspp.achievement.mining10": {
+      "translations": {
+        "english": {
+          "name": "Grindstone Master",
+          "description": "Gather 10 grindstones from veins."
+        },
+        "schinese": {
+          "name": "磨刀石大师",
+          "description": "从矿脉中采集 10 块磨刀石"
+        },
+        "tchinese": {
+          "name": "磨刀石大師",
+          "description": "從礦脈中採集 10 塊磨刀石"
+        }
+      }
+    },
+    "knightspp.achievement.fastcampaign": {
+      "translations": {
+        "english": {
+          "name": "Ain't Nobody Got Time For That",
+          "description": "Finish the storyline as fast as you can (less than 365 days but you may extend that to 465)."
+        },
+        "schinese": {
+          "name": "可没那闲工夫",
+          "description": "尽快完成主线剧情（少于 365 天，但可以放宽到 465 天）"
+        },
+        "tchinese": {
+          "name": "可沒那閒工夫",
+          "description": "盡快完成主線劇情（少於 365 天，但可以放寬到 465 天）"
+        }
+      }
+    },
+    "knightspp.achievement.allmaps": {
+      "translations": {
+        "english": {
+          "name": "The Explorer",
+          "description": "Visit every single place in game."
+        },
+        "schinese": {
+          "name": "探索者",
+          "description": "造访游戏中的每一个地点"
+        },
+        "tchinese": {
+          "name": "探索者",
+          "description": "造訪遊戲中的每一個地點"
+        }
+      }
+    },
+    "knightspp.achievement.allgoodies": {
+      "translations": {
+        "english": {
+          "name": "Goodies Expert",
+          "description": "Buy all goodies in game."
+        },
+        "schinese": {
+          "name": "扫货达人",
+          "description": "买下游戏中的所有商品"
+        },
+        "tchinese": {
+          "name": "掃貨達人",
+          "description": "買下遊戲中的所有商品"
+        }
+      }
+    },
+    "knightspp.achievement.dungeon1": {
+      "translations": {
+        "english": {
+          "name": "Dungeon Cleared",
+          "description": "Clear a dungeon."
+        },
+        "schinese": {
+          "name": "地牢已清空",
+          "description": "通关一个地牢"
+        },
+        "tchinese": {
+          "name": "地牢已清空",
+          "description": "通關一個地牢"
+        }
+      }
+    },
+    "knightspp.achievement.dungeon10": {
+      "translations": {
+        "english": {
+          "name": "Master of Dungeons",
+          "description": "Clear 10 dungeons."
+        },
+        "schinese": {
+          "name": "地牢大师",
+          "description": "通关 10 个地牢"
+        },
+        "tchinese": {
+          "name": "地牢大師",
+          "description": "通關 10 個地牢"
+        }
+      }
+    },
+    "knightspp.achievement.dungeon50": {
+      "translations": {
+        "english": {
+          "name": "Dungeon Crawler Kind of Person",
+          "description": "Clear 50 dungeons."
+        },
+        "schinese": {
+          "name": "地牢专业户",
+          "description": "通关 50 个地牢"
+        },
+        "tchinese": {
+          "name": "地牢專業戶",
+          "description": "通關 50 個地牢"
+        }
+      }
+    }
+  }
+}
