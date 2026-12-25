@@ -6,6 +6,17 @@ Anyone can share Steam achievement translations, including people who have never
 
 If you only want to download translations, start with the [library website](https://gaboron.github.io/steam-achievement-translation-library/?lang=en).
 
+## At a glance
+
+- **Check for duplicates:** Search the library and open PRs by Steam App ID. Use the update form for an accepted game and the existing PR for a pending submission.
+- **File requirements:** Prefer standalone format 2 JSON (`UserGameStatsSchema_<app_id>.json`) or a matching ZIP containing the original BIN. Each attachment must not exceed 32 MiB; App IDs must agree.
+- **Preserve source data:** Keep achievement IDs, original text, unlock conditions, numbers, and placeholders. Do not invent missing achievements or fabricate a BIN.
+- **Complete translations:** Preserve existing languages. Each name or description must be nonempty in every declared language or empty in every language. Use official game terminology and manually review AI-generated translations.
+- **Use the forms:** Do not create a PR manually or edit the index. Request a missing translation or submit a finished new translation or update.
+- **Respond to review:** Post `/update doc` and the corrected attachment in the same comment on the original PR. A PR awaiting revisions closes automatically after seven days of inactivity.
+
+Continue with the relevant instructions below and confirm that you meet the full requirements before checking the form's confirmation boxes.
+
 ## Choose the right form
 
 First search the [library website](https://gaboron.github.io/steam-achievement-translation-library/?lang=en) and [open PRs](https://github.com/GaBoron/steam-achievement-translation-library/pulls) by the game's App ID.

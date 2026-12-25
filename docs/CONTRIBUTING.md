@@ -6,6 +6,17 @@
 
 这份指南从零开始介绍如何请求翻译、制作译本、提交稿件和修正审核问题。只想下载现成译本，请到[翻译库网站](https://gaboron.github.io/steam-achievement-translation-library/?lang=zh)。
 
+## 要点速览
+
+- **先查重：** 按 Steam App ID 查询翻译库和待审核 PR，已收录的游戏走更新表单，已投稿的游戏在原 PR 修改。
+- **文件要求：** 推荐独立格式 2 JSON（`UserGameStatsSchema_<app_id>.json`），或包含真实 BIN 的同名 ZIP；单个附件不超过 32 MiB。App ID 必须一致。
+- **保留原始数据：** 不改成就 ID、原文、解锁条件、数字和占位符，不虚构缺失的成就或伪造 BIN。
+- **译文完整：** 保留已有语言，名称和描述分别做到所有声明语言均有内容或均为空；参考游戏官方术语，人工校对 AI 生成的译文。
+- **按表单投稿：** 无需手动创建 PR 或修改索引。没有译本可发起请愿；有成品再提交新翻译或更新。
+- **及时处理审核：** 收到修改意见后，在原 PR 的同一条评论中发送 `/update doc` 和修订附件。等待修改的 PR 连续 7 天无活动将自动关闭。
+
+请继续阅读下方对应流程，确认满足完整要求后再勾选投稿表单中的确认项。
+
 ## 快速选择
 
 先在[翻译库网站](https://gaboron.github.io/steam-achievement-translation-library/?lang=zh)和[待审核的 PR](https://github.com/GaBoron/steam-achievement-translation-library/pulls)中搜索游戏的 App ID，避免重复提交。
