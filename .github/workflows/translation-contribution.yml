@@ -1,6 +1,8 @@
 name: Translation library automation
 
 on:
+  schedule:
+    - cron: "17 0 * * *"
   issues:
     types: [opened, edited, reopened]
   issue_comment:
@@ -27,6 +29,30 @@ concurrency:
   queue: max
 
 jobs:
+  close-stale-translations:
+    if: ${{ github.event_name == 'schedule' && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+      pull-requests: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+
+      - name: Reconcile review labels and close inactive submissions
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python workflow-scripts/translation_pr_maintenance.py --repo "$GITHUB_REPOSITORY" --token "$GITHUB_TOKEN" --close-stale
+
   issue-review:
     needs: issue-comment-maintenance
     permissions:

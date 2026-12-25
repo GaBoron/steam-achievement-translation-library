@@ -10,7 +10,8 @@ from pathlib import Path
 from catalog_finalization import publish_pending_catalog
 from contribution_attribution import merge_commit_body
 from github_repository import github_request
-from pr_comment_workflow import handle_comment, mark_wait_for_update
+from pr_comment_workflow import handle_comment
+from pr_waiting import mark_wait_for_update, reconcile_waiting_prs
 from pr_finalization import finalize_merged_pr
 from pr_metadata import is_translation_pr
 
@@ -56,6 +57,8 @@ def main() -> None:
     parser.add_argument("--token", default="", help="GitHub token")
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--mark-wait-for-update", action="store_true")
+    mode.add_argument("--close-stale", action="store_true")
+    parser.add_argument("--dry-run", action="store_true", help="Report stale PRs without changing GitHub")
     mode.add_argument("--handle-comment", action="store_true")
     mode.add_argument("--merge-commit-body", action="store_true", help="Print the merge message with contribution credits")
     mode.add_argument("--finalize-pr", type=int, help="Fetch and finalize a merged PR by number")
@@ -64,6 +67,11 @@ def main() -> None:
 
     if not args.repo or not args.token:
         parser.error("--repo and --token are required")
+    if args.dry_run and not args.close_stale:
+        parser.error("--dry-run requires --close-stale")
+    if args.close_stale:
+        reconcile_waiting_prs(args.repo, args.token, dry_run=args.dry_run)
+        return
     if args.finalize_pr is not None:
         if args.finalize_pr < 1:
             parser.error("--finalize-pr requires a positive PR number")

@@ -258,6 +258,8 @@ Work in the original PR's **Conversation**. To replace a translation, first corr
 
 Only the original issue author, listed contributors, or maintainers can modify a submission. Replace sample arguments with your actual values and follow the bot's specific error messages. Correct invalid files rather than repeatedly requesting a forced refresh.
 
+**Revision deadline:** After a maintainer requests changes, update your submission or reply with your progress within seven days. If the current revision still requires changes and the PR has had no activity for seven days, the bot closes it and leaves a comment during its daily check. PRs awaiting maintainer review or already approved are unaffected. The submission branch and discussion remain available. Once your revision is ready, ask a maintainer to reopen the PR or submit it again.
+
 ## Multiple Versions For One Game
 
 Most games only need a `default` variant. Use multiple variants only when different game branches or versions within one App ID need separate translations. **Multiple languages do not require multiple variants.**

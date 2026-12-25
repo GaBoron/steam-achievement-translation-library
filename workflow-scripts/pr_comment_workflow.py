@@ -19,7 +19,6 @@ from close_command import (
     parse_close_command,
 )
 from github_repository import (
-    add_issue_label,
     close_pull_request,
     comment_issue,
     dispatch_translation_checks,
@@ -61,6 +60,7 @@ from pr_metadata import (
     validate_store_url,
 )
 from pr_presentation_refresh import build_refreshed_translation_pr_presentation
+from pr_waiting import WAIT_FOR_UPDATE_LABEL
 from schema_package import save_schema_package
 from steam_schema import sha256, summarize_update_diff
 from submission_inputs import extract_attachment, now_utc
@@ -68,7 +68,6 @@ from submission_presentation import build_submission_pr_body, steam_store_url, v
 from submission_validation import validate_schema_package
 
 
-WAIT_FOR_UPDATE_LABEL = "等待更新"
 DEFAULT_REVIEWERS = ["GaBoron"]
 UPDATE_COMMANDS_BY_KIND = {
     "translation-contribution": {"doc", "id", "name"},
@@ -493,6 +492,8 @@ def apply_pr_update(repo: str, token: str, event: dict[str, Any]) -> None:
     if not changes:
         changes.append({"field": "requested update", "before": "未记录", "after": "已处理"})
     comment_issue(repo, token, pr_number, update_success_comment(command_text, suffix, changes))
+    if changed:
+        clear_wait_for_update_from_comment(repo, token, event)
 
 
 def clear_wait_for_update_from_comment(repo: str, token: str, event: dict[str, Any]) -> None:
@@ -511,12 +512,5 @@ def handle_comment(repo: str, token: str, event: dict[str, Any]) -> None:
     if is_force_refresh_command(body):
         force_refresh_pr(repo, token, event)
         return
-    clear_wait_for_update_from_comment(repo, token, event)
     if is_update_command(body):
         apply_pr_update(repo, token, event)
-
-
-def mark_wait_for_update(repo: str, token: str, event: dict[str, Any]) -> None:
-    pr = event.get("pull_request") or {}
-    pr_number = int(pr["number"])
-    add_issue_label(repo, token, pr_number, WAIT_FOR_UPDATE_LABEL)

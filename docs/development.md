@@ -50,6 +50,8 @@ python workflow-scripts/check_repository.py
 
 不同游戏可以独立审核。发布遇到推送竞争时，从最新 `main` 重新生成共享数据；不要把旧 PR 正文覆盖回已发布的条目。同一游戏的真实内容冲突需要维护者处理，`/force-refresh` 不保证解决此类冲突。
 
+每天 UTC 00:17，自动化根据当前 head 的维护者审核状态同步「等待更新」标签。仍需修改且最近 PR 更新与审核活动均已过去 7 天的投稿会被关闭并留言；新提交等待复审、已获批准或正在自动合并的 PR 不受影响。关闭不删除分支、不锁定讨论、不发布 Catalog。可使用 `translation_pr_maintenance.py --close-stale --dry-run` 配合仓库和令牌参数进行只读检查。
+
 投稿内容提交以来源 issue 的 GitHub 账号署名，通过 `/update` 写入的内容提交以执行命令的账号署名。自动合并时为来源 issue 作者和本次 PR 的内容提交者添加 `Co-authored-by`，使用 GitHub 的 `noreply` 地址。同步主分支和发布 Catalog 的提交由自动化署名。
 
 `/update` 与 `/force-refresh` 有投稿归属、用户权限和打开状态检查。保留这些边界；PR 刷新通过合并主分支保留历史。App ID 修正仅适用于尚未入库的新游戏，并须同步独立 JSON 内的 ID。JSON-only 升级 BIN 的文本保留约束见 [贡献指南](CONTRIBUTING.md#更新时的格式限制)。
