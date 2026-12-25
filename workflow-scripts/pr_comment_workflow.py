@@ -51,6 +51,7 @@ from pr_metadata import (
     is_update_command,
     parse_pr_metadata,
     parse_update_command_detail,
+    pr_kind,
     pr_labels,
     reported_entry_from_metadata,
     source_issue_number,
@@ -505,6 +506,67 @@ def clear_wait_for_update_from_comment(repo: str, token: str, event: dict[str, A
     remove_issue_label(repo, token, int(issue["number"]), WAIT_FOR_UPDATE_LABEL)
 
 
+def remind_update_command(repo: str, token: str, event: dict[str, Any]) -> None:
+    """Remind each human commenter once per open translation PR."""
+    if event.get("action") != "created":
+        return
+    issue = event.get("issue") or {}
+    comment = event.get("comment") or {}
+    user = comment.get("user") or {}
+    actor = str(user.get("login") or "")
+    user_id = user.get("id")
+    if (
+        not actor or is_bot(actor) or user.get("type") == "Bot"
+        or actor.casefold() == repo.split("/", 1)[0].casefold()
+        or not isinstance(user_id, int) or user_id <= 0
+        or issue.get("state") != "open" or issue.get("locked")
+        or not issue.get("pull_request")
+    ):
+        return
+
+    pr_number = int(issue["number"])
+    pr = github_request("GET", repo, token, f"/pulls/{pr_number}")
+    if not pr or pr.get("state") != "open" or pr.get("locked") or not is_translation_pr(pr, repo):
+        return
+
+    # This workflow serializes events by PR number. A successfully posted bot
+    # comment is the durable reminder record, including across workflow reruns.
+    marker = f"<!-- translation-library-update-reminder:{user_id} -->"
+    if any(
+        (item.get("user") or {}).get("login") == "github-actions[bot]"
+        and str(item.get("body") or "").splitlines()[:1] == [marker]
+        for item in issue_comments(repo, token, pr_number)
+    ):
+        return
+
+    kind = pr_kind(pr)
+    commands = UPDATE_COMMANDS_BY_KIND[kind]
+    lines = [
+        marker,
+        f"@{actor} 如需更新此 PR，请在新评论的第一行使用相应命令：",
+        "",
+    ]
+    if "doc" in commands:
+        lines.append("- `/update doc`：替换译本文件；指定版本用 `/update doc <版本 ID>`。JSON 或 ZIP 附件必须与命令在同一条评论中。")
+    if "id" in commands and kind == "translation-contribution":
+        lines.append("- `/update id <App ID>`：修正新投稿的游戏 ID。")
+    if "name" in commands:
+        lines.append("- `/update name <游戏名>`：修改游戏名。")
+    if "summary" in commands:
+        lines.append("- `/update summary <更新说明>`：修改更新摘要。")
+    if "type" in commands:
+        lines.extend([
+            "- `/update type <错误类型>`：修改报告类型。",
+            "- `/update reason <原因>`：修改报告原因。",
+            "- `/update reference <参考链接>`：修改参考信息。",
+        ])
+    lines.extend([
+        "",
+        "详见[贡献指南](https://github.com/GaBoron/steam-achievement-translation-library/blob/main/docs/CONTRIBUTING.md)。如果无需更新 PR，请忽略此提醒。",
+    ])
+    comment_issue(repo, token, pr_number, "\n".join(lines))
+
+
 def handle_comment(repo: str, token: str, event: dict[str, Any]) -> None:
     if handle_pr_close(repo, token, event):
         return
@@ -514,3 +576,5 @@ def handle_comment(repo: str, token: str, event: dict[str, Any]) -> None:
         return
     if is_update_command(body):
         apply_pr_update(repo, token, event)
+        return
+    remind_update_command(repo, token, event)

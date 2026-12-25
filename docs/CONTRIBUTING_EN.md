@@ -258,6 +258,8 @@ Work in the original PR's **Conversation**. To replace a translation, first corr
 
 **Attach the new JSON or ZIP to that same comment**, wait for upload, and click **Comment**. The bot validates it and updates the existing PR. A comment that merely says "fixed", or a command and attachment in different comments, is not an automatic replacement.
 
+On each PR, the bot reminds each user once after their first non-command comment (excluding the repository owner and bots). Ignore the reminder if no PR update is needed.
+
 | Command | When to use it |
 | --- | --- |
 | `/update doc` plus a JSON or ZIP attachment | Replace the submitted file or full multi-variant package. |
