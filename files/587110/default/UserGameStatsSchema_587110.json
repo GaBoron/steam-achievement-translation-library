@@ -1,0 +1,844 @@
+{
+  "version": 2,
+  "app_id": "587110",
+  "variant_id": "default",
+  "languages": [
+    "english",
+    "japanese",
+    "schinese"
+  ],
+  "achievements": {
+    "TROPHY_PLATINUM": {
+      "translations": {
+        "english": {
+          "name": "Timeless Adventurer",
+          "description": "Acquired all achievements."
+        },
+        "japanese": {
+          "name": "冒険を極めし者",
+          "description": "全ての実績を獲得した。"
+        },
+        "schinese": {
+          "name": "冒险之巅",
+          "description": "获得其余所有成就。"
+        }
+      }
+    },
+    "TROPHY_MAPALL": {
+      "translations": {
+        "english": {
+          "name": "Master Cartographer",
+          "description": "Completed the Map of Celceta."
+        },
+        "japanese": {
+          "name": "完全なる地図",
+          "description": "セルセタの地図を完成させた。"
+        },
+        "schinese": {
+          "name": "完整的地图",
+          "description": "绘制完整的塞尔塞塔地图。"
+        }
+      }
+    },
+    "TROPHY_MEMORYALL": {
+      "translations": {
+        "english": {
+          "name": "Memories Unfogged",
+          "description": "Restored all lost memories."
+        },
+        "japanese": {
+          "name": "澄み渡る記憶",
+          "description": "全ての記憶を取り戻した。"
+        },
+        "schinese": {
+          "name": "重拾记忆",
+          "description": "找回所有失去的记忆。"
+        }
+      }
+    },
+    "TROPHY_TREASUREHUNTER": {
+      "translations": {
+        "english": {
+          "name": "Treasure Hunter",
+          "description": "Opened every treasure chest."
+        },
+        "japanese": {
+          "name": "トレジャーハンター",
+          "description": "全ての宝箱を開けた。"
+        },
+        "schinese": {
+          "name": "宝藏猎人",
+          "description": "打开全部宝箱。"
+        }
+      }
+    },
+    "TROPHY_MATEHUNTER": {
+      "translations": {
+        "english": {
+          "name": "Stupendous Scavenger",
+          "description": "Discovered every resource point."
+        },
+        "japanese": {
+          "name": "研ぎ澄まされし嗅覚",
+          "description": "全ての素材採取場所を発見した。"
+        },
+        "schinese": {
+          "name": "敏锐的嗅觉",
+          "description": "发现所有素材采集点。"
+        }
+      }
+    },
+    "TROPHY_ITEMCOLLECTOR": {
+      "translations": {
+        "english": {
+          "name": "All the Things",
+          "description": "Acquired at least one of every item."
+        },
+        "japanese": {
+          "name": "アイテムコレクター",
+          "description": "全てのアイテムを手に入れた。"
+        },
+        "schinese": {
+          "name": "道具收藏家",
+          "description": "每种道具至少获得一件。"
+        }
+      }
+    },
+    "TROPHY_MONSCOLLECTOR": {
+      "translations": {
+        "english": {
+          "name": "Monster Meister",
+          "description": "Filled out all monster details in journal."
+        },
+        "japanese": {
+          "name": "モンスター博士",
+          "description": "「モンスター」情報をコンプリートした。"
+        },
+        "schinese": {
+          "name": "怪物博士",
+          "description": "补全冒险日志中的怪物资料。"
+        }
+      }
+    },
+    "TROPHY_MATCOLLECTOR": {
+      "translations": {
+        "english": {
+          "name": "Material Boy",
+          "description": "Filled out all material details in journal."
+        },
+        "japanese": {
+          "name": "マテリアルコレクター",
+          "description": "「素材」情報をコンプリートした。"
+        },
+        "schinese": {
+          "name": "素材收藏家",
+          "description": "补全冒险日志中的素材资料。"
+        }
+      }
+    },
+    "TROPHY_QUESTMASTER": {
+      "translations": {
+        "english": {
+          "name": "Philanthropist",
+          "description": "Successfully completed every quest."
+        },
+        "japanese": {
+          "name": "稀代のお人好し",
+          "description": "全てのクエストを達成した。"
+        },
+        "schinese": {
+          "name": "稀世热心人",
+          "description": "完成全部委托。"
+        }
+      }
+    },
+    "TROPHY_LOVEANIMAL": {
+      "translations": {
+        "english": {
+          "name": "Wordless Affinity",
+          "description": "Befriended all animals."
+        },
+        "japanese": {
+          "name": "言葉なき友情",
+          "description": "全ての動物と仲良くなった。"
+        },
+        "schinese": {
+          "name": "无言的友谊",
+          "description": "与所有动物成为朋友。"
+        }
+      }
+    },
+    "TROPHY_MISSY": {
+      "translations": {
+        "english": {
+          "name": "Mishy Masher",
+          "description": "Found all of Mishy's hiding spots."
+        },
+        "japanese": {
+          "name": "みっしぃラヴァー",
+          "description": "みっしぃの居場所を全て見つけ出した。"
+        },
+        "schinese": {
+          "name": "咪西爱好者",
+          "description": "找到咪西的所有藏身处。"
+        }
+      }
+    },
+    "TROPHY_SKILLMASTER": {
+      "translations": {
+        "english": {
+          "name": "Jack of All Trades",
+          "description": "Mastered every skill."
+        },
+        "japanese": {
+          "name": "達人の境地",
+          "description": "全てのスキルをマスターした。"
+        },
+        "schinese": {
+          "name": "达人之境",
+          "description": "将所有技能练至精通。"
+        }
+      }
+    },
+    "TROPHY_FORGEMASTER": {
+      "translations": {
+        "english": {
+          "name": "Only the Best Will Do",
+          "description": "Enhanced a weapon or armor to its limit."
+        },
+        "japanese": {
+          "name": "究極の武具",
+          "description": "武器か防具を極限まで強化した。"
+        },
+        "schinese": {
+          "name": "终极武具",
+          "description": "将一件武器或防具强化到极限。"
+        }
+      }
+    },
+    "TROPHY_LOVEGOLD": {
+      "translations": {
+        "english": {
+          "name": "Money For Something",
+          "description": "Amassed one million gold."
+        },
+        "japanese": {
+          "name": "さすらいの富豪",
+          "description": "1000000Gold溜めた。"
+        },
+        "schinese": {
+          "name": "漂泊的富翁",
+          "description": "攒够 100 万金币。"
+        }
+      }
+    },
+    "TROPHY_PIONEER": {
+      "translations": {
+        "english": {
+          "name": "Sea of Trees Unbroken",
+          "description": "Cleared all obstructed paths."
+        },
+        "japanese": {
+          "name": "樹海の開拓者",
+          "description": "全ての遮られた道を繋いだ。"
+        },
+        "schinese": {
+          "name": "树海开拓者",
+          "description": "打通所有受阻的道路。"
+        }
+      }
+    },
+    "TROPHY_TICKLEMANIA": {
+      "translations": {
+        "english": {
+          "name": "Tickled Pink",
+          "description": "Endured all of Zara's tickle sessions."
+        },
+        "japanese": {
+          "name": "くすぐられたがり",
+          "description": "モモチャから徹底的にくすぐられた。"
+        },
+        "schinese": {
+          "name": "就爱挠痒痒",
+          "description": "体验茉茉恰所有的挠痒挑战。"
+        }
+      }
+    },
+    "TROPHY_GOSSIPMANIA": {
+      "translations": {
+        "english": {
+          "name": "Heard It All",
+          "description": "Purchased every piece of info from Mouse."
+        },
+        "japanese": {
+          "name": "ゴシップマニア",
+          "description": "情報屋マウスから全ての情報を買った。"
+        },
+        "schinese": {
+          "name": "八卦狂",
+          "description": "买齐情报贩子贸斯出售的全部情报。"
+        }
+      }
+    },
+    "TROPHY_MERCHANT": {
+      "translations": {
+        "english": {
+          "name": "Touche, Salesman",
+          "description": "Proved your skill as a merchant."
+        },
+        "japanese": {
+          "name": "秘めたる商才",
+          "description": "商売人としての才能を示した。"
+        },
+        "schinese": {
+          "name": "深藏不露的商才",
+          "description": "展现自己的经商才能。"
+        }
+      }
+    },
+    "TROPHY_WANDERER": {
+      "translations": {
+        "english": {
+          "name": "Trails in the Mud",
+          "description": "Walked an extraordinary total distance."
+        },
+        "japanese": {
+          "name": "冒険の足跡",
+          "description": "自らの足で途方もない距離を歩いた。"
+        },
+        "schinese": {
+          "name": "冒险的足迹",
+          "description": "徒步走过极其漫长的路程。"
+        }
+      }
+    },
+    "TROPHY_GENOCIDER": {
+      "translations": {
+        "english": {
+          "name": "Valorous Vanquisher",
+          "description": "Defeated two thousand enemies."
+        },
+        "japanese": {
+          "name": "千伐の猛者",
+          "description": "敵を2000体倒した。"
+        },
+        "schinese": {
+          "name": "千斩猛士",
+          "description": "击败 2000 名敌人。"
+        }
+      }
+    },
+    "TROPHY_GUARDMASTER": {
+      "translations": {
+        "english": {
+          "name": "Impenetrable",
+          "description": "Successfully used Flash Guard fifty times."
+        },
+        "japanese": {
+          "name": "鉄壁の防御",
+          "description": "フラッシュガードを50回成功させた。"
+        },
+        "schinese": {
+          "name": "铜墙铁壁",
+          "description": "成功使出 50 次闪光防御。"
+        }
+      }
+    },
+    "TROPHY_AVOIDMASTER": {
+      "translations": {
+        "english": {
+          "name": "Now You See Me",
+          "description": "Successfully used Flash Move fifty times."
+        },
+        "japanese": {
+          "name": "刹那の見切り",
+          "description": "フラッシュムーブをを50回成功させた。"
+        },
+        "schinese": {
+          "name": "刹那间的洞察",
+          "description": "成功使出 50 次高速移动。"
+        }
+      }
+    },
+    "TROPHY_AERIALMASTER": {
+      "translations": {
+        "english": {
+          "name": "Things Are Looking Up",
+          "description": "Achieved one thousand Aerial Combos."
+        },
+        "japanese": {
+          "name": "疾空の連撃",
+          "description": "エアリアルコンボを1000回達成した。"
+        },
+        "schinese": {
+          "name": "凌空连击",
+          "description": "达成 1000 次空中连击。"
+        }
+      }
+    },
+    "TROPHY_SKILLFINISHER": {
+      "translations": {
+        "english": {
+          "name": "When You Got It",
+          "description": "Achieved five hundred Skill Finishes."
+        },
+        "japanese": {
+          "name": "終幕の絶技",
+          "description": "スキルフィニッシュを500回達成した。"
+        },
+        "schinese": {
+          "name": "终结绝技",
+          "description": "用技能终结敌人 500 次。"
+        }
+      }
+    },
+    "TROPHY_EXCELLENTKILLER": {
+      "translations": {
+        "english": {
+          "name": "Cunning Strategist",
+          "description": "Achieved five hundred Excellent Kills."
+        },
+        "japanese": {
+          "name": "見極めし一撃",
+          "description": "エクセレントキルを500回達成した。"
+        },
+        "schinese": {
+          "name": "看准时机的一击",
+          "description": "达成 500 次完美歼灭。"
+        }
+      }
+    },
+    "TROPHY_BUSTERGOLD": {
+      "translations": {
+        "english": {
+          "name": "Gold Hunter",
+          "description": "Defeated a rare golden foe."
+        },
+        "japanese": {
+          "name": "黄金ハンター",
+          "description": "黄金の珍獣を倒した。"
+        },
+        "schinese": {
+          "name": "黄金猎人",
+          "description": "击败黄金珍兽。"
+        }
+      }
+    },
+    "TROPHY_BUSTERSTRONGEST": {
+      "translations": {
+        "english": {
+          "name": "Lord of the Jungle",
+          "description": "Defeated the ruler of the Great Forest."
+        },
+        "japanese": {
+          "name": "樹海の覇者",
+          "description": "樹海の主を倒した。"
+        },
+        "schinese": {
+          "name": "树海霸主",
+          "description": "击败树海之主。"
+        }
+      }
+    },
+    "TROPHY_LOVEADOL": {
+      "translations": {
+        "english": {
+          "name": "Swordsman Extraordinaire",
+          "description": "Played extensively as Adol."
+        },
+        "japanese": {
+          "name": "赤毛の剣士",
+          "description": "アドルでとことん冒険した。"
+        },
+        "schinese": {
+          "name": "红发剑士",
+          "description": "长时间操控亚特鲁冒险。"
+        }
+      }
+    },
+    "TROPHY_LOVEDUREN": {
+      "translations": {
+        "english": {
+          "name": "Well-Traveled Informant",
+          "description": "Played extensively as Duren."
+        },
+        "japanese": {
+          "name": "情報屋",
+          "description": "デュレンでとことん冒険した。"
+        },
+        "schinese": {
+          "name": "情报贩子",
+          "description": "长时间操控杜连冒险。"
+        }
+      }
+    },
+    "TROPHY_LOVECARNA": {
+      "translations": {
+        "english": {
+          "name": "Master Huntress",
+          "description": "Played extensively as Karna."
+        },
+        "japanese": {
+          "name": "樹海の狩人",
+          "description": "カーナでとことん冒険した。"
+        },
+        "schinese": {
+          "name": "树海猎人",
+          "description": "长时间操控卡娜冒险。"
+        }
+      }
+    },
+    "TROPHY_LOVEOZMA": {
+      "translations": {
+        "english": {
+          "name": "Terrific Tribal Chief",
+          "description": "Played extensively as Ozma."
+        },
+        "japanese": {
+          "name": "聖獣駆る一族の長",
+          "description": "オズマでとことん冒険した。"
+        },
+        "schinese": {
+          "name": "驾驭圣兽的族长",
+          "description": "长时间操控奥兹玛冒险。"
+        }
+      }
+    },
+    "TROPHY_LOVECANLILICA": {
+      "translations": {
+        "english": {
+          "name": "Apostle for the Ages",
+          "description": "Played extensively as Calilica."
+        },
+        "japanese": {
+          "name": "使徒見習い",
+          "description": "カンリリカでとことん冒険した。"
+        },
+        "schinese": {
+          "name": "见习使徒",
+          "description": "长时间操控康莉莉卡冒险。"
+        }
+      }
+    },
+    "TROPHY_LOVEFRIDA": {
+      "translations": {
+        "english": {
+          "name": "Enchanting Storyteller",
+          "description": "Played extensively as Frieda."
+        },
+        "japanese": {
+          "name": "里の語り部",
+          "description": "フリーダでとことん冒険した。"
+        },
+        "schinese": {
+          "name": "村落的传承者",
+          "description": "长时间操控芙瑞妲冒险。"
+        }
+      }
+    },
+    "TROPHY_SCENEST": {
+      "translations": {
+        "english": {
+          "name": "In Search of Lost Memories",
+          "description": "Began your adventure in Celceta."
+        },
+        "japanese": {
+          "name": "失われし記憶を求めて",
+          "description": "《セルセタの樹海》の冒険を開始した。"
+        },
+        "schinese": {
+          "name": "寻找失去的记忆",
+          "description": "在塞尔塞塔的树海展开冒险。"
+        }
+      }
+    },
+    "TROPHY_SCENE01": {
+      "translations": {
+        "english": {
+          "name": "Mine Raider",
+          "description": "Successfully rescued the trapped miners."
+        },
+        "japanese": {
+          "name": "鉱山からの生還",
+          "description": "鉱山に取り残された人々を救助した。"
+        },
+        "schinese": {
+          "name": "逃出矿山",
+          "description": "救出受困矿山的人们。"
+        }
+      }
+    },
+    "TROPHY_SCENE02": {
+      "translations": {
+        "english": {
+          "name": "Proof of Life",
+          "description": "Discovered a settlement in the Great Forest."
+        },
+        "japanese": {
+          "name": "樹海に住まう人々",
+          "description": "樹海に人の集落を発見した。"
+        },
+        "schinese": {
+          "name": "树海中的居民",
+          "description": "在树海中发现人类聚落。"
+        }
+      }
+    },
+    "TROPHY_SCENE03": {
+      "translations": {
+        "english": {
+          "name": "Homecoming For Some",
+          "description": "Solved the mystery of the missing villagers."
+        },
+        "japanese": {
+          "name": "戻る者、戻らぬ者",
+          "description": "神隠しの謎を突き止めた。"
+        },
+        "schinese": {
+          "name": "归来之人与未归之人",
+          "description": "解开村民神秘失踪之谜。"
+        }
+      }
+    },
+    "TROPHY_SCENE04": {
+      "translations": {
+        "english": {
+          "name": "Pure Waters",
+          "description": "Resolved the polluted river dilemma."
+        },
+        "japanese": {
+          "name": "清浄なる大河",
+          "description": "穢れた大河の事件を解決した。"
+        },
+        "schinese": {
+          "name": "重归清澈的大河",
+          "description": "解决大河遭污染的事件。"
+        }
+      }
+    },
+    "TROPHY_SCENE05": {
+      "translations": {
+        "english": {
+          "name": "Closer to the Truth",
+          "description": "Successfully arrived in the Primeval Lands."
+        },
+        "japanese": {
+          "name": "至る始原の地",
+          "description": "古の地下遺跡を抜け始原の地に到着した。"
+        },
+        "schinese": {
+          "name": "抵达原始之地",
+          "description": "穿过古代地下遗迹，抵达原始之地。"
+        }
+      }
+    },
+    "TROPHY_SCENE06": {
+      "translations": {
+        "english": {
+          "name": "White Wings",
+          "description": "Reunited with Eldeel at the Tower of Providence."
+        },
+        "japanese": {
+          "name": "白き翼の導き手",
+          "description": "導きの塔でエルディールと再会した。"
+        },
+        "schinese": {
+          "name": "白翼引路人",
+          "description": "在导引之塔与艾迪尔重逢。"
+        }
+      }
+    },
+    "TROPHY_SCENE07": {
+      "translations": {
+        "english": {
+          "name": "A Storied Village",
+          "description": "Located the underground village of Danan."
+        },
+        "japanese": {
+          "name": "歴史を識る者の里",
+          "description": "地下樹林帯にダナンの里を発見した。"
+        },
+        "schinese": {
+          "name": "通晓历史的村落",
+          "description": "在地下树林带找到达南之里。"
+        }
+      }
+    },
+    "TROPHY_SCENE08": {
+      "translations": {
+        "english": {
+          "name": "Lost Kingdom",
+          "description": "Arrived in the ruined capital, Elduke."
+        },
+        "japanese": {
+          "name": "失われた王国",
+          "description": "廃都エルドゥークに到着した。"
+        },
+        "schinese": {
+          "name": "失落的王国",
+          "description": "抵达废都艾尔杜克。"
+        }
+      }
+    },
+    "TROPHY_SCENE09": {
+      "translations": {
+        "english": {
+          "name": "Mask In Hand",
+          "description": "Acquired both halves of the Mask of the Moon."
+        },
+        "japanese": {
+          "name": "二つの割れた仮面",
+          "description": "二つの割れた仮面を入手した。"
+        },
+        "schinese": {
+          "name": "一分为二的面具",
+          "description": "集齐月之面具的两半。"
+        }
+      }
+    },
+    "TROPHY_SCENE10": {
+      "translations": {
+        "english": {
+          "name": "Beyond Lies Your Goal",
+          "description": "Opened the door to the Temple of the Sun."
+        },
+        "japanese": {
+          "name": "運命の扉",
+          "description": "太陽神殿の扉を開いた。"
+        },
+        "schinese": {
+          "name": "命运之门",
+          "description": "打开太阳神殿的大门。"
+        }
+      }
+    },
+    "TROPHY_SCENE11": {
+      "translations": {
+        "english": {
+          "name": "The Darkling Ordeal",
+          "description": "Overcame Gruda's trial."
+        },
+        "japanese": {
+          "name": "《闇》の与えし試練",
+          "description": "グルーダのもたらした試練を乗り越えた。"
+        },
+        "schinese": {
+          "name": "《黑暗》的试炼",
+          "description": "通过古路达设下的考验。"
+        }
+      }
+    },
+    "TROPHY_SCENECLEAR": {
+      "translations": {
+        "english": {
+          "name": "Adventurer",
+          "description": "Completed the main story."
+        },
+        "japanese": {
+          "name": "《冒険家》",
+          "description": "《セルセタの樹海》の冒険を終えた。"
+        },
+        "schinese": {
+          "name": "《冒险家》",
+          "description": "完成塞尔塞塔树海的主线冒险。"
+        }
+      }
+    },
+    "TROPHY_WINDUREN": {
+      "translations": {
+        "english": {
+          "name": "Better Man",
+          "description": "Defeated Duren in one-on-one combat."
+        },
+        "japanese": {
+          "name": "無頼の強者",
+          "description": "デュレンとの一騎討ちに勝利した。"
+        },
+        "schinese": {
+          "name": "不羁的强者",
+          "description": "在单挑中战胜杜连。"
+        }
+      }
+    },
+    "TROPHY_CLEARNIGHTMARE": {
+      "translations": {
+        "english": {
+          "name": "Waking Dream",
+          "description": "Cleared the game on Nightmare difficulty."
+        },
+        "japanese": {
+          "name": "悪夢を超えし者",
+          "description": "難易度ナイトメアでゲームをクリアした。"
+        },
+        "schinese": {
+          "name": "超越噩梦",
+          "description": "以噩梦难度通关。"
+        }
+      }
+    },
+    "TROPHY_WINBOSSSHORTLY": {
+      "translations": {
+        "english": {
+          "name": "Reckless Abandon",
+          "description": "Defeated a boss in Time Attack in thirty seconds or less."
+        },
+        "japanese": {
+          "name": "神風の如し",
+          "description": "タイムアタックで30秒以内にボスを倒した。"
+        },
+        "schinese": {
+          "name": "迅如神风",
+          "description": "在计时挑战模式中于 30 秒内击败一名头目。"
+        }
+      }
+    },
+    "TROPHY_UNHURTWINNER": {
+      "translations": {
+        "english": {
+          "name": "Like the Wind",
+          "description": "Defeated a boss in Time Attack without taking damage."
+        },
+        "japanese": {
+          "name": "蜃気楼の如し",
+          "description": "タイムアタックで無傷のままボスを倒した。"
+        },
+        "schinese": {
+          "name": "如梦似幻",
+          "description": "在计时挑战模式中无伤击败一名头目。"
+        }
+      }
+    },
+    "TROPHY_CLEARBOSSRUSH": {
+      "translations": {
+        "english": {
+          "name": "The Strongest Pro",
+          "description": "Conquered Boss Rush."
+        },
+        "japanese": {
+          "name": "最強の闘士",
+          "description": "ボスラッシュを制覇した。"
+        },
+        "schinese": {
+          "name": "最强斗士",
+          "description": "通关头目车轮战。"
+        }
+      }
+    },
+    "TROPHY_NORETRYBOSSRUSH": {
+      "translations": {
+        "english": {
+          "name": "Untouchable",
+          "description": "Conquered Boss Rush without a single retry."
+        },
+        "japanese": {
+          "name": "不敗の勇士",
+          "description": "リトライせずにボスラッシュを制覇した。"
+        },
+        "schinese": {
+          "name": "不败勇士",
+          "description": "不使用重试功能通关头目车轮战。"
+        }
+      }
+    }
+  }
+}
