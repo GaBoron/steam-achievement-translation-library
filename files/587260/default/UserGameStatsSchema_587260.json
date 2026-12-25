@@ -1,0 +1,892 @@
+{
+  "version": 2,
+  "app_id": "587260",
+  "variant_id": "default",
+  "languages": [
+    "english",
+    "japanese",
+    "schinese"
+  ],
+  "achievements": {
+    "ACHIEVEMENT_00": {
+      "translations": {
+        "english": {
+          "name": "The Legend of the X.R.C.",
+          "description": "Obtain all achievements."
+        },
+        "japanese": {
+          "name": "伝説のＸ.Ｒ.Ｃ",
+          "description": "全てのトロフィーを獲得した。"
+        },
+        "schinese": {
+          "name": "传说中的 X.R.C",
+          "description": "获得其余所有成就。"
+        }
+      }
+    },
+    "ACHIEVEMENT_01": {
+      "translations": {
+        "english": {
+          "name": "S-S-Superman",
+          "description": "Clear all stages with an S rank."
+        },
+        "japanese": {
+          "name": "ＳＳＳランカー",
+          "description": "全てのステージでＳランクを取った。"
+        },
+        "schinese": {
+          "name": "SSS 级",
+          "description": "在全部关卡取得 S 级评价。"
+        }
+      }
+    },
+    "ACHIEVEMENT_02": {
+      "translations": {
+        "english": {
+          "name": "Homo Perfectus",
+          "description": "Max out Kou's \"Wisdom, Courage, Virtue\"."
+        },
+        "japanese": {
+          "name": "智勇仁の極意",
+          "description": "コウの「智・勇・仁」が全て最高ランクになった。"
+        },
+        "schinese": {
+          "name": "智仁勇之精髓",
+          "description": "将洸的「智、勇、仁」全部提升至最高等级。"
+        }
+      }
+    },
+    "ACHIEVEMENT_03": {
+      "translations": {
+        "english": {
+          "name": "Hey, Buddy!",
+          "description": "Obtain all information on friend page in NiAR."
+        },
+        "japanese": {
+          "name": "フレンドマスター",
+          "description": "ＮｉＡＲ・フレンドページの全情報を埋めた。"
+        },
+        "schinese": {
+          "name": "好友大师",
+          "description": "补全 NiAR 的好友页面资料。"
+        }
+      }
+    },
+    "ACHIEVEMENT_04": {
+      "translations": {
+        "english": {
+          "name": "Possession is 9/10 of the Law!",
+          "description": "Open all treasure chests."
+        },
+        "japanese": {
+          "name": "トレジャーハンター",
+          "description": "全ての宝箱を開けた。"
+        },
+        "schinese": {
+          "name": "宝藏猎人",
+          "description": "开启所有宝箱。"
+        }
+      }
+    },
+    "ACHIEVEMENT_07": {
+      "translations": {
+        "english": {
+          "name": "King of Infinity",
+          "description": "Clear the game on Infinity difficulty."
+        },
+        "japanese": {
+          "name": "無限の覇者",
+          "description": "インフィニティモードでアフターストーリーをクリアした。"
+        },
+        "schinese": {
+          "name": "无限之霸者",
+          "description": "在无限模式下完成后日谭。"
+        }
+      }
+    },
+    "ACHIEVEMENT_08": {
+      "translations": {
+        "english": {
+          "name": "Gotta Kill Them All!",
+          "description": "Obtain all information on battle page in NiAR."
+        },
+        "japanese": {
+          "name": "バトルマスター",
+          "description": "ＮｉＡＲ・バトルページの全情報を埋めた。"
+        },
+        "schinese": {
+          "name": "战斗大师",
+          "description": "补全 NiAR 的战斗页面资料。"
+        }
+      }
+    },
+    "ACHIEVEMENT_09": {
+      "translations": {
+        "english": {
+          "name": "5-Star Chef",
+          "description": "Obtain all information on recipe page in NiAR."
+        },
+        "japanese": {
+          "name": "レシピマスター",
+          "description": "ＮｉＡＲ・レシピページの全情報を埋めた。"
+        },
+        "schinese": {
+          "name": "食谱大师",
+          "description": "补全 NiAR 的食谱页面资料。"
+        }
+      }
+    },
+    "ACHIEVEMENT_10": {
+      "translations": {
+        "english": {
+          "name": "Bibliophile",
+          "description": "Obtain all information on book page in NiAR."
+        },
+        "japanese": {
+          "name": "ブックマニア",
+          "description": "ＮｉＡＲ・ブックページの全情報を埋めた。"
+        },
+        "schinese": {
+          "name": "爱书成痴",
+          "description": "补全 NiAR 的书籍页面资料。"
+        }
+      }
+    },
+    "ACHIEVEMENT_11": {
+      "translations": {
+        "english": {
+          "name": "Hard-Core Collector",
+          "description": "Obtain every single master core."
+        },
+        "japanese": {
+          "name": "Ｍコアコレクター",
+          "description": "マスターコアを全て集めた。"
+        },
+        "schinese": {
+          "name": "主核心收藏家",
+          "description": "收集所有主核心。"
+        }
+      }
+    },
+    "ACHIEVEMENT_12": {
+      "translations": {
+        "english": {
+          "name": "The Good Samaritan",
+          "description": "Complete all side-quests."
+        },
+        "japanese": {
+          "name": "ぶっきらぼうなお人好し",
+          "description": "全てのクエストを達成した。"
+        },
+        "schinese": {
+          "name": "冷淡的滥好人",
+          "description": "完成所有委托。"
+        }
+      }
+    },
+    "ACHIEVEMENT_13": {
+      "translations": {
+        "english": {
+          "name": "Working Stiff",
+          "description": "Amass a 500,000 yen fortune."
+        },
+        "japanese": {
+          "name": "稼ぎすぎたお小遣い",
+          "description": "所持金が５０万円以上になった。"
+        },
+        "schinese": {
+          "name": "零用钱赚过头",
+          "description": "持有至少 50 万日元。"
+        }
+      }
+    },
+    "ACHIEVEMENT_14": {
+      "translations": {
+        "english": {
+          "name": "Feelin' Lucky, Punk?",
+          "description": "Pick the most fortuitous...fortune."
+        },
+        "japanese": {
+          "name": "幸運の予感",
+          "description": "おみくじを買って、大吉を引いた。"
+        },
+        "schinese": {
+          "name": "好兆头",
+          "description": "购买御神签并抽到大吉。"
+        }
+      }
+    },
+    "ACHIEVEMENT_15": {
+      "translations": {
+        "english": {
+          "name": "Greed Exterminator",
+          "description": "Defeat 100 Greeds."
+        },
+        "japanese": {
+          "name": "百伐の闘士",
+          "description": "グリード撃破数１００体達成。"
+        },
+        "schinese": {
+          "name": "百伐之斗士",
+          "description": "打倒 100 只异兽。"
+        }
+      }
+    },
+    "ACHIEVEMENT_16": {
+      "translations": {
+        "english": {
+          "name": "Greed-ocide",
+          "description": "Defeat 1000 Greeds."
+        },
+        "japanese": {
+          "name": "千倒の志士",
+          "description": "グリード撃破数１０００体達成。"
+        },
+        "schinese": {
+          "name": "千讨之志士",
+          "description": "打倒 1000 只异兽。"
+        }
+      }
+    },
+    "ACHIEVEMENT_17": {
+      "translations": {
+        "english": {
+          "name": "Greed-pocalyspe",
+          "description": "Defeat 2000 Greeds."
+        },
+        "japanese": {
+          "name": "至境の勇士",
+          "description": "グリード撃破数２０００体達成。"
+        },
+        "schinese": {
+          "name": "极致之勇士",
+          "description": "打倒 2000 只异兽。"
+        }
+      }
+    },
+    "ACHIEVEMENT_19": {
+      "translations": {
+        "english": {
+          "name": "X-Drive(n)",
+          "description": "Use X-Drive 100 times."
+        },
+        "japanese": {
+          "name": "Ｘドライブマスター",
+          "description": "Ｘドライブ発動回数１００回達成。"
+        },
+        "schinese": {
+          "name": "X 驱动大师",
+          "description": "发动 100 次 X 驱动。"
+        }
+      }
+    },
+    "ACHIEVEMENT_20": {
+      "translations": {
+        "english": {
+          "name": "X-Strike From Above",
+          "description": "Use X-Strike 100 times."
+        },
+        "japanese": {
+          "name": "Ｘストライクマスター",
+          "description": "Ｘストライク発動回数１００回達成。"
+        },
+        "schinese": {
+          "name": "X 强击大师",
+          "description": "发动 100 次 X 强击。"
+        }
+      }
+    },
+    "ACHIEVEMENT_21": {
+      "translations": {
+        "english": {
+          "name": "S-Chain Master",
+          "description": "Use Strike Chain 50 times."
+        },
+        "japanese": {
+          "name": "Ｓチェインマスター",
+          "description": "ストライクチェイン発動回数５０回達成。"
+        },
+        "schinese": {
+          "name": "连续强击大师",
+          "description": "发动 50 次连续强击。"
+        }
+      }
+    },
+    "ACHIEVEMENT_22": {
+      "translations": {
+        "english": {
+          "name": "Elemental Killer",
+          "description": "Defeat 500 foes with Elemental kills."
+        },
+        "japanese": {
+          "name": "エレメントキラー",
+          "description": "エレメントキル発生回数５００回達成。"
+        },
+        "schinese": {
+          "name": "元素击杀者",
+          "description": "达成 500 次元素击杀。"
+        }
+      }
+    },
+    "ACHIEVEMENT_23": {
+      "translations": {
+        "english": {
+          "name": "Fatality!",
+          "description": "Defeat 500 foes with Critical hits."
+        },
+        "japanese": {
+          "name": "フェイタルキラー",
+          "description": "フェイタルキル発生回数５００回達成。"
+        },
+        "schinese": {
+          "name": "致命击杀者",
+          "description": "达成 500 次致命击杀。"
+        }
+      }
+    },
+    "ACHIEVEMENT_24": {
+      "translations": {
+        "english": {
+          "name": "The Chains That Bind",
+          "description": "Chain Kill 100 times."
+        },
+        "japanese": {
+          "name": "チェインキラー",
+          "description": "チェインキル発生回数１００回達成。"
+        },
+        "schinese": {
+          "name": "连续击杀者",
+          "description": "达成 100 次连续击杀。"
+        }
+      }
+    },
+    "ACHIEVEMENT_25": {
+      "translations": {
+        "english": {
+          "name": "Death From Above!",
+          "description": "Rack up 100 Aerial kills."
+        },
+        "japanese": {
+          "name": "エアリアルキラー",
+          "description": "エアリアルキル発生回数１００回達成。"
+        },
+        "schinese": {
+          "name": "空中击杀者",
+          "description": "达成 100 次空中击杀。"
+        }
+      }
+    },
+    "ACHIEVEMENT_26": {
+      "translations": {
+        "english": {
+          "name": "Vulgar Display of Power",
+          "description": "Inflict over 5000 points of damage."
+        },
+        "japanese": {
+          "name": "グランドスラッシャー",
+          "description": "最大与ダメージ５０００達成。"
+        },
+        "schinese": {
+          "name": "强大破坏者",
+          "description": "单次最大伤害达到 5000。"
+        }
+      }
+    },
+    "ACHIEVEMENT_27": {
+      "translations": {
+        "english": {
+          "name": "Flogging a Dead Greed",
+          "description": "Perform a 200+ hit combo."
+        },
+        "japanese": {
+          "name": "コンボマスター",
+          "description": "最大コンボ数２００回達成。"
+        },
+        "schinese": {
+          "name": "连击大师",
+          "description": "最高连击数达到 200。"
+        }
+      }
+    },
+    "ACHIEVEMENT_28": {
+      "translations": {
+        "english": {
+          "name": "100K Meters and Runnin",
+          "description": "Traverse 100,000 meters."
+        },
+        "japanese": {
+          "name": "ランニングマスター",
+          "description": "移動距離１０００００メートル達成。"
+        },
+        "schinese": {
+          "name": "奔跑大师",
+          "description": "累计移动 100000 米。"
+        }
+      }
+    },
+    "ACHIEVEMENT_29": {
+      "translations": {
+        "english": {
+          "name": "Can't Touch This!",
+          "description": "Get through a stage without taking any damage."
+        },
+        "japanese": {
+          "name": "ノーダメージ",
+          "description": "いずれかのステージで、ノーダメージボーナス入手。"
+        },
+        "schinese": {
+          "name": "毫发无伤",
+          "description": "在任意关卡获得无伤奖励（No Damage）。"
+        }
+      }
+    },
+    "ACHIEVEMENT_30": {
+      "translations": {
+        "english": {
+          "name": "Fast Times at Eclipse High",
+          "description": "Qualify for the fast clear time bonus in any stage."
+        },
+        "japanese": {
+          "name": "ファストタイム",
+          "description": "いずれかのステージで、ファストタイムボーナス入手。"
+        },
+        "schinese": {
+          "name": "高速通关",
+          "description": "在任意关卡获得快速通关奖励（Fast Time）。"
+        }
+      }
+    },
+    "ACHIEVEMENT_31": {
+      "translations": {
+        "english": {
+          "name": "Dude, Just Take the \"S\"",
+          "description": "Obtain an S rank in any stage."
+        },
+        "japanese": {
+          "name": "Ｓランカー",
+          "description": "いずれかのステージで、Ｓランクを取った。"
+        },
+        "schinese": {
+          "name": "S 级",
+          "description": "在任意关卡取得 S 级评价。"
+        }
+      }
+    },
+    "ACHIEVEMENT_32": {
+      "translations": {
+        "english": {
+          "name": "Asuka con Amore",
+          "description": "Forge an unbreakable bond with Asuka."
+        },
+        "japanese": {
+          "name": "アスカとの縁",
+          "description": "アスカとの縁を深めた。"
+        },
+        "schinese": {
+          "name": "与明日香的缘分",
+          "description": "与明日香建立深厚羁绊。"
+        }
+      }
+    },
+    "ACHIEVEMENT_33": {
+      "translations": {
+        "english": {
+          "name": "Sparring with Sora",
+          "description": "Forge an unbreakable bond with Sora."
+        },
+        "japanese": {
+          "name": "ソラとの縁",
+          "description": "ソラとの縁を深めた。"
+        },
+        "schinese": {
+          "name": "与空的缘分",
+          "description": "与空建立深厚羁绊。"
+        }
+      }
+    },
+    "ACHIEVEMENT_34": {
+      "translations": {
+        "english": {
+          "name": "You, yew, ewe, and Yuu...ki",
+          "description": "Forge an unbreakable bond with Yuuki."
+        },
+        "japanese": {
+          "name": "ユウキとの縁",
+          "description": "ユウキとの縁を深めた。"
+        },
+        "schinese": {
+          "name": "与祐骑的缘分",
+          "description": "与祐骑建立深厚羁绊。"
+        }
+      }
+    },
+    "ACHIEVEMENT_35": {
+      "translations": {
+        "english": {
+          "name": "Shio-rizing the Neighborhood",
+          "description": "Forge an unbreakable bond with Shio."
+        },
+        "japanese": {
+          "name": "シオとの縁",
+          "description": "シオとの縁を深めた。"
+        },
+        "schinese": {
+          "name": "与志绪的缘分",
+          "description": "与志绪建立深厚羁绊。"
+        }
+      }
+    },
+    "ACHIEVEMENT_36": {
+      "translations": {
+        "english": {
+          "name": "Salutations, Milady Mitsuki",
+          "description": "Forge an unbreakable bond with Mitsuki."
+        },
+        "japanese": {
+          "name": "ミツキとの縁",
+          "description": "ミツキとの縁を深めた。"
+        },
+        "schinese": {
+          "name": "与美月的缘分",
+          "description": "与美月建立深厚羁绊。"
+        }
+      }
+    },
+    "ACHIEVEMENT_37": {
+      "translations": {
+        "english": {
+          "name": "Up-Staging Rion",
+          "description": "Forge an unbreakable bond with Rion."
+        },
+        "japanese": {
+          "name": "リオンとの縁",
+          "description": "リオンとの縁を深めた。"
+        },
+        "schinese": {
+          "name": "与璃音的缘分",
+          "description": "与璃音建立深厚羁绊。"
+        }
+      }
+    },
+    "ACHIEVEMENT_38": {
+      "translations": {
+        "english": {
+          "name": "Breakfast(s) with Shiori",
+          "description": "Forge an unbreakable bond with Shiori."
+        },
+        "japanese": {
+          "name": "シオリとの縁",
+          "description": "シオリとの縁を深めた。"
+        },
+        "schinese": {
+          "name": "与栞的缘分",
+          "description": "与栞建立深厚羁绊。"
+        }
+      }
+    },
+    "ACHIEVEMENT_39": {
+      "translations": {
+        "english": {
+          "name": "That Ryouta Guy? Hes Cool.",
+          "description": "Forge an unbreakable bond with Ryouta."
+        },
+        "japanese": {
+          "name": "リョウタとの縁",
+          "description": "リョウタとの縁を深めた。"
+        },
+        "schinese": {
+          "name": "与辽太的缘分",
+          "description": "与辽太建立深厚羁绊。"
+        }
+      }
+    },
+    "ACHIEVEMENT_40": {
+      "translations": {
+        "english": {
+          "name": "A Day in Jun With You",
+          "description": "Forge an unbreakable bond with Jun."
+        },
+        "japanese": {
+          "name": "ジュンとの縁",
+          "description": "ジュンとの縁を深めた。"
+        },
+        "schinese": {
+          "name": "与纯的缘分",
+          "description": "与纯建立深厚羁绊。"
+        }
+      }
+    },
+    "ACHIEVEMENT_41": {
+      "translations": {
+        "english": {
+          "name": "Towa, or not Towa?",
+          "description": "Forge an unbreakable bond with Towa."
+        },
+        "japanese": {
+          "name": "トワとの縁",
+          "description": "トワとの縁を深めた。"
+        },
+        "schinese": {
+          "name": "与永远的缘分",
+          "description": "与永远建立深厚羁绊。"
+        }
+      }
+    },
+    "ACHIEVEMENT_42": {
+      "translations": {
+        "english": {
+          "name": "An Ally in Gorou",
+          "description": "Forge an unbreakable bond with Gorou."
+        },
+        "japanese": {
+          "name": "ゴロウとの縁",
+          "description": "ゴロウとの縁を深めた。"
+        },
+        "schinese": {
+          "name": "与吾郎的缘分",
+          "description": "与吾郎建立深厚羁绊。"
+        }
+      }
+    },
+    "ACHIEVEMENT_43": {
+      "translations": {
+        "english": {
+          "name": "Evanescent, Everyday",
+          "description": "Wander into the mysterious place of wonder."
+        },
+        "japanese": {
+          "name": "引き裂かれた日常",
+          "description": "謎の場所に迷い込んだ。"
+        },
+        "schinese": {
+          "name": "被破坏的日常生活",
+          "description": "误入神秘场所。"
+        }
+      }
+    },
+    "ACHIEVEMENT_44": {
+      "translations": {
+        "english": {
+          "name": "The Eclipse",
+          "description": "Clear chapter 1 -The Eclipse-"
+        },
+        "japanese": {
+          "name": "異界化（イクリプス）",
+          "description": "第１話「異界化（イクリプス）」をクリアした。"
+        },
+        "schinese": {
+          "name": "异界化",
+          "description": "完成第 1 话「异界化」。"
+        }
+      }
+    },
+    "ACHIEVEMENT_45": {
+      "translations": {
+        "english": {
+          "name": "Mysteries",
+          "description": "Clear chapter 2 -Mysteries-"
+        },
+        "japanese": {
+          "name": "怪異（グリード）",
+          "description": "第２話「怪異（グリード）」をクリアした。"
+        },
+        "schinese": {
+          "name": "异兽",
+          "description": "完成第 2 话「异兽」。"
+        }
+      }
+    },
+    "ACHIEVEMENT_46": {
+      "translations": {
+        "english": {
+          "name": "Word of God",
+          "description": "Clear chapter 3 -Word of God-"
+        },
+        "japanese": {
+          "name": "神様のいうとおり",
+          "description": "第３話「神様のいうとおり」をクリアした。"
+        },
+        "schinese": {
+          "name": "要听神明的话",
+          "description": "完成第 3 话「要听神明的话」。"
+        }
+      }
+    },
+    "ACHIEVEMENT_47": {
+      "translations": {
+        "english": {
+          "name": "BLAZE: Firestorm of Memories",
+          "description": "Clear chapter 4 -BLAZE: Firestorm of Memories-"
+        },
+        "japanese": {
+          "name": "ＢＬＡＺＥ－焔の追憶－",
+          "description": "第４話「ＢＬＡＺＥ－焔の追憶－」をクリアした。"
+        },
+        "schinese": {
+          "name": "BLAZE-焰之追忆-",
+          "description": "完成第 4 话「BLAZE-焰之追忆-」。"
+        }
+      }
+    },
+    "ACHIEVEMENT_48": {
+      "translations": {
+        "english": {
+          "name": "Hidden in the Fog",
+          "description": "Clear chapter 5 -Hidden in the Fog-"
+        },
+        "japanese": {
+          "name": "迷霧の果てに",
+          "description": "第５話「迷霧の果てに」をクリアした。"
+        },
+        "schinese": {
+          "name": "迷雾的尽头",
+          "description": "完成第 5 话「迷雾的尽头」。"
+        }
+      }
+    },
+    "ACHIEVEMENT_49": {
+      "translations": {
+        "english": {
+          "name": "Coming of Summer",
+          "description": "Clear the intermission -Coming of Summer-"
+        },
+        "japanese": {
+          "name": "夏の前日",
+          "description": "幕間「夏の前日」をクリアした。"
+        },
+        "schinese": {
+          "name": "夏日前夕",
+          "description": "完成幕间「夏日前夕」。"
+        }
+      }
+    },
+    "ACHIEVEMENT_50": {
+      "translations": {
+        "english": {
+          "name": "Wing and a Prayer",
+          "description": "Clear chapter 6 -Wing and a Prayer-"
+        },
+        "japanese": {
+          "name": "翼、翻るとき",
+          "description": "第６話「翼、翻るとき」をクリアした。"
+        },
+        "schinese": {
+          "name": "振翅之时",
+          "description": "完成第 6 话「振翅之时」。"
+        }
+      }
+    },
+    "ACHIEVEMENT_51": {
+      "translations": {
+        "english": {
+          "name": "Hollow Quake",
+          "description": "Clear chapter 7 -Hollow Quake-"
+        },
+        "japanese": {
+          "name": "虚空震（ホロウ・クエイク）",
+          "description": "第７話「虚空震（ホロウ・クエイク）」をクリアした。"
+        },
+        "schinese": {
+          "name": "虚空震",
+          "description": "完成第 7 话「虚空震」。"
+        }
+      }
+    },
+    "ACHIEVEMENT_52": {
+      "translations": {
+        "english": {
+          "name": "Endless Night",
+          "description": "Clear final chapter -Endless Night-"
+        },
+        "japanese": {
+          "name": "そして、夜は明ける",
+          "description": "最終話「そして、夜は明ける」をクリアした。"
+        },
+        "schinese": {
+          "name": "然后终将天明",
+          "description": "完成最终话「然后终将天明」。"
+        }
+      }
+    },
+    "ACHIEVEMENT_53": {
+      "translations": {
+        "english": {
+          "name": "A Legend is Born",
+          "description": "Clear epilogue -A Legend is Born-"
+        },
+        "japanese": {
+          "name": "想い、紡がれた明日へ",
+          "description": "エピローグ「想い、紡がれた明日へ」をクリアした。"
+        },
+        "schinese": {
+          "name": "前往心意造就的明日",
+          "description": "完成尾声「前往心意造就的明日」。"
+        }
+      }
+    },
+    "ACHIEVEMENT_05": {
+      "translations": {
+        "english": {
+          "name": "No Interior Motives...",
+          "description": "Fully furnish Kou's room."
+        },
+        "japanese": {
+          "name": "インテリアコレクター",
+          "description": "全ての家具アイテムをコウの部屋に設置した。"
+        },
+        "schinese": {
+          "name": "摆设收藏家",
+          "description": "将所有家具摆放在洸的房间里。"
+        }
+      }
+    },
+    "ACHIEVEMENT_06": {
+      "translations": {
+        "english": {
+          "name": "Calamity Came A-Calling",
+          "description": "Clear the After Story on Calamity difficulty."
+        },
+        "japanese": {
+          "name": "災厄を超えし者",
+          "description": "難易度カラミティでアフターストーリーをクリアした。"
+        },
+        "schinese": {
+          "name": "超越灾难者",
+          "description": "以 Calamity 难度完成后日谭。"
+        }
+      }
+    },
+    "ACHIEVEMENT_18": {
+      "translations": {
+        "english": {
+          "name": "EX Master",
+          "description": "Use EX Skill 300 times."
+        },
+        "japanese": {
+          "name": "ＥＸマスター",
+          "description": "ＥＸスキル発動回数３００回達成。"
+        },
+        "schinese": {
+          "name": "EX 大师",
+          "description": "发动 300 次 EX 技能。"
+        }
+      }
+    },
+    "ACHIEVEMENT_54": {
+      "translations": {
+        "english": {
+          "name": "From Here on Out",
+          "description": "Clear after story -From Here on Out-"
+        },
+        "japanese": {
+          "name": "これからも、きっと",
+          "description": "アフターストーリー「これからも、きっと」をクリアした。"
+        },
+        "schinese": {
+          "name": "今后一定也是如此",
+          "description": "完成后日谭「今后一定也是如此」。"
+        }
+      }
+    }
+  }
+}
