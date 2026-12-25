@@ -1,0 +1,540 @@
+{
+  "version": 2,
+  "app_id": "310060",
+  "variant_id": "default",
+  "languages": [
+    "english",
+    "schinese",
+    "tchinese"
+  ],
+  "achievements": {
+    "Squire": {
+      "translations": {
+        "english": {
+          "name": "Squire",
+          "description": "Reach Level 10"
+        },
+        "schinese": {
+          "name": "侍从",
+          "description": "达到 10 级"
+        },
+        "tchinese": {
+          "name": "侍從",
+          "description": "達到 10 級"
+        }
+      }
+    },
+    "Knight": {
+      "translations": {
+        "english": {
+          "name": "Knight",
+          "description": "Reach Level 20."
+        },
+        "schinese": {
+          "name": "骑士",
+          "description": "达到 20 级"
+        },
+        "tchinese": {
+          "name": "騎士",
+          "description": "達到 20 級"
+        }
+      }
+    },
+    "Champion": {
+      "translations": {
+        "english": {
+          "name": "Champion",
+          "description": "Reach Level 30."
+        },
+        "schinese": {
+          "name": "勇士",
+          "description": "达到 30 级"
+        },
+        "tchinese": {
+          "name": "勇士",
+          "description": "達到 30 級"
+        }
+      }
+    },
+    "Sudden Death": {
+      "translations": {
+        "english": {
+          "name": "Sudden Death",
+          "description": "Inflict an enemy with all conditions."
+        },
+        "schinese": {
+          "name": "猝死",
+          "description": "对一名敌人施加所有异常状态"
+        },
+        "tchinese": {
+          "name": "猝死",
+          "description": "對一名敵人施加所有異常狀態"
+        }
+      }
+    },
+    "Mad Scientist": {
+      "translations": {
+        "english": {
+          "name": "Mad Scientist",
+          "description": "Craft an item without a recipe."
+        },
+        "schinese": {
+          "name": "疯狂科学家",
+          "description": "在没有配方的情况下制作一件物品"
+        },
+        "tchinese": {
+          "name": "瘋狂科學家",
+          "description": "在沒有配方的情況下製作一件物品"
+        }
+      }
+    },
+    "Crafting_1": {
+      "translations": {
+        "english": {
+          "name": "Crafting +1",
+          "description": "Craft equipment with a +1 enchantment."
+        },
+        "schinese": {
+          "name": "打造 +1",
+          "description": "制作一件带有 +1 附魔的装备"
+        },
+        "tchinese": {
+          "name": "打造 +1",
+          "description": "製作一件帶有 +1 附魔的裝備"
+        }
+      }
+    },
+    "Crafting_2": {
+      "translations": {
+        "english": {
+          "name": "Crafting +2",
+          "description": "Craft equipment with a +2 enchantment."
+        },
+        "schinese": {
+          "name": "打造 +2",
+          "description": "制作一件带有 +2 附魔的装备"
+        },
+        "tchinese": {
+          "name": "打造 +2",
+          "description": "製作一件帶有 +2 附魔的裝備"
+        }
+      }
+    },
+    "Crafting_3": {
+      "translations": {
+        "english": {
+          "name": "Crafting +3",
+          "description": "Craft equipment with a +3 enchantment."
+        },
+        "schinese": {
+          "name": "打造 +3",
+          "description": "制作一件带有 +3 附魔的装备"
+        },
+        "tchinese": {
+          "name": "打造 +3",
+          "description": "製作一件帶有 +3 附魔的裝備"
+        }
+      }
+    },
+    "Dungeon Delver": {
+      "translations": {
+        "english": {
+          "name": "Dungeon Delver",
+          "description": "Clear all rooms in a dungeon."
+        },
+        "schinese": {
+          "name": "地牢探秘者",
+          "description": "清理地牢中的所有房间"
+        },
+        "tchinese": {
+          "name": "地牢探險者",
+          "description": "清理地牢中的所有房間"
+        }
+      }
+    },
+    "Just Looking": {
+      "translations": {
+        "english": {
+          "name": "I’m Just Looking",
+          "description": "Fully investigate 5 areas."
+        },
+        "schinese": {
+          "name": "我就随便看看",
+          "description": "彻底调查 5 个区域"
+        },
+        "tchinese": {
+          "name": "我就隨便看看",
+          "description": "徹底調查 5 個區域"
+        }
+      }
+    },
+    "Collector": {
+      "translations": {
+        "english": {
+          "name": "Collector",
+          "description": "Find 10 unique items."
+        },
+        "schinese": {
+          "name": "收藏家",
+          "description": "找到 10 件独特物品"
+        },
+        "tchinese": {
+          "name": "收藏家",
+          "description": "找到 10 件獨特物品"
+        }
+      }
+    },
+    "Bearded Lady": {
+      "translations": {
+        "english": {
+          "name": "Cosplay Is In My Veins",
+          "description": "Create a female dwarf character."
+        },
+        "schinese": {
+          "name": "角色扮演深入骨髓",
+          "description": "创建一名女性矮人角色"
+        },
+        "tchinese": {
+          "name": "角色扮演深入骨髓",
+          "description": "創建一名女性矮人角色"
+        }
+      }
+    },
+    "Specialist": {
+      "translations": {
+        "english": {
+          "name": "Specialist",
+          "description": "Assign 15 skills points in a single skill."
+        },
+        "schinese": {
+          "name": "专精",
+          "description": "在单个技能上分配 15 点技能点"
+        },
+        "tchinese": {
+          "name": "專精",
+          "description": "在單個技能上分配 15 點技能點"
+        }
+      }
+    },
+    "Many Talents": {
+      "translations": {
+        "english": {
+          "name": "Many Talents",
+          "description": "Assign 4 points in all four skills."
+        },
+        "schinese": {
+          "name": "多才多艺",
+          "description": "为全部四项技能各分配 4 点"
+        },
+        "tchinese": {
+          "name": "多才多藝",
+          "description": "為全部四項技能各分配 4 點"
+        }
+      }
+    },
+    "Feng Shui Master": {
+      "translations": {
+        "english": {
+          "name": "Feng Shui Master",
+          "description": "Acquire 5 pieces of Game Room furniture."
+        },
+        "schinese": {
+          "name": "风水大师",
+          "description": "获得 5 件游戏室家具"
+        },
+        "tchinese": {
+          "name": "風水大師",
+          "description": "獲得 5 件遊戲室傢俱"
+        }
+      }
+    },
+    "Dress Up": {
+      "translations": {
+        "english": {
+          "name": "Dress Up",
+          "description": "Have a character fully equipped."
+        },
+        "schinese": {
+          "name": "换装打扮",
+          "description": "让一名角色全身装备齐全"
+        },
+        "tchinese": {
+          "name": "換裝打扮",
+          "description": "讓一名角色全身裝備齊全"
+        }
+      }
+    },
+    "Heros Journey": {
+      "translations": {
+        "english": {
+          "name": "Hero’s Journey",
+          "description": "Complete the main storyline."
+        },
+        "schinese": {
+          "name": "英雄之旅",
+          "description": "完成主线剧情"
+        },
+        "tchinese": {
+          "name": "英雄之旅",
+          "description": "完成主線劇情"
+        }
+      }
+    },
+    "Bring It On": {
+      "translations": {
+        "english": {
+          "name": "Bring It On",
+          "description": "Win a boss fight."
+        },
+        "schinese": {
+          "name": "放马过来",
+          "description": "赢得一场 Boss 战"
+        },
+        "tchinese": {
+          "name": "放馬過來",
+          "description": "贏得一場 Boss 戰"
+        }
+      }
+    },
+    "The Explorer": {
+      "translations": {
+        "english": {
+          "name": "The Explorer",
+          "description": "Visit every location in the game."
+        },
+        "schinese": {
+          "name": "探索者",
+          "description": "造访游戏中的每一个地点"
+        },
+        "tchinese": {
+          "name": "探索者",
+          "description": "造訪遊戲中的每一個地點"
+        }
+      }
+    },
+    "Class Barbarian": {
+      "translations": {
+        "english": {
+          "name": "Class: Barbarian",
+          "description": "Unlock the Barbarian class."
+        },
+        "schinese": {
+          "name": "职业：野蛮人",
+          "description": "解锁野蛮人职业"
+        },
+        "tchinese": {
+          "name": "職業：野蠻人",
+          "description": "解鎖野蠻人職業"
+        }
+      }
+    },
+    "Class Ninja": {
+      "translations": {
+        "english": {
+          "name": "Class: Ninja",
+          "description": "Unlock the Ninja class."
+        },
+        "schinese": {
+          "name": "职业：忍者",
+          "description": "解锁忍者职业"
+        },
+        "tchinese": {
+          "name": "職業：忍者",
+          "description": "解鎖忍者職業"
+        }
+      }
+    },
+    "Class Warlock": {
+      "translations": {
+        "english": {
+          "name": "Class: Warlock",
+          "description": "Unlock the Warlock class."
+        },
+        "schinese": {
+          "name": "职业：术士",
+          "description": "解锁术士职业"
+        },
+        "tchinese": {
+          "name": "職業：術士",
+          "description": "解鎖術士職業"
+        }
+      }
+    },
+    "Unlucky": {
+      "translations": {
+        "english": {
+          "name": "Unlucky",
+          "description": "Roll 1 in any die roll."
+        },
+        "schinese": {
+          "name": "倒霉蛋",
+          "description": "在任何一次掷骰中掷出 1"
+        },
+        "tchinese": {
+          "name": "倒楣蛋",
+          "description": "在任何一次擲骰中擲出 1"
+        }
+      }
+    },
+    "Lucky": {
+      "translations": {
+        "english": {
+          "name": "Lucky",
+          "description": "Roll 20 in any die roll."
+        },
+        "schinese": {
+          "name": "幸运儿",
+          "description": "在任何一次掷骰中掷出 20"
+        },
+        "tchinese": {
+          "name": "幸運兒",
+          "description": "在任何一次擲骰中擲出 20"
+        }
+      }
+    },
+    "The Big Spender": {
+      "translations": {
+        "english": {
+          "name": "The Big Spender",
+          "description": "Spend over 9000 gold."
+        },
+        "schinese": {
+          "name": "挥金如土",
+          "description": "花费超过 9,000 金币"
+        },
+        "tchinese": {
+          "name": "揮金如土",
+          "description": "花費超過 9,000 金幣"
+        }
+      }
+    },
+    "Class Monk": {
+      "translations": {
+        "english": {
+          "name": "Class: Monk",
+          "description": "Unlock the Monk class."
+        },
+        "schinese": {
+          "name": "职业：武僧",
+          "description": "解锁武僧职业"
+        },
+        "tchinese": {
+          "name": "職業：武僧",
+          "description": "解鎖武僧職業"
+        }
+      }
+    },
+    "Class Knight": {
+      "translations": {
+        "english": {
+          "name": "Class: Knight",
+          "description": "Unlock the Knight class."
+        },
+        "schinese": {
+          "name": "职业：骑士",
+          "description": "解锁骑士职业"
+        },
+        "tchinese": {
+          "name": "職業：騎士",
+          "description": "解鎖騎士職業"
+        }
+      }
+    },
+    "Crafting_4": {
+      "translations": {
+        "english": {
+          "name": "Crafting +4 ",
+          "description": "Craft equipment with a +4 enchantment."
+        },
+        "schinese": {
+          "name": "打造 +4",
+          "description": "制作一件带有 +4 附魔的装备"
+        },
+        "tchinese": {
+          "name": "打造 +4",
+          "description": "製作一件帶有 +4 附魔的裝備"
+        }
+      }
+    },
+    "Crafting_5": {
+      "translations": {
+        "english": {
+          "name": "Crafting +5",
+          "description": "Craft equipment with a +5 enchantment."
+        },
+        "schinese": {
+          "name": "打造 +5",
+          "description": "制作一件带有 +5 附魔的装备"
+        },
+        "tchinese": {
+          "name": "打造 +5",
+          "description": "製作一件帶有 +5 附魔的裝備"
+        }
+      }
+    },
+    "Class Druid": {
+      "translations": {
+        "english": {
+          "name": "Class: Druid",
+          "description": "Unlock the Druid class."
+        },
+        "schinese": {
+          "name": "职业：德鲁伊",
+          "description": "解锁德鲁伊职业"
+        },
+        "tchinese": {
+          "name": "職業：德魯伊",
+          "description": "解鎖德魯伊職業"
+        }
+      }
+    },
+    "Class Psion": {
+      "translations": {
+        "english": {
+          "name": "Class: Psion",
+          "description": "Unlock the Psion class."
+        },
+        "schinese": {
+          "name": "职业：灵能者",
+          "description": "解锁灵能者职业"
+        },
+        "tchinese": {
+          "name": "職業：靈能者",
+          "description": "解鎖靈能者職業"
+        }
+      }
+    },
+    "Virtual Reality": {
+      "translations": {
+        "english": {
+          "name": "Virtual Reality",
+          "description": "Beat the virtual out of reality."
+        },
+        "schinese": {
+          "name": "虚拟现实",
+          "description": "把虚拟从现实中打出去"
+        },
+        "tchinese": {
+          "name": "虛擬實境",
+          "description": "把虛擬從現實中打出去"
+        }
+      }
+    },
+    "King": {
+      "translations": {
+        "english": {
+          "name": "King",
+          "description": "Reach Level 40."
+        },
+        "schinese": {
+          "name": "国王",
+          "description": "达到 40 级"
+        },
+        "tchinese": {
+          "name": "國王",
+          "description": "達到 40 級"
+        }
+      }
+    }
+  }
+}
