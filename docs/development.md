@@ -50,7 +50,7 @@ python workflow-scripts/check_repository.py
 
 不同游戏可以独立审核。自动合并遇到基分支并发更新时，重新获取最新 `main`，核对批准仍对应当前 head、重新验证后有界重试；真实冲突、审核失效或其他错误不得绕过。发布遇到推送竞争时，从最新 `main` 重新生成共享数据；不要把旧 PR 正文覆盖回已发布的条目。同一游戏的真实内容冲突需要维护者处理，`/force-refresh` 不保证解决此类冲突。
 
-每天 UTC 00:17，自动化根据当前 head 的维护者审核状态同步「等待更新」标签。仍需修改且最近 PR 更新与审核活动均已过去 7 天的投稿会被关闭并留言；新提交等待复审、已获批准或正在自动合并的 PR 不受影响。关闭不删除分支、不锁定讨论、不发布 Catalog。可使用 `translation_pr_maintenance.py --close-stale --dry-run` 配合仓库和令牌参数进行只读检查。
+每天 UTC 00:08（北京时间 08:08），自动化根据当前 head 的维护者审核状态同步「等待更新」标签。仍需修改且最近 PR 更新与审核活动均已过去 7 天的投稿会被关闭并留言；新提交等待复审、已获批准或正在自动合并的 PR 不受影响。关闭后清理未变化且未被其他开放 PR 使用的投稿分支，不锁定讨论、不发布 Catalog。可使用 `translation_pr_maintenance.py --close-stale --dry-run` 配合仓库和令牌参数进行只读检查。
 
 投稿内容提交以来源 issue 的 GitHub 账号署名，通过 `/update` 写入的内容提交以执行命令的账号署名。自动合并时为来源 issue 作者和本次 PR 的内容提交者添加 `Co-authored-by`，使用 GitHub 的 `noreply` 地址。同步主分支和发布 Catalog 的提交由自动化署名。
 

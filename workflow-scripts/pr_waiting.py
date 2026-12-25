@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 from datetime import UTC, datetime, timedelta
+from urllib.parse import quote, urlencode
 from typing import Any
 
 from github_repository import (
@@ -94,6 +95,37 @@ def mark_wait_for_update(repo: str, token: str, event: dict[str, Any]) -> None:
         add_issue_label(repo, token, number, WAIT_FOR_UPDATE_LABEL)
 
 
+def delete_closed_submission_branch(repo: str, token: str, pr: dict[str, Any]) -> None:
+    """Delete only the unchanged, unused branch of the submission just closed."""
+    number = int(pr["number"])
+    head = pr.get("head") or {}
+    branch = str(head.get("ref") or "")
+    sha = str(head.get("sha") or "")
+    closed = github_request("GET", repo, token, f"/pulls/{number}")
+    if (
+        not is_translation_pr(closed, repo)
+        or closed.get("state") != "closed"
+        or closed.get("merged")
+        or not is_translation_pr(pr, repo)
+        or not sha
+        or (closed.get("head") or {}).get("sha") != sha
+        or (closed.get("head") or {}).get("ref") != branch
+    ):
+        return
+
+    query = urlencode({"state": "open", "head": f"{repo.split('/', 1)[0]}:{branch}"})
+    if paginated(repo, token, f"/pulls?{query}"):
+        return
+    encoded = quote(branch, safe="/")
+    ref = github_request("GET", repo, token, f"/git/ref/heads/{encoded}", allow_404=True)
+    if ref is None:
+        return
+    if (ref.get("object") or {}).get("sha") != sha:
+        print(f"#{number}: branch advanced after the expiry check; preserving it")
+        return
+    github_request("DELETE", repo, token, f"/git/refs/heads/{encoded}", allow_404=True)
+
+
 def reconcile_waiting_prs(repo: str, token: str, *, now: datetime | None = None, dry_run: bool = False) -> None:
     now = now or datetime.now(UTC)
     pulls = paginated(repo, token, "/pulls?state=open&base=main")
@@ -121,15 +153,16 @@ def reconcile_waiting_prs(repo: str, token: str, *, now: datetime | None = None,
         if dry_run:
             continue
         # Recheck immediately before closing; never close a newer or approved submission.
-        _, current_since = current_waiting_state(repo, token, number)
+        current, current_since = current_waiting_state(repo, token, number)
         if current_since is None or now - current_since < INACTIVITY_LIMIT:
             continue
         close_pull_request(repo, token, number)
         comment_issue(
             repo, token, number,
             "本 PR 收到修改请求后已连续 7 天没有更新，现自动关闭。"
-            "感谢你的投稿！如果之后完成了修改，可以在此留言，请维护者重新打开 PR，"
-            "或按[贡献指南](https://github.com/GaBoron/steam-achievement-translation-library/blob/main/docs/CONTRIBUTING.md)重新投稿。\n\n"
+            "机器人将清理未变化且未被其他 PR 使用的投稿分支，讨论记录仍保留。"
+            "感谢你的投稿！如果之后完成了修改，可以按[贡献指南](https://github.com/GaBoron/steam-achievement-translation-library/blob/main/docs/CONTRIBUTING.md)重新投稿。\n\n"
             "This PR has been closed automatically after seven days of inactivity following a request for changes. "
-            "You may ask a maintainer to reopen it once your revision is ready. Thank you for contributing!",
+            "The unused, unchanged submission branch will be removed. Please submit again once your revision is ready. Thank you for contributing!",
         )
+        delete_closed_submission_branch(repo, token, current)
