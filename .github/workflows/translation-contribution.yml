@@ -1,6 +1,8 @@
 name: Translation library automation
 
 on:
+  schedule:
+    - cron: "8 0 * * *"
   issues:
     types: [opened, edited, reopened]
   issue_comment:
@@ -27,6 +29,30 @@ concurrency:
   queue: max
 
 jobs:
+  close-stale-translations:
+    if: ${{ github.event_name == 'schedule' && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+      pull-requests: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+
+      - name: Reconcile review labels and close inactive submissions
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python workflow-scripts/translation_pr_maintenance.py --repo "$GITHUB_REPOSITORY" --token "$GITHUB_TOKEN" --close-stale
+
   issue-review:
     needs: issue-comment-maintenance
     permissions:
@@ -304,30 +330,46 @@ jobs:
           python-version: "3.13"
 
       - name: Merge approved PR
+        id: merge-approved
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
           PR_NUMBER: ${{ github.event.pull_request.number }}
-          PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
           PR_HEAD_SHA: ${{ github.event.review.commit_id }}
         run: |
-          STATE="$(gh pr view "$PR_NUMBER" --json state --jq '.state')"
-          if [ "$STATE" != "OPEN" ]; then
-            echo "PR #$PR_NUMBER is already $STATE; skipping merge."
-            exit 0
-          fi
-          DRAFT="$(gh pr view "$PR_NUMBER" --json isDraft --jq '.isDraft')"
-          if [ "$DRAFT" = "true" ]; then
-            echo "PR #$PR_NUMBER is still a draft; skipping merge."
-            exit 0
-          fi
-          python workflow-scripts/check_repository.py --translation-pr --base-ref "$PR_BASE_SHA" --head-ref "$PR_HEAD_SHA"
-          TITLE="$(gh pr view "$PR_NUMBER" --json title --jq '.title')"
-          BODY="$(python workflow-scripts/translation_pr_maintenance.py --event "$GITHUB_EVENT_PATH" --repo "$GITHUB_REPOSITORY" --token "$GH_TOKEN" --merge-commit-body)"
-          gh pr merge "$PR_NUMBER" --auto --merge --match-head-commit "$PR_HEAD_SHA" --delete-branch --subject "$TITLE" --body "$BODY"
+          for attempt in $(seq 1 4); do
+            STATUS="$(gh pr view "$PR_NUMBER" --json state,isDraft,headRefOid,reviewDecision --jq '[.state, (.isDraft | tostring), .headRefOid, .reviewDecision] | @tsv')"
+            IFS=$'\t' read -r STATE DRAFT CURRENT_HEAD DECISION <<< "$STATUS"
+            if [ "$STATE" = "MERGED" ]; then
+              echo 'merge_requested=true' >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            if [ "$STATE" != "OPEN" ] || [ "$DRAFT" = "true" ] || [ "$CURRENT_HEAD" != "$PR_HEAD_SHA" ] || [ "$DECISION" != "APPROVED" ]; then
+              echo "PR #$PR_NUMBER is no longer eligible for this approval."
+              exit 0
+            fi
+
+            git fetch --no-tags origin main
+            PR_BASE_SHA="$(git rev-parse FETCH_HEAD)"
+            python workflow-scripts/check_repository.py --translation-pr --base-ref "$PR_BASE_SHA" --head-ref "$PR_HEAD_SHA"
+            TITLE="$(gh pr view "$PR_NUMBER" --json title --jq '.title')"
+            BODY="$(python workflow-scripts/translation_pr_maintenance.py --event "$GITHUB_EVENT_PATH" --repo "$GITHUB_REPOSITORY" --token "$GH_TOKEN" --merge-commit-body)"
+            if RESULT="$(gh pr merge "$PR_NUMBER" --auto --merge --match-head-commit "$PR_HEAD_SHA" --delete-branch --subject "$TITLE" --body "$BODY" 2>&1)"; then
+              printf '%s\n' "$RESULT"
+              echo 'merge_requested=true' >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            printf '%s\n' "$RESULT"
+            # Other independently approved submissions and Catalog publication can advance main.
+            if [[ "$RESULT" != *"Base branch was modified"* ]] || [ "$attempt" -eq 4 ]; then
+              exit 1
+            fi
+            sleep "$((attempt * 3))"
+          done
 
       - name: Wait for automatic merge
         id: wait-for-merge
+        if: ${{ steps.merge-approved.outputs.merge_requested == 'true' }}
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
