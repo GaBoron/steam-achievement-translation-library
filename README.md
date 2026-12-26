@@ -4,7 +4,7 @@
 
 社区维护的 Steam 成就译本库，提供游戏检索、多语言文本预览和文件下载。你可以选择已有译本，也可以请愿或贡献翻译。
 
-<p align="center"><a href="https://gaboron.github.io/steam-achievement-translation-library/?lang=zh"><img src="docs/badges/library.svg" alt="浏览翻译库"></a> <a href="https://github.com/GaBoron/SATLI"><img src="docs/badges/manager.svg" alt="翻译管理器"></a> <a href="https://github.com/GaBoron/steam-achievement-localizer-skill"><img src="docs/badges/skill.svg" alt="翻译 Skill"></a> <a href="docs/CONTRIBUTING.md"><img src="docs/badges/submission.svg" alt="投稿指南"></a></p>
+<p align="center"><a href="https://gaboron.github.io/steam-achievement-translation-library/?lang=zh"><img src="docs/badges/library.svg" alt="查找译本"></a> <a href="https://github.com/GaBoron/SATLI"><img src="docs/badges/manager.svg" alt="SATLI"></a> <a href="https://github.com/GaBoron/SATLI-lite"><img src="docs/badges/lite.svg" alt="SATLI lite"></a> <a href="https://github.com/GaBoron/steam-achievement-localizer-skill"><img src="docs/badges/skill.svg" alt="翻译技能"></a> <a href="https://github.com/GaBoron/steam-achievement-translation-library/issues/new?template=translation_petition_zh.yml"><img src="docs/badges/petition.svg" alt="翻译请愿"></a> <a href="docs/CONTRIBUTING.md"><img src="docs/badges/submission.svg" alt="贡献指南"></a></p>
 
 ## 查找与使用译本
 
