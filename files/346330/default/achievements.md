@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_346330.json"`
-Source SHA-256: `"20d1c4cc1986032d6435972b7822498f32a83c8a540e8f1aaf296c5c88e801fc"`
+Source SHA-256: `"49a5b05b6ee711c23ebcc1c683ee911185d7dec6799744b9267f511291da1bda"`
 Added: 101; Changed: 0; Removed: 0
 
 ## Added: `"ACH_LEVEL_5"`
@@ -156,7 +156,7 @@ Added: 101; Changed: 0; Removed: 0
 
 - **english:** `"Kill someone with a propane tank"`
 - **schinese:** `"用丙烷罐炸死一名敌人"`
-- **tchinese:** `"用油桶炸飛一名敵人"`
+- **tchinese:** `"用丙烷氣罐炸死一名敵人"`
 
 ## Added: `"ACH_WEAPON_AXE"`
 
@@ -296,7 +296,7 @@ Added: 101; Changed: 0; Removed: 0
 
 - **english:** `"Survive an entire game in Arena without using any firearms"`
 - **schinese:** `"在竞技场模式中不借助任何枪械撑过一整局"`
-- **tchinese:** `"不用任何槍械完全一章"`
+- **tchinese:** `"在競技場模式中不使用任何槍械，撐過一整場遊戲"`
 
 ## Added: `"ACH_WEP_DEAGLE"`
 
@@ -450,7 +450,7 @@ Added: 101; Changed: 0; Removed: 0
 
 - **english:** `"Get 150 kills with the Remington 700"`
 - **schinese:** `"用雷明顿 700 步枪击杀 150 名敌人"`
-- **tchinese:** `"用雷明登700步槍殺200人"`
+- **tchinese:** `"用雷明登700步槍殺150人"`
 
 ## Added: `"ACH_WEP_MINIGUN"`
 
@@ -548,7 +548,7 @@ Added: 101; Changed: 0; Removed: 0
 
 - **english:** `"Jump off the roof on 'The Rooftops'"`
 - **schinese:** `"在 'The Rooftops' 地图上从楼顶跳下去"`
-- **tchinese:** `"一不留神就..."`
+- **tchinese:** `"在 The Rooftops 地圖上從樓頂跳下去"`
 
 ## Added: `"ACH_LEVEL_100"`
 
@@ -618,7 +618,7 @@ Added: 101; Changed: 0; Removed: 0
 
 - **english:** `"Get 210 kills with the Remington 870"`
 - **schinese:** `"用雷明顿 870 霰弹枪击杀 210 名敌人"`
-- **tchinese:** `"用雷明登700散彈槍殺210人"`
+- **tchinese:** `"用雷明登870散彈槍殺210人"`
 
 ## Added: `"ACH_WEP_BRICK"`
 
@@ -640,13 +640,13 @@ Added: 101; Changed: 0; Removed: 0
 
 - **english:** `"Turtle Lover"`
 - **schinese:** `"海龟爱好者"`
-- **tchinese:** `"Turtle Lover"`
+- **tchinese:** `"海龜愛好者"`
 
 ### Description
 
 - **english:** `"You can't stop this hump train"`
-- **schinese:** `"你挡不住这列驼峰列车"`
-- **tchinese:** `"You can't stop this hump train"`
+- **schinese:** `"你拦不住这列交配专列"`
+- **tchinese:** `"你攔不住這列交配專列"`
 
 ## Added: `"ACH_TUTORIAL_COMPLETE"`
 
