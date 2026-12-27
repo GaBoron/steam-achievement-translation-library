@@ -1,0 +1,34 @@
+name: Steam achievement audit
+
+on:
+  push:
+    branches: [feat/steam-audit-1074]
+    paths: [workflow-scripts/steam_audit_report.py]
+
+permissions:
+  contents: read
+
+jobs:
+  detect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          path: code
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          persist-credentials: false
+          path: snapshot
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: python code/workflow-scripts/steam_audit_report.py --root snapshot
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: steam-audit
+          path: audit/report.json
+          retention-days: 7
