@@ -1,0 +1,88 @@
+name: Steam achievement audit
+
+on:
+  schedule:
+    - cron: '17 3 * * 2'
+  workflow_dispatch:
+    inputs:
+      app_id:
+        description: Steam App ID (empty for all)
+        type: string
+        default: ''
+      dry_run:
+        description: Report only
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: steam-achievement-audit
+  cancel-in-progress: false
+  queue: max
+
+jobs:
+  detect:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    outputs:
+      candidates: ${{ steps.scan.outputs.candidates }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - id: scan
+        env:
+          APP_ID: ${{ inputs.app_id }}
+        run: python workflow-scripts/steam_audit_report.py --app-id "$APP_ID"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: steam-audit-${{ github.run_attempt }}
+          path: audit/report.json
+          retention-days: 7
+          if-no-files-found: error
+
+  publish:
+    needs: detect
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'schedule' || inputs.dry_run == false) &&
+      needs.detect.outputs.candidates == '1'
+    environment: catalog-publication
+    concurrency:
+      group: translation-library-main-finalize
+      cancel-in-progress: false
+      queue: max
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Require the existing Catalog deploy key
+        env:
+          DEPLOY_KEY: ${{ secrets.CATALOG_DEPLOY_KEY }}
+        run: test -n "$DEPLOY_KEY"
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 0
+          ssh-key: ${{ secrets.CATALOG_DEPLOY_KEY }}
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - uses: actions/download-artifact@v4
+        with:
+          name: steam-audit-${{ github.run_attempt }}
+          path: audit
+      - run: python workflow-scripts/steam_audit_publish.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: steam-publication-${{ github.run_attempt }}
+          path: audit/report.json
+          retention-days: 7
