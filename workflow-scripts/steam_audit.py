@@ -6,7 +6,7 @@ import time
 import urllib.error
 import urllib.request
 from datetime import UTC, datetime
-from pathlib import Path
+from urllib.parse import urlsplit
 
 import catalog_v2
 from standalone_translation import decode_translation
@@ -40,6 +40,9 @@ def source(app):
     return f"https://steamcommunity.com/stats/{app}/achievements/?l=english"
 
 
+FETCH_ERRORS = (OSError, ValueError, TypeError, KeyError, AttributeError, RecursionError, http.client.HTTPException)
+
+
 class Steam:
     def __init__(self, interval=1.0):
         self.interval = interval
@@ -55,7 +58,8 @@ class Steam:
             self.next_request = time.monotonic() + self.interval
             try:
                 with urllib.request.urlopen(request, timeout=12) as response:
-                    if response.status != 200 or response.url.split("/")[2] != "steamcommunity.com":
+                    url = urlsplit(response.url)
+                    if response.status != 200 or url.netloc != "steamcommunity.com" or url.scheme != "https":
                         raise ValueError("Unexpected Steam response")
                     data = response.read(8388609)
                 if len(data) > 8388608:
@@ -80,9 +84,11 @@ def compare(local, public):
 def inspect_game(root, app, game, steam):
     record = dict(app_id=app, source=source(app), variants={}, original_text="unverified",
                   checked_at=datetime.now(UTC).isoformat(), result="unverified")
+    record["status"] = game.get("status", "current")
+    record["reason"] = "public data unavailable"
     try:
         public = steam.fetch(app)
-    except (OSError, ValueError, TypeError, KeyError, AttributeError, RecursionError, http.client.HTTPException) as exc:
+    except FETCH_ERRORS as exc:
         public = None
         record["error"] = f"HTTP {exc.code}" if isinstance(exc, urllib.error.HTTPError) else type(exc).__name__
     for key, variant in game["variants"].items():
@@ -90,14 +96,28 @@ def inspect_game(root, app, game, steam):
         if public:
             try:
                 row.update(compare(local_ids(root, app, key, variant), public))
-            except (OSError, ValueError, KeyError, TypeError) as exc:
+            except (OSError, ValueError, KeyError, TypeError, EOFError, NotImplementedError, RecursionError) as exc:
                 row["error"] = type(exc).__name__
     results = {row["result"] for row in record["variants"].values()}
+    if public:
+        record["reason"] = "unverified artifact" if "unverified" in results else "possible removal or incomplete list"
     if "match" in results:
+        record["reason"] = "matching variant"
         record["result"] = "match"
-    elif results == {"added"} and len(game["variants"]) == 1:
+    elif len(game["variants"]) > 1 and public:
+        record["reason"] = "ambiguous variant scope"
+    elif results == {"added"}:
         variant = game["variants"]["default"]
-        if not {"label", "description"} & variant.keys():
-            record["result"] = "outdated"
+        if {"label", "description"} & variant.keys():
+            record["reason"] = "ambiguous variant scope"
+        else:
+            record["reason"] = "additions not confirmed"
+            try:
+                if steam.fetch(app) == public:
+                    record.update(result="outdated", confirmed=True, reason="strict superset on two requests")
+            except FETCH_ERRORS as exc:
+                record["error"] = type(exc).__name__
     record["eligible"] = record["result"] == "outdated" and game.get("status", "current") == "current"
+    if record["result"] == "outdated" and not record["eligible"]:
+        record["skip"] = "existing catalog status"
     return record

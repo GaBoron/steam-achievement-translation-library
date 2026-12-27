@@ -36,18 +36,23 @@ def scan(root, output, steam, app_id="", limit=None, resume=False, budget=3600):
     if git("status", "--porcelain", "--", "files", "index-v2.json"):
         raise ValueError("Use a clean catalog checkout")
     games = catalog_v2.load_catalog(root=root)["games"]
+    if app_id and app_id not in games:
+        raise ValueError("App ID is not in this catalog")
+    if limit is not None and limit <= 0:
+        raise ValueError("Batch limit must be positive")
     if app_id:
         games = {app_id: games[app_id]}
     output.mkdir(parents=True, exist_ok=True)
     path = output / "report.json"
-    report = dict(snapshot=snapshot, total=len(games), games={}, requests=0, seconds=0)
+    report = dict(snapshot=snapshot, app_id=app_id, total=len(games), games={}, requests=0, seconds=0)
     if resume:
         old = json.loads(path.read_text())
-        if old["snapshot"] != snapshot or old["total"] != len(games) or not old["games"].keys() <= games.keys():
+        if (old["snapshot"] != snapshot or old["app_id"] != app_id
+                or old["total"] != len(games) or not old["games"].keys() <= games.keys()):
             raise ValueError("Checkpoint scope changed")
         report = old
         for row in report["games"].values():
-            row.update(eligible=False, cached=True)
+            row.update(eligible=False, cached=True, skip="resumed checkpoint")
     start = time.monotonic()
     requests, seconds = report["requests"], report["seconds"]
     pending = [app for app in games if app not in report["games"]]

@@ -41,6 +41,14 @@ class _SteamData(HTMLParser):
             self.chunks.append(data)
 
 
+def _check_complete(container: dict[str, Any], count: int) -> None:
+    if any(container.get(key) for key in ("has_more", "more", "next_cursor", "next_page", "truncated")):
+        raise ValueError("Partial public achievement list")
+    for key in ("total", "total_count", "total_achievements", "achievement_count"):
+        if key in container and str(container[key]) != str(count):
+            raise ValueError("Public achievement count mismatch")
+
+
 def parse_public_page(html: str, app_id: str, language: str) -> dict[str, dict[str, str]]:
     parser = _SteamData()
     parser.feed(html)
@@ -60,6 +68,8 @@ def parse_public_page(html: str, app_id: str, language: str) -> dict[str, dict[s
             for child in value:
                 visit(child)
 
+    if not isinstance(root, dict) or not isinstance(root.get("renderContext", {}), dict):
+        raise ValueError("Invalid public page structure")
     for loader in root.get("loaderData", []):
         visit(json.loads(loader, object_pairs_hook=unique_object) if isinstance(loader, str) else loader)
     query_data = root.get("renderContext", {}).get("queryData")
@@ -71,6 +81,7 @@ def parse_public_page(html: str, app_id: str, language: str) -> dict[str, dict[s
     for group in found[0]["groups"]:
         if not isinstance(group, dict) or not isinstance(group.get("achievements"), list):
             raise ValueError("Incomplete public achievement group")
+        _check_complete(group, len(group["achievements"]))
         for achievement in group["achievements"]:
             api_name = achievement.get("api_name") if isinstance(achievement, dict) else None
             if not isinstance(api_name, str) or not api_name.strip() or api_name in rows:
@@ -79,6 +90,7 @@ def parse_public_page(html: str, app_id: str, language: str) -> dict[str, dict[s
             if not isinstance(name, str) or not name.strip() or not isinstance(description, str):
                 raise ValueError(f"Public text is incomplete for {api_name}")
             rows[api_name] = {"name": name, "description": description}
+    _check_complete(found[0], len(rows))
     if not 1 <= len(rows) <= 10000:
         raise ValueError("Steam did not expose a usable achievement list")
     return rows
