@@ -41,19 +41,23 @@ class _SteamData(HTMLParser):
             self.chunks.append(data)
 
 
+class PublicDataError(ValueError):
+    """A fixed diagnostic safe for audit reports without public page content."""
+
+
 def _check_complete(container: dict[str, Any], count: int) -> None:
     if any(container.get(key) for key in ("has_more", "more", "next_cursor", "next_page", "truncated")):
-        raise ValueError("Partial public achievement list")
+        raise PublicDataError("Partial public achievement list")
     for key in ("total", "total_count", "total_achievements", "achievement_count"):
         if key in container and str(container[key]) != str(count):
-            raise ValueError("Public achievement count mismatch")
+            raise PublicDataError("Public achievement count mismatch")
 
 
-def parse_public_page(html: str, app_id: str, language: str) -> dict[str, dict[str, str]]:
+def parse_public_page(html: str, app_id: str, language: str, *, audit: bool = False) -> dict[str, dict[str, str]]:
     parser = _SteamData()
     parser.feed(html)
     if not parser.chunks:
-        raise ValueError("Steam public page contains no structured achievement data; original data is needed")
+        raise PublicDataError("Steam public page contains no structured achievement data; original data is needed")
     root = json.loads("".join(parser.chunks), object_pairs_hook=unique_object)
     found: list[dict[str, Any]] = []
 
@@ -69,30 +73,38 @@ def parse_public_page(html: str, app_id: str, language: str) -> dict[str, dict[s
                 visit(child)
 
     if not isinstance(root, dict) or not isinstance(root.get("renderContext", {}), dict):
-        raise ValueError("Invalid public page structure")
+        raise PublicDataError("Invalid public page structure")
     for loader in root.get("loaderData", []):
         visit(json.loads(loader, object_pairs_hook=unique_object) if isinstance(loader, str) else loader)
     query_data = root.get("renderContext", {}).get("queryData")
     if query_data is not None:
         visit(json.loads(query_data, object_pairs_hook=unique_object) if isinstance(query_data, str) else query_data)
     if len(found) != 1:
-        raise ValueError("Steam public data is unavailable or has ambiguous app/language identity")
+        raise PublicDataError("Steam public data is unavailable or has ambiguous app/language identity")
     rows: dict[str, dict[str, str]] = {}
     for group in found[0]["groups"]:
         if not isinstance(group, dict) or not isinstance(group.get("achievements"), list):
-            raise ValueError("Incomplete public achievement group")
-        _check_complete(group, len(group["achievements"]))
+            raise PublicDataError("Incomplete public achievement group")
+        if audit:
+            _check_complete(group, len(group["achievements"]))
+            if group.get("archived") or group.get("developeronly") or group.get("ispublic", True) is not True:
+                raise PublicDataError("Ambiguous achievement group visibility")
         for achievement in group["achievements"]:
             api_name = achievement.get("api_name") if isinstance(achievement, dict) else None
             if not isinstance(api_name, str) or not api_name.strip() or api_name in rows:
-                raise ValueError("Public data contains missing or duplicate API names")
+                raise PublicDataError("Public data contains missing or duplicate API names")
+            if audit and (achievement.get("archived") or len(api_name) > 512 or any(ord(c) < 32 for c in api_name)):
+                raise PublicDataError("Archived or invalid public achievement")
             name, description = achievement.get("name"), achievement.get("description")
             if not isinstance(name, str) or not name.strip() or not isinstance(description, str):
+                if audit:
+                    raise PublicDataError("Public text is incomplete")
                 raise ValueError(f"Public text is incomplete for {api_name}")
             rows[api_name] = {"name": name, "description": description}
-    _check_complete(found[0], len(rows))
+    if audit:
+        _check_complete(found[0], len(rows))
     if not 1 <= len(rows) <= 10000:
-        raise ValueError("Steam did not expose a usable achievement list")
+        raise PublicDataError("Steam did not expose a usable achievement list")
     return rows
 
 

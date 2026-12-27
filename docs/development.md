@@ -56,6 +56,38 @@ python workflow-scripts/check_repository.py
 
 `/update` 与 `/force-refresh` 有投稿归属、用户权限和打开状态检查。保留这些边界；PR 刷新通过合并主分支保留历史。App ID 修正仅适用于尚未入库的新游戏，并须同步独立 JSON 内的 ID。JSON-only 升级 BIN 的文本保留约束见 [贡献指南](CONTRIBUTING.md#更新时的格式限制)。
 
+## Steam 公开成就巡检
+
+[Steam achievement audit](../.github/workflows/steam-audit.yml) 每周二 UTC 03:17 正式运行。维护者也可在 Actions → Steam achievement audit → Run workflow 选择 `main`。留空 `app_id` 检查全库，填写一个已入库的数字 App ID 检查单个游戏。默认勾选 `dry_run` 只生成报告，取消勾选才会尝试自动发布。其他分支不能执行这两个作业。
+
+### 本地只读预览
+
+使用 Python 3.13，在干净的 main 快照上运行。以下各行分别用于全量、单游戏和分批运行。全量与分批示例使用不同的报告目录。
+
+```bash
+git fetch origin main
+git worktree add --detach ../audit-main FETCH_HEAD
+python workflow-scripts/steam_audit_report.py --root ../audit-main --output ../audit-all
+python workflow-scripts/steam_audit_report.py --root ../audit-main --app-id 630 --output ../audit-one
+python workflow-scripts/steam_audit_report.py --root ../audit-main --limit 100 --output ../audit-batch
+python workflow-scripts/steam_audit_report.py --root ../audit-main --limit 100 --output ../audit-batch --resume
+```
+
+每完成一个游戏就原子替换输出目录的 `report.json`。重复最后一行可继续下一批。断点仅对同一提交和检查范围有效，每个游戏最多一条记录。恢复时保留旧结果并标为 `cached`，禁止用于发布。省略 `--resume` 会重新请求并替换同目录报告。正式任务每次从头检查，单次扫描预算为 60 分钟。超过预算后保留已完成的结果和未完成数量。
+
+### 判定与报告
+
+- `steam_audit.py` 只按固定提交的 `index-v2.json` 读取正式文件。核对 SHA-256，校验独立 JSON，或解析 BIN 并核对其声明的派生 JSON。对同一游戏的所有版本复用一次 Steam 英文公开清单。请求串行，默认间隔至少一秒，超时 12 秒，429 和 5xx 指数退避，最多三次尝试。
+- 逐版本列出公开新增的 API name（`added`）和疑似移除项（`removal_candidates`）。相同数量也会比对 ID。若有匹配版本则保留游戏状态。任何缺项、分页、身份或完整性异常均不能作为自动标记依据。缺少可信的同语言历史原文，`original_text` 固定为 `unverified`，不比较译文或存档公开原文。
+- 仅有一个无版本标签和说明的 default 译本，且两次成功请求的 ID 集合相同、严格包含正式译本的所有 ID 时，才判定为确认过期。多版本范围不明确、归档或非公开组、仅有疑似移除或增删并存均交由人工复核。仅 `current` 可自动改为 `outdated`。已有状态不清除，恢复沿用投稿审核发布流程。
+- Actions Summary 按游戏统计。跳过数是确认过期中因状态、断点或发布复核而排除的数量。下载保留 7 天的 `steam-audit-*` 检查快照、时间、来源、文件哈希和差异。如有发布作业，查看 `steam-publication-*` 的 `marked` 和各游戏的 `skip`。未验证项可用单游戏预览重试。遇到大面积不可用先核对 Steam 页面与限流情况。
+
+### 正式发布与恢复
+
+检测作业只有仓库读取权限。存在候选且正式运行时，`steam_audit_publish.py` 在已有 `catalog-publication` 环境使用 `CATALOG_DEPLOY_KEY`，与投稿共用 `translation-library-main-finalize` 队列。发布前重新获取 main，核对祖先关系、游戏完整记录和文件。证据超过两小时、记录变化或仍有待发布投稿时跳过。检查通过后只提交 Catalog 状态，由 main 推送触发现有网站部署。无变化不提交。校验失败或并发推送冲突时不会强推。等待投稿发布完成后重新发起巡检，勿单独重跑失败的发布作业或复用旧 Artifact。
+
+定向回归命令为 `python -m unittest discover -s test -p test_steam_audit.py`，不依赖 Steam 登录或网络。
+
 ## 网站构建与部署
 
 [翻译库网站](https://gaboron.github.io/steam-achievement-translation-library/) 的源码位于 `web/`，使用原生 JavaScript 模块，无需 npm、框架或后端。网站消费已发布 Catalog 和译本。

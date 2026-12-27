@@ -42,12 +42,16 @@ class AuditTests(unittest.TestCase):
     def test_incomplete_pages(self):
         for field in ('"total_count": 2', '"has_more": true', '"next_cursor": "next"'):
             with self.assertRaises(ValueError):
-                audit.parse_public_page(page("A").replace('"groups"', field + ', "groups"'), "42", "english")
+                audit.parse_public_page(page("A").replace('"groups"', field + ', "groups"'), "42", "english", audit=True)
+        for field in ('"archived": true', '"ispublic": false', '"developeronly": true'):
+            with self.assertRaises(ValueError):
+                html = page("A").replace('"achievements"', field + ', "achievements"')
+                audit.parse_public_page(html, "42", "english", audit=True)
 
     @patch("steam_audit.time.sleep")
     @patch("steam_audit.urllib.request.urlopen")
     def test_backoff(self, urlopen, sleep):
-        response = Mock(status=200, url=audit.source("42"))
+        response = Mock(status=200, url=audit.source("42"), headers={})
         response.read.return_value = page("A").encode()
         handle = Mock()
         handle.__enter__ = Mock(return_value=response)
@@ -60,6 +64,10 @@ class AuditTests(unittest.TestCase):
         self.assertEqual(steam.requests, 3)
         self.assertGreater(sleep.call_args_list[1].args[0], 4.9)
         self.assertGreater(sleep.call_args_list[2].args[0], 3.9)
+        response.headers["Age"] = "301"
+        urlopen.side_effect = [handle]
+        with self.assertRaisesRegex(ValueError, "Stale"):
+            steam.fetch("42")
 
 
 class CatalogTests(unittest.TestCase):
@@ -108,6 +116,13 @@ class CatalogTests(unittest.TestCase):
         path.write_bytes(b"changed")
         with self.assertRaises(ValueError):
             audit.local_ids(self.root, "42", "default", variant)
+
+    def test_unverified_input(self):
+        self.steam.fetch.side_effect = audit.PublicDataError("Public text is incomplete")
+        row = self.inspect()
+        self.assertFalse(row["eligible"])
+        self.assertEqual(row["error"], "Public text is incomplete")
+        self.assertNotIn("Old", json.dumps(row))
 
     def test_confirmation(self):
         for second in (TimeoutError(), {"A"}, {"A", "C"}):
@@ -162,6 +177,20 @@ class CatalogTests(unittest.TestCase):
             self.assertNotIn("marked", report)
             self.games["42"].pop("status", None)
             pending.unlink(missing_ok=True)
+
+    @patch("steam_audit_publish.run")
+    def test_validator_failure(self, run):
+        def command(args):
+            if args[1] == "workflow-scripts/check_repository.py":
+                raise subprocess.CalledProcessError(1, args)
+            return Mock(stdout=json.dumps(self.catalog))
+
+        run.side_effect = command
+        report = dict(snapshot="a" * 40, games={"42": self.inspect()})
+        with self.assertRaises(subprocess.CalledProcessError):
+            publication.publish(report, self.root)
+        self.assertFalse(any(c.args[0][1] in {"commit", "push"} for c in run.call_args_list))
+        self.assertNotIn("marked", report)
 
     @patch("steam_audit_publish.configure_git_identity")
     @patch("steam_audit_publish.run")

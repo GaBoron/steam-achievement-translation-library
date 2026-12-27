@@ -10,7 +10,7 @@ from urllib.parse import urlsplit
 
 import catalog_v2
 from standalone_translation import decode_translation
-from steam_public_achievements import parse_public_page
+from steam_public_achievements import PublicDataError, parse_public_page
 from translation_json import expected_translation
 
 
@@ -37,10 +37,18 @@ def local_ids(root, app, key, variant):
 
 
 def source(app):
-    return f"https://steamcommunity.com/stats/{app}/achievements/?l=english"
+    return f"https://steamcommunity.com/achievements/{app}?l=english"
 
 
 FETCH_ERRORS = (OSError, ValueError, TypeError, KeyError, AttributeError, RecursionError, http.client.HTTPException)
+
+
+def diagnostic(exc):
+    if isinstance(exc, PublicDataError):
+        return str(exc)
+    if isinstance(exc, urllib.error.HTTPError):
+        return f"HTTP {exc.code}"
+    return type(exc).__name__
 
 
 class Steam:
@@ -61,10 +69,12 @@ class Steam:
                     url = urlsplit(response.url)
                     if response.status != 200 or url.netloc != "steamcommunity.com" or url.scheme != "https":
                         raise ValueError("Unexpected Steam response")
+                    if int(response.headers.get("Age", "0")) > 300:
+                        raise PublicDataError("Stale cached response")
                     data = response.read(8388609)
                 if len(data) > 8388608:
                     raise ValueError("Oversize page")
-                return set(parse_public_page(data.decode(), app, "english"))
+                return set(parse_public_page(data.decode(), app, "english", audit=True))
             except urllib.error.HTTPError as exc:
                 if exc.code != 429 and not 500 <= exc.code < 600:
                     raise
@@ -90,14 +100,15 @@ def inspect_game(root, app, game, steam):
         public = steam.fetch(app)
     except FETCH_ERRORS as exc:
         public = None
-        record["error"] = f"HTTP {exc.code}" if isinstance(exc, urllib.error.HTTPError) else type(exc).__name__
+        record["error"] = diagnostic(exc)
     for key, variant in game["variants"].items():
         row = record["variants"][key] = dict(sha256=digest(variant), result="unverified")
-        if public:
-            try:
-                row.update(compare(local_ids(root, app, key, variant), public))
-            except (OSError, ValueError, KeyError, TypeError, EOFError, NotImplementedError, RecursionError) as exc:
-                row["error"] = type(exc).__name__
+        try:
+            local = local_ids(root, app, key, variant)
+            if public:
+                row.update(compare(local, public))
+        except (OSError, ValueError, KeyError, TypeError, EOFError, NotImplementedError, RecursionError) as exc:
+            row["error"] = type(exc).__name__
     results = {row["result"] for row in record["variants"].values()}
     if public:
         record["reason"] = "unverified artifact" if "unverified" in results else "possible removal or incomplete list"
@@ -116,7 +127,7 @@ def inspect_game(root, app, game, steam):
                 if steam.fetch(app) == public:
                     record.update(result="outdated", confirmed=True, reason="strict superset on two requests")
             except FETCH_ERRORS as exc:
-                record["error"] = type(exc).__name__
+                record["error"] = diagnostic(exc)
     record["eligible"] = record["result"] == "outdated" and game.get("status", "current") == "current"
     if record["result"] == "outdated" and not record["eligible"]:
         record["skip"] = "existing catalog status"
