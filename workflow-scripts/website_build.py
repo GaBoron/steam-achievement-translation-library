@@ -200,7 +200,12 @@ def build_site(
     if refresh_icons and missing_by_app:
         bundled_icons = refresh_missing_achievement_icons(missing_by_app, bundled_icons)
     for app_id in app_ids:
-        merged = {**bundled_icons.get(app_id, {}), **schema_icons.get(app_id, {})}
+        expected = expected_achievements.get(app_id, set())
+        merged = {
+            api_name: icon
+            for api_name, icon in {**bundled_icons.get(app_id, {}), **schema_icons.get(app_id, {})}.items()
+            if api_name in expected
+        }
         if merged:
             payloads[PurePosixPath("achievement-icons") / f"{app_id}.json"] = render_game_icons(merged)
     revision = subprocess.run(

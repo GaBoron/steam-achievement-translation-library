@@ -23,9 +23,13 @@ export async function loadAchievementIcons(appId) {
     try {
       const url = new URL(`./achievement-icons/${encodeURIComponent(appId)}.json`, document.baseURI);
       const response = await fetch(url, { cache: 'no-cache', signal: controller.signal });
-      if (!response.ok) return Object.create(null);
+      if (!response.ok) {
+        if (response.status !== 404) iconCache.delete(appId);
+        return Object.create(null);
+      }
       return sanitizeIconMap(await response.json());
     } catch {
+      iconCache.delete(appId);
       return Object.create(null);
     } finally {
       clearTimeout(timeout);

@@ -5,7 +5,7 @@ import argparse
 import json
 import re
 import sys
-from collections.abc import Iterable
+from collections.abc import Callable, Iterable
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from http.client import HTTPException
 from html.parser import HTMLParser
@@ -144,6 +144,7 @@ def refresh_missing_achievement_icons(
     existing: dict[str, dict[str, str]],
     *,
     max_workers: int = 6,
+    fetcher: Callable[[str], dict[str, str]] | None = None,
 ) -> dict[str, dict[str, str]]:
     """Fetch public Steam icons for apps with missing achievement icons."""
     result: dict[str, dict[str, str]] = {
@@ -155,9 +156,10 @@ def refresh_missing_achievement_icons(
     if not targets:
         return result
 
+    fetch_fn = fetcher or fetch_public_achievement_icons
     with ThreadPoolExecutor(max_workers=max_workers) as executor:
         futures = {
-            executor.submit(fetch_public_achievement_icons, app_id): app_id
+            executor.submit(fetch_fn, app_id): app_id
             for app_id in targets
         }
         for future in as_completed(futures):
@@ -196,8 +198,9 @@ def render_game_icons(icons: dict[str, str]) -> bytes:
     return (json.dumps(ordered, separators=(",", ":"), ensure_ascii=False) + "\n").encode("utf-8")
 
 
-def _collect_missing_by_app(root: Path) -> dict[str, set[str]]:
-    catalog = json.loads((root / "index-v2.json").read_text(encoding="utf-8"))
+def _collect_missing_by_app(root: Path, catalog: dict[str, Any] | None = None) -> dict[str, set[str]]:
+    if catalog is None:
+        catalog = json.loads((root / "index-v2.json").read_text(encoding="utf-8"))
     missing_by_app: dict[str, set[str]] = {}
     for app_id, game in catalog["games"].items():
         schema_icons: dict[str, str] = {}
@@ -222,6 +225,46 @@ def _collect_missing_by_app(root: Path) -> dict[str, set[str]]:
         if missing:
             missing_by_app[app_id] = missing
     return missing_by_app
+
+
+def sync_baseline_icons(
+    catalog: dict[str, Any],
+    *,
+    root: Path,
+    baseline_path: Path | None = None,
+    fetcher: Callable[[str], dict[str, str]] | None = None,
+) -> bool:
+    """Sync the bundled fallback icon baseline for new/updated achievements and prune stale entries."""
+    target = baseline_path or (root / "workflow-scripts" / "assets" / DEFAULT_BASELINE_PATH.name)
+    missing_by_app = _collect_missing_by_app(root, catalog)
+    existing: dict[str, dict[str, str]] = {}
+    if target.is_file():
+        raw_existing = parse_bundled_icons(
+            json.loads(target.read_text(encoding="utf-8")),
+            missing_by_app.keys(),
+        )
+        for app_id, mapping in raw_existing.items():
+            allowed = missing_by_app[app_id]
+            pruned = {api_name: icon for api_name, icon in mapping.items() if api_name in allowed}
+            if pruned:
+                existing[app_id] = pruned
+
+    uncovered_by_app = {
+        app_id: uncovered
+        for app_id, missing in missing_by_app.items()
+        if (uncovered := missing - set(existing.get(app_id, {})))
+    }
+    updated = (
+        refresh_missing_achievement_icons(uncovered_by_app, existing, fetcher=fetcher)
+        if uncovered_by_app
+        else existing
+    )
+    new_bytes = render_bundled_icons(updated)
+    if target.is_file() and target.read_bytes() == new_bytes:
+        return False
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_bytes(new_bytes)
+    return True
 
 
 def main() -> None:
