@@ -49,8 +49,16 @@ jobs:
               subprocess.run(["node", "--check", "--input-type=module"], input=path.read_bytes(), check=True)
           PY
 
+      - name: Restore Steam achievement icon cache
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/steam-achievement-icons-cache.json
+          key: steam-achievement-icons-${{ hashFiles('index-v2.json') }}
+          restore-keys: |
+            steam-achievement-icons-
+
       - name: Build website and verify published downloads
-        run: python workflow-scripts/build_website.py --refresh-covers --refresh-icons --output "$RUNNER_TEMP/translation-library-site"
+        run: python workflow-scripts/build_website.py --refresh-covers --refresh-icons --icon-cache "$RUNNER_TEMP/steam-achievement-icons-cache.json" --output "$RUNNER_TEMP/translation-library-site"
 
       - name: Upload website
         uses: actions/upload-pages-artifact@v4

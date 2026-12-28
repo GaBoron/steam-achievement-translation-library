@@ -5,6 +5,7 @@ import json
 import posixpath
 import re
 import subprocess
+import sys
 from html.parser import HTMLParser
 from pathlib import Path, PurePosixPath
 
@@ -15,11 +16,11 @@ from catalog_v2 import schema_relative_path, translation_json_relative_path, val
 from steam_schema import load_schema, schema_languages, sha256, validate_schema_structure
 from translation_json import render_translation
 from steam_achievement_icons import (
-    DEFAULT_BASELINE_PATH,
     extract_schema_icons,
-    parse_bundled_icons,
+    parse_icon_cache,
     refresh_missing_achievement_icons,
     render_game_icons,
+    render_icon_cache,
 )
 from steam_cover_images import parse_cover_images, refresh_cover_images, render_cover_images
 
@@ -176,6 +177,7 @@ def build_site(
     root: Path = ROOT,
     refresh_covers: bool = False,
     refresh_icons: bool = False,
+    icon_cache: Path | None = None,
 ) -> tuple[Path, int, int, int]:
     root = root.resolve(strict=True)
     target = _fresh_output(root, output)
@@ -188,22 +190,36 @@ def build_site(
     if refresh_covers:
         covers = refresh_cover_images(app_ids, covers)
     payloads[cover_path] = render_cover_images(covers)
-    baseline_path = root / "workflow-scripts" / "assets" / DEFAULT_BASELINE_PATH.name
-    bundled_icons: dict[str, dict[str, str]] = {}
-    if baseline_path.is_file():
-        bundled_icons = parse_bundled_icons(json.loads(baseline_path.read_text(encoding="utf-8")), app_ids)
+    cached_icons: dict[str, dict[str, str]] = {}
+    if icon_cache is not None and icon_cache.is_file():
+        try:
+            cached_icons = parse_icon_cache(json.loads(icon_cache.read_text(encoding="utf-8")), app_ids)
+        except (OSError, UnicodeError, ValueError) as exc:
+            print(f"WARNING: Ignoring unreadable Steam achievement icon cache {icon_cache}: {exc}", file=sys.stderr)
     missing_by_app = {
         app_id: missing
         for app_id, expected in expected_achievements.items()
         if (missing := expected - set(schema_icons.get(app_id, {})))
     }
     if refresh_icons and missing_by_app:
-        bundled_icons = refresh_missing_achievement_icons(missing_by_app, bundled_icons)
+        cached_icons = refresh_missing_achievement_icons(missing_by_app, cached_icons)
+        if icon_cache is not None:
+            pruned_cache = {
+                app_id: {
+                    api_name: icon
+                    for api_name, icon in mapping.items()
+                    if api_name in missing_by_app.get(app_id, set())
+                }
+                for app_id, mapping in cached_icons.items()
+            }
+            pruned_cache = {app_id: mapping for app_id, mapping in pruned_cache.items() if mapping}
+            icon_cache.parent.mkdir(parents=True, exist_ok=True)
+            icon_cache.write_bytes(render_icon_cache(pruned_cache))
     for app_id in app_ids:
         expected = expected_achievements.get(app_id, set())
         merged = {
             api_name: icon
-            for api_name, icon in {**bundled_icons.get(app_id, {}), **schema_icons.get(app_id, {})}.items()
+            for api_name, icon in {**cached_icons.get(app_id, {}), **schema_icons.get(app_id, {})}.items()
             if api_name in expected
         }
         if merged:

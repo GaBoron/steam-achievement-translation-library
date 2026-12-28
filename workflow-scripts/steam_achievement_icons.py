@@ -1,7 +1,6 @@
 """Extract and refresh Steam achievement icon filenames for the static website."""
 from __future__ import annotations
 
-import argparse
 import json
 import re
 import sys
@@ -9,17 +8,15 @@ from collections.abc import Callable, Iterable
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from http.client import HTTPException
 from html.parser import HTMLParser
-from pathlib import Path
 from typing import Any
 from urllib.request import Request, urlopen
 
-from steam_schema import Node, achievement_nodes, first_str, load_schema, nested
+from steam_schema import Node, achievement_nodes, first_str, nested
 
 
 VALID_ICON_RE = re.compile(r"^[A-Za-z0-9_-]{1,128}\.(?:jpg|jpeg|png|webp)$")
 PUBLIC_PAGE_LIMIT = 8 * 1024 * 1024
 USER_AGENT = "SATLI website build"
-DEFAULT_BASELINE_PATH = Path(__file__).resolve().parent / "assets" / "steam-achievement-icons.json"
 
 
 class _ValveSSRDataParser(HTMLParser):
@@ -120,10 +117,10 @@ def fetch_public_achievement_icons(app_id: str, *, timeout: float = 15.0) -> dic
     return parse_public_achievement_icons(data.decode("utf-8"), app_id)
 
 
-def parse_bundled_icons(payload: object, app_ids: Iterable[str]) -> dict[str, dict[str, str]]:
+def parse_icon_cache(payload: object, app_ids: Iterable[str]) -> dict[str, dict[str, str]]:
     """Keep only validated icon mappings belonging to the requested catalog games."""
     if not isinstance(payload, dict):
-        raise ValueError("Steam achievement icon metadata must be an object")
+        raise ValueError("Steam achievement icon cache must be an object")
     allowed = set(app_ids)
     parsed: dict[str, dict[str, str]] = {}
     for app_id, mapping in payload.items():
@@ -169,7 +166,7 @@ def refresh_missing_achievement_icons(
             except (OSError, HTTPException, ValueError, KeyError, TypeError) as exc:
                 print(
                     f"WARNING: Steam achievement icon refresh failed for app {app_id}; "
-                    f"keeping existing icon metadata: {exc}",
+                    f"keeping cached icon metadata: {exc}",
                     file=sys.stderr,
                 )
                 continue
@@ -184,130 +181,15 @@ def refresh_missing_achievement_icons(
     return result
 
 
-def render_bundled_icons(icons_by_app: dict[str, dict[str, str]]) -> bytes:
+def render_icon_cache(icons_by_app: dict[str, dict[str, str]]) -> bytes:
     ordered = {
         app_id: dict(sorted(icons_by_app[app_id].items()))
         for app_id in sorted(icons_by_app, key=int)
         if icons_by_app[app_id]
     }
-    return (json.dumps(ordered, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
+    return (json.dumps(ordered, separators=(",", ":"), ensure_ascii=False) + "\n").encode("utf-8")
 
 
 def render_game_icons(icons: dict[str, str]) -> bytes:
     ordered = dict(sorted(icons.items()))
     return (json.dumps(ordered, separators=(",", ":"), ensure_ascii=False) + "\n").encode("utf-8")
-
-
-def _collect_missing_by_app(root: Path, catalog: dict[str, Any] | None = None) -> dict[str, set[str]]:
-    if catalog is None:
-        catalog = json.loads((root / "index-v2.json").read_text(encoding="utf-8"))
-    missing_by_app: dict[str, set[str]] = {}
-    for app_id, game in catalog["games"].items():
-        schema_icons: dict[str, str] = {}
-        expected: set[str] = set()
-        variant_ids = sorted(game["variants"], key=lambda vid: (vid != "default", vid))
-        for variant_id in variant_ids:
-            variant = game["variants"][variant_id]
-            stem = root / "files" / app_id / variant_id / f"UserGameStatsSchema_{app_id}"
-            if variant.get("format") == "json":
-                payload = json.loads(stem.with_suffix(".json").read_text(encoding="utf-8"))
-                expected.update(payload.get("achievements", {}).keys())
-            else:
-                _, nodes = load_schema(stem.with_suffix(".bin"))
-                extracted = extract_schema_icons(nodes)
-                for api_name, icon in extracted.items():
-                    schema_icons.setdefault(api_name, icon)
-                for achievement in achievement_nodes(nodes):
-                    api_name = first_str(achievement, "name").strip()
-                    if api_name:
-                        expected.add(api_name)
-        missing = expected - set(schema_icons)
-        if missing:
-            missing_by_app[app_id] = missing
-    return missing_by_app
-
-
-def sync_baseline_icons(
-    catalog: dict[str, Any],
-    *,
-    root: Path,
-    baseline_path: Path | None = None,
-    fetcher: Callable[[str], dict[str, str]] | None = None,
-) -> bool:
-    """Sync the bundled fallback icon baseline for new/updated achievements and prune stale entries."""
-    target = baseline_path or (root / "workflow-scripts" / "assets" / DEFAULT_BASELINE_PATH.name)
-    missing_by_app = _collect_missing_by_app(root, catalog)
-    existing: dict[str, dict[str, str]] = {}
-    if target.is_file():
-        raw_existing = parse_bundled_icons(
-            json.loads(target.read_text(encoding="utf-8")),
-            missing_by_app.keys(),
-        )
-        for app_id, mapping in raw_existing.items():
-            allowed = missing_by_app[app_id]
-            pruned = {api_name: icon for api_name, icon in mapping.items() if api_name in allowed}
-            if pruned:
-                existing[app_id] = pruned
-
-    uncovered_by_app = {
-        app_id: uncovered
-        for app_id, missing in missing_by_app.items()
-        if (uncovered := missing - set(existing.get(app_id, {})))
-    }
-    updated = (
-        refresh_missing_achievement_icons(uncovered_by_app, existing, fetcher=fetcher)
-        if uncovered_by_app
-        else existing
-    )
-    new_bytes = render_bundled_icons(updated)
-    if target.is_file() and target.read_bytes() == new_bytes:
-        return False
-    target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_bytes(new_bytes)
-    return True
-
-
-def main() -> None:
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument(
-        "--write-baseline",
-        action="store_true",
-        help="Refresh and write the bundled fallback icon baseline for achievements missing BIN icons",
-    )
-    parser.add_argument(
-        "--output",
-        type=Path,
-        default=DEFAULT_BASELINE_PATH,
-        help="Output JSON path for --write-baseline",
-    )
-    parser.add_argument(
-        "--root",
-        type=Path,
-        default=Path(__file__).resolve().parent.parent,
-        help="Repository root directory",
-    )
-    args = parser.parse_args()
-    if not args.write_baseline:
-        parser.error("Specify --write-baseline")
-
-    root = args.root.resolve(strict=True)
-    missing_by_app = _collect_missing_by_app(root)
-    existing: dict[str, dict[str, str]] = {}
-    if args.output.is_file():
-        existing = parse_bundled_icons(
-            json.loads(args.output.read_text(encoding="utf-8")),
-            missing_by_app.keys(),
-        )
-    refreshed = refresh_missing_achievement_icons(missing_by_app, existing)
-    args.output.parent.mkdir(parents=True, exist_ok=True)
-    args.output.write_bytes(render_bundled_icons(refreshed))
-    total_icons = sum(len(mapping) for mapping in refreshed.values())
-    total_missing = sum(len(missing) for missing in missing_by_app.values())
-    print(
-        f"Targeted {len(missing_by_app)} apps ({total_missing} achievements missing BIN icons); "
-        f"wrote {len(refreshed)} apps ({total_icons} icons) to {args.output}"
-    )
-
-
-if __name__ == "__main__":
-    main()
