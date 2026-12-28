@@ -14,11 +14,18 @@ from urllib.parse import unquote, urlsplit
 from catalog_v2 import schema_relative_path, translation_json_relative_path, validate_catalog
 from steam_schema import load_schema, schema_languages, sha256, validate_schema_structure
 from translation_json import render_translation
+from steam_achievement_icons import (
+    DEFAULT_BASELINE_PATH,
+    extract_schema_icons,
+    parse_bundled_icons,
+    refresh_missing_achievement_icons,
+    render_game_icons,
+)
 from steam_cover_images import parse_cover_images, refresh_cover_images, render_cover_images
 
 
 ROOT = Path(__file__).resolve().parent.parent
-RESERVED_PATHS = {"index-v2.json", "site-meta.json", ".nojekyll", "files"}
+RESERVED_PATHS = {"index-v2.json", "site-meta.json", ".nojekyll", "files", "achievement-icons"}
 MODULE_REFERENCE_RE = re.compile(
     r"\b(?:import\s+(?:[^;\"']*?\s+from\s+)?|export\s+[^;\"']*?\s+from\s+)[\"']([^\"']+)[\"']"
     r"|\bimport\s*\(\s*[\"']([^\"']+)[\"']",
@@ -92,16 +99,28 @@ def _asset_payloads(root: Path) -> dict[PurePosixPath, bytes]:
     return payloads
 
 
-def _catalog_payloads(root: Path) -> tuple[dict[PurePosixPath, bytes], int, int]:
+def _catalog_payloads(
+    root: Path,
+) -> tuple[dict[PurePosixPath, bytes], int, int, dict[str, dict[str, str]], dict[str, set[str]]]:
     catalog_bytes = _source_file(root, PurePosixPath("index-v2.json")).read_bytes()
     catalog = validate_catalog(json.loads(catalog_bytes))
     payloads = {PurePosixPath("index-v2.json"): catalog_bytes}
+    schema_icons: dict[str, dict[str, str]] = {}
+    expected_achievements: dict[str, set[str]] = {}
     variants = 0
     for game_id, game in catalog["games"].items():
-        for variant_id, variant in game["variants"].items():
+        variant_ids = sorted(game["variants"], key=lambda vid: (vid != "default", vid))
+        for variant_id in variant_ids:
+            variant = game["variants"][variant_id]
             if variant.get("format") == "json":
                 relative = PurePosixPath(translation_json_relative_path(game_id, variant_id))
-                payloads[relative] = indexed_standalone(_source_file(root, relative), game_id, variant_id, variant)
+                standalone_bytes = indexed_standalone(_source_file(root, relative), game_id, variant_id, variant)
+                payloads[relative] = standalone_bytes
+                standalone_payload = json.loads(standalone_bytes)
+                if isinstance(standalone_payload.get("achievements"), dict):
+                    expected_achievements.setdefault(game_id, set()).update(
+                        standalone_payload["achievements"].keys(),
+                    )
                 variants += 1
                 continue
             relative = PurePosixPath(schema_relative_path(game_id, variant_id))
@@ -118,6 +137,12 @@ def _catalog_payloads(root: Path) -> tuple[dict[PurePosixPath, bytes], int, int]
                 if actual != indexed:
                     raise ValueError(f"{relative}: {field} does not match Catalog V2")
             payloads[relative] = binary
+            game_icons = schema_icons.setdefault(game_id, {})
+            for api_name, icon in extract_schema_icons(nodes).items():
+                game_icons.setdefault(api_name, icon)
+            expected_achievements.setdefault(game_id, set()).update(
+                row["api_name"] for row in rows if row.get("api_name")
+            )
             if "json" in variant:
                 json_relative = PurePosixPath(translation_json_relative_path(game_id, variant_id))
                 # Git's Windows checkout can expand canonical LF to CRLF.
@@ -130,7 +155,7 @@ def _catalog_payloads(root: Path) -> tuple[dict[PurePosixPath, bytes], int, int]
                     raise ValueError(f"{json_relative}: translation JSON does not match its source BIN")
                 payloads[json_relative] = content
             variants += 1
-    return payloads, len(catalog["games"]), variants
+    return payloads, len(catalog["games"]), variants, schema_icons, expected_achievements
 
 
 def _fresh_output(root: Path, output: Path) -> Path:
@@ -145,11 +170,17 @@ def _fresh_output(root: Path, output: Path) -> Path:
     return resolved
 
 
-def build_site(output: Path, *, root: Path = ROOT, refresh_covers: bool = False) -> tuple[Path, int, int, int]:
+def build_site(
+    output: Path,
+    *,
+    root: Path = ROOT,
+    refresh_covers: bool = False,
+    refresh_icons: bool = False,
+) -> tuple[Path, int, int, int]:
     root = root.resolve(strict=True)
     target = _fresh_output(root, output)
     payloads = _asset_payloads(root)
-    catalog_payloads, games, variants = _catalog_payloads(root)
+    catalog_payloads, games, variants, schema_icons, expected_achievements = _catalog_payloads(root)
     payloads.update(catalog_payloads)
     app_ids = json.loads(payloads[PurePosixPath("index-v2.json")])["games"]
     cover_path = PurePosixPath("steam-covers.json")
@@ -157,6 +188,21 @@ def build_site(output: Path, *, root: Path = ROOT, refresh_covers: bool = False)
     if refresh_covers:
         covers = refresh_cover_images(app_ids, covers)
     payloads[cover_path] = render_cover_images(covers)
+    baseline_path = root / "workflow-scripts" / "assets" / DEFAULT_BASELINE_PATH.name
+    bundled_icons: dict[str, dict[str, str]] = {}
+    if baseline_path.is_file():
+        bundled_icons = parse_bundled_icons(json.loads(baseline_path.read_text(encoding="utf-8")), app_ids)
+    missing_by_app = {
+        app_id: missing
+        for app_id, expected in expected_achievements.items()
+        if (missing := expected - set(schema_icons.get(app_id, {})))
+    }
+    if refresh_icons and missing_by_app:
+        bundled_icons = refresh_missing_achievement_icons(missing_by_app, bundled_icons)
+    for app_id in app_ids:
+        merged = {**bundled_icons.get(app_id, {}), **schema_icons.get(app_id, {})}
+        if merged:
+            payloads[PurePosixPath("achievement-icons") / f"{app_id}.json"] = render_game_icons(merged)
     revision = subprocess.run(
         ["git", "rev-parse", "HEAD"], cwd=root, check=True, capture_output=True, text=True,
     ).stdout.strip()

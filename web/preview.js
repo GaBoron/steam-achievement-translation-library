@@ -1,3 +1,4 @@
+import { achievementIcon, loadAchievementIcons } from './achievement-icons.js';
 import { loadPreview } from './catalog.js';
 import { el, button } from './elements.js';
 import { t, variantLabel } from './i18n.js';
@@ -13,6 +14,7 @@ export function createPreview({ game, locale, variantId, onVariant }) {
   let language;
   let requested = false;
   let rows = null;
+  let icons = Object.create(null);
   let page = 1;
   let generation = 0;
   let disposed = false;
@@ -78,9 +80,10 @@ export function createPreview({ game, locale, variantId, onVariant }) {
     content.setAttribute('aria-busy', 'true');
     replaceContent(content, el('p', { role: 'status', className: 'loading-line' }, t(locale, 'previewLoading')));
     try {
-      const next = await loadPreview(game, selected);
+      const [next, nextIcons] = await Promise.all([loadPreview(game, selected), loadAchievementIcons(game.appId)]);
       if (disposed || version !== generation) return;
       rows = next;
+      icons = nextIcons;
       renderRows();
     } catch (error) {
       if (disposed || version !== generation) return;
@@ -102,7 +105,8 @@ export function createPreview({ game, locale, variantId, onVariant }) {
       rows.slice(start, start + pageSize).map((row, index) => {
         const translation = row.translations[language];
         return el('li', {}, el('span', { className: 'achievement-number', 'aria-hidden': 'true' }, String(start + index + 1).padStart(2, '0')),
-          el('div', {}, el('h3', {}, translation?.name || t(locale, 'emptyName')),
+          achievementIcon(game.appId, icons[row.id]),
+          el('div', { className: 'achievement-body' }, el('h3', {}, translation?.name || t(locale, 'emptyName')),
             el('p', { className: !translation?.description ? 'muted' : '' }, translation ? translation.description || t(locale, 'emptyDescription') : t(locale, 'translationUnavailable')),
             el('code', { className: 'achievement-id' }, row.id)));
       }));
