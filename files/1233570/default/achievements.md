@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_1233570.bin"`
-Source SHA-256: `"2a5c1d6462e37af656851cf48a95c931f1250e853ec5ec39abce80ba3014e3e6"`
+Source SHA-256: `"d35cba762330bccba39e02c31b95375c25139eac168c58386630561bc89fcf5d"`
 Added: 49; Changed: 0; Removed: 0
 
 ## Added: `"Achievement_GOSCC_1"`
@@ -420,7 +420,7 @@ Added: 49; Changed: 0; Removed: 0
 - **japanese:** `"クルーガーのグリッドプリントを奪う"`
 - **polish:** `"Zniszcz to, co należy do niego."`
 - **russian:** `"Забрать у врага и разрушить"`
-- **schinese:** `"拿走属于他们的东西，粉碎殆尽"`
+- **schinese:** `"拿走属于他的东西，粉碎殆尽"`
 - **spanish:** `"Arrebátale lo que es suyo y haz que se desmorone."`
 - **tchinese:** `"拿走屬於他的東西，粉碎殆盡"`
 
@@ -1170,7 +1170,7 @@ Added: 49; Changed: 0; Removed: 0
 - **japanese:** `"荷物を10回配達する"`
 - **polish:** `"Dostarcz 10 przesyłek."`
 - **russian:** `"Доставьте 10 пакетов"`
-- **schinese:** `"完成 10 次竞速赛跑"`
+- **schinese:** `"递送 10 个包裹"`
 - **spanish:** `"Entrega 10 paquetes."`
 - **tchinese:** `"遞送 10 個包裹"`
 
