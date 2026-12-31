@@ -1,8 +1,8 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_704850.bin"`
-Source SHA-256: `"1c2352ed05fc745da412ec8cf27870a86924daa15f8f20fe0733f55149d5c63a"`
-Added: 11; Changed: 6; Removed: 0
+Source SHA-256: `"b93cd2a23da8cf60f183c98e8329a48f5602e1a09ff6b269837846135820ac41"`
+Added: 11; Changed: 5; Removed: 0
 
 ## Changed: `"ACHALARMS"`
 
@@ -16,19 +16,6 @@ Added: 11; Changed: 6; Removed: 0
 - **english:** `"Disable 10 control panels"`
 - **schinese / before:** `"黑掉10个控制面板"`
 - **schinese / after:** `"黑掉 10 个控制面板"`
-
-## Changed: `"ACHBRICK"`
-
-### Name
-
-- **english:** `"Nice throw man"`
-- **schinese / before:** `"投得好，兄弟"`
-- **schinese / after:** `"投的好，兄弟"`
-
-### Description
-
-- **english:** `"Break a window with a brick"`
-- **schinese:** `"用砖头砸破一扇窗户"`
 
 ## Changed: `"ACHTV"`
 
@@ -164,7 +151,7 @@ Added: 11; Changed: 6; Removed: 0
 ### Description
 
 - **english:** `"Cut open 5 display cases, spoof 5 pressure pads and dismount 5 alarmed frames, without setting any of them off."`
-- **schinese:** `"打开 5 个展示盒，骗过 5 个压力垫，拆下 5 个警报框架，却没有触发任何一个"`
+- **schinese:** `"切开 5 个展示盒，骗过 5 个压力垫，拆下 5 个警报框架，且未触发任何警告"`
 
 ## Added: `"ACHPCSEER"`
 
