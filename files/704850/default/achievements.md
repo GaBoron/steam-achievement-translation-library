@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_704850.bin"`
-Source SHA-256: `"b93cd2a23da8cf60f183c98e8329a48f5602e1a09ff6b269837846135820ac41"`
+Source SHA-256: `"1cc5f9385e44bbd08f2f3dbc45493a099d7a2b7e4e25d8504f48a5bd6b08dbf2"`
 Added: 11; Changed: 5; Removed: 0
 
 ## Changed: `"ACHALARMS"`
@@ -151,7 +151,7 @@ Added: 11; Changed: 5; Removed: 0
 ### Description
 
 - **english:** `"Cut open 5 display cases, spoof 5 pressure pads and dismount 5 alarmed frames, without setting any of them off."`
-- **schinese:** `"切开 5 个展示盒，骗过 5 个压力垫，拆下 5 个警报框架，且未触发任何警告"`
+- **schinese:** `"切开 5 个展示盒，骗过 5 个压力垫，拆下 5 个装有警报的画框，且未触发任何警告"`
 
 ## Added: `"ACHPCSEER"`
 
