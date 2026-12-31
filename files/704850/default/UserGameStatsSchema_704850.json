@@ -2,7 +2,7 @@
   "version": 1,
   "app_id": "704850",
   "variant_id": "default",
-  "source_sha256": "4d9182c91bb8276ec33f0cfe7dd596f313f7abef9e509ab8e2d33d2570833187",
+  "source_sha256": "1cc5f9385e44bbd08f2f3dbc45493a099d7a2b7e4e25d8504f48a5bd6b08dbf2",
   "languages": [
     "english",
     "schinese"
@@ -16,7 +16,7 @@
         },
         "schinese": {
           "name": "黑客侠",
-          "description": "黑掉10个控制面板"
+          "description": "黑掉 10 个控制面板"
         }
       }
     },
@@ -232,7 +232,7 @@
         },
         "schinese": {
           "name": "看太多电视对你不好",
-          "description": "偷取 5 台电视"
+          "description": "偷取 5 个电视"
         }
       }
     },
@@ -256,7 +256,7 @@
         },
         "schinese": {
           "name": "所有烤面包机都烤面包",
-          "description": "偷取 10 个面包机"
+          "description": "偷取 10 个烤面包机"
         }
       }
     },
@@ -268,7 +268,7 @@
         },
         "schinese": {
           "name": "寻蛋游戏",
-          "description": "在瑞奇R街找到 5 个费伯奇彩蛋"
+          "description": "在瑞奇 R 街找到 5 个费伯奇彩蛋"
         }
       }
     },
@@ -339,7 +339,7 @@
           "description": "Steal and sell 8 candy bags on BlackBay"
         },
         "schinese": {
-          "name": "就像从婴儿手里拿走糖果一样",
+          "name": "就像拿走婴儿的糖果",
           "description": "偷取并在黑湾卖掉 8 个糖果"
         }
       }
@@ -401,6 +401,138 @@
         "schinese": {
           "name": "VHS 是最棒的",
           "description": "在黑湾出售 5 盘 VHS 录像带"
+        }
+      }
+    },
+    "ACHPCVOGEL": {
+      "translations": {
+        "english": {
+          "name": "Borrowed Time",
+          "description": "Steal every piece of the Horologist Collection."
+        },
+        "schinese": {
+          "name": "借来的时间",
+          "description": "偷走钟表匠收藏的每一件物品"
+        }
+      }
+    },
+    "ACHPCCADENZA": {
+      "translations": {
+        "english": {
+          "name": "Encore",
+          "description": "Steal every piece of the Virtuoso Collection."
+        },
+        "schinese": {
+          "name": "再来一次",
+          "description": "偷走艺术大师收藏的每一件物品"
+        }
+      }
+    },
+    "ACHPCHALE": {
+      "translations": {
+        "english": {
+          "name": "Heavy Provenance",
+          "description": "Steal every piece of the Antiquarian Collection."
+        },
+        "schinese": {
+          "name": "重要出处",
+          "description": "偷走古董商收藏的每一件物品"
+        }
+      }
+    },
+    "ACHPCREEVE": {
+      "translations": {
+        "english": {
+          "name": "White Walls",
+          "description": "Steal every piece of the Connoisseur Collection."
+        },
+        "schinese": {
+          "name": "白墙",
+          "description": "偷走鉴赏家收藏的每一件物品"
+        }
+      }
+    },
+    "ACHPCCABINET": {
+      "translations": {
+        "english": {
+          "name": "The Real Private Collection",
+          "description": "Reunite the Aurelian Cabinet."
+        },
+        "schinese": {
+          "name": "真正的私人收藏",
+          "description": "集齐奥勒良珍藏柜"
+        }
+      }
+    },
+    "ACHPCNOTFORSALE": {
+      "translations": {
+        "english": {
+          "name": "Not For Sale",
+          "description": "Have all four collections and the Aurelian Cabinet on display at the same time."
+        },
+        "schinese": {
+          "name": "非卖品",
+          "description": "同时展出全部四个收藏和奥勒良珍藏柜"
+        }
+      }
+    },
+    "ACHPCSPECIALIST": {
+      "translations": {
+        "english": {
+          "name": "Specialist",
+          "description": "Cut open 5 display cases, spoof 5 pressure pads and dismount 5 alarmed frames, without setting any of them off."
+        },
+        "schinese": {
+          "name": "专家",
+          "description": "切开 5 个展示盒，骗过 5 个压力垫，拆下 5 个装有警报的画框，且未触发任何警告"
+        }
+      }
+    },
+    "ACHPCSEER": {
+      "translations": {
+        "english": {
+          "name": "Nobody Saw the Seer",
+          "description": "Steal La Veggente without anyone noticing you."
+        },
+        "schinese": {
+          "name": "没人见过先知",
+          "description": "偷走《拉·韦莫特》且没有人发现你"
+        }
+      }
+    },
+    "ACHPCSOLD": {
+      "translations": {
+        "english": {
+          "name": "Everything Has a Price",
+          "description": "Sell the Aurelian Cabinet."
+        },
+        "schinese": {
+          "name": "一切皆有价",
+          "description": "出售奥勒良珍藏柜"
+        }
+      }
+    },
+    "ACHPCWHITEGLOVES": {
+      "translations": {
+        "english": {
+          "name": "White Gloves",
+          "description": "Steal all four collections without damaging a single piece."
+        },
+        "schinese": {
+          "name": "白手套",
+          "description": "偷走全部四套藏品，且未损坏任何一件"
+        }
+      }
+    },
+    "ACHPCBUTTERFINGERS": {
+      "translations": {
+        "english": {
+          "name": "Butterfingers",
+          "description": "Damage every piece of all four collections."
+        },
+        "schinese": {
+          "name": "笨手笨脚",
+          "description": "损坏全部四套藏品的每一件"
         }
       }
     }
