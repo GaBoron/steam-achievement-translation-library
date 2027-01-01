@@ -1,0 +1,1382 @@
+{
+  "version": 2,
+  "app_id": "1461920",
+  "variant_id": "default",
+  "languages": [
+    "english",
+    "japanese",
+    "koreana",
+    "schinese",
+    "tchinese"
+  ],
+  "achievements": {
+    "NEW_ACHIEVEMENT_01": {
+      "translations": {
+        "english": {
+          "name": "エニグマⅡユーザー",
+          "description": "エニグマⅡが使えるようになった。"
+        },
+        "japanese": {
+          "name": "エニグマⅡユーザー",
+          "description": "エニグマⅡが使えるようになった。"
+        },
+        "koreana": {
+          "name": "에니그마Ⅱ 유저",
+          "description": "에니그마Ⅱ를 사용할 수 있게 됐다."
+        },
+        "schinese": {
+          "name": "ENIGMAⅡ用户",
+          "description": "变得能使用ENIGMAⅡ。"
+        },
+        "tchinese": {
+          "name": "ＥＮＩＧＭＡⅡ用戶",
+          "description": "變得能使用ＥＮＩＧＭＡⅡ。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_02": {
+      "translations": {
+        "english": {
+          "name": "天眼の識者",
+          "description": "戦闘手帳の全情報を集めた。"
+        },
+        "japanese": {
+          "name": "天眼の識者",
+          "description": "戦闘手帳の全情報を集めた。"
+        },
+        "koreana": {
+          "name": "천안의 식자",
+          "description": "전투 수첩의 모든 정보를 모았다."
+        },
+        "schinese": {
+          "name": "天眼之智者",
+          "description": "收集战斗手册中的所有资讯。"
+        },
+        "tchinese": {
+          "name": "天眼之智者",
+          "description": "收集戰鬥手冊中的所有資訊。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_03": {
+      "translations": {
+        "english": {
+          "name": "市民のヒーロー",
+          "description": "全ての支援要請を達成した。"
+        },
+        "japanese": {
+          "name": "市民のヒーロー",
+          "description": "全ての支援要請を達成した。"
+        },
+        "koreana": {
+          "name": "시민의 영웅",
+          "description": "모든 지원 요청을 달성했다."
+        },
+        "schinese": {
+          "name": "市民的英雄",
+          "description": "完成所有支援请求。"
+        },
+        "tchinese": {
+          "name": "市民的英雄",
+          "description": "完成所有支援請求。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_04": {
+      "translations": {
+        "english": {
+          "name": "ノベルラバー",
+          "description": "『陽溜まりのアニエス』を全巻集めた。"
+        },
+        "japanese": {
+          "name": "ノベルラバー",
+          "description": "『陽溜まりのアニエス』を全巻集めた。"
+        },
+        "koreana": {
+          "name": "소설 애호가",
+          "description": "『양지의 아니에스』를 전권 모았다."
+        },
+        "schinese": {
+          "name": "小说爱好者",
+          "description": "收集所有《沐浴阳光的阿尼艾丝》。"
+        },
+        "tchinese": {
+          "name": "小說愛好者",
+          "description": "收集所有《沐浴陽光的阿尼艾絲》。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_05": {
+      "translations": {
+        "english": {
+          "name": "トレジャーハンター",
+          "description": "全ての宝箱を開いた。"
+        },
+        "japanese": {
+          "name": "トレジャーハンター",
+          "description": "全ての宝箱を開いた。"
+        },
+        "koreana": {
+          "name": "트레저 헌터",
+          "description": "모든 보물 상자를 열었다."
+        },
+        "schinese": {
+          "name": "宝藏猎人",
+          "description": "开启所有宝箱。"
+        },
+        "tchinese": {
+          "name": "寶藏獵人",
+          "description": "開啟所有寶箱。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_06": {
+      "translations": {
+        "english": {
+          "name": "クオーツコレクター",
+          "description": "全てのクオーツを集めた。"
+        },
+        "japanese": {
+          "name": "クオーツコレクター",
+          "description": "全てのクオーツを集めた。"
+        },
+        "koreana": {
+          "name": "쿼츠 콜렉터",
+          "description": "모든 쿼츠를 모았다."
+        },
+        "schinese": {
+          "name": "结晶回路收藏家",
+          "description": "收集所有结晶回路。"
+        },
+        "tchinese": {
+          "name": "結晶迴路收藏家",
+          "description": "收集所有結晶迴路。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_07": {
+      "translations": {
+        "english": {
+          "name": "インテリアコレクター",
+          "description": "全ての家具とエニグマカバーを集めた。"
+        },
+        "japanese": {
+          "name": "インテリアコレクター",
+          "description": "全ての家具とエニグマカバーを集めた。"
+        },
+        "koreana": {
+          "name": "인테리어 콜렉터",
+          "description": "모든 가구와 에니그마 커버를 모았다."
+        },
+        "schinese": {
+          "name": "家具收藏家",
+          "description": "收集所有家具与ENIGMA机壳。"
+        },
+        "tchinese": {
+          "name": "傢俱收藏家",
+          "description": "收集所有傢俱與ＥＮＩＧＭＡ機殼。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_08": {
+      "translations": {
+        "english": {
+          "name": "カーマニア",
+          "description": "全ての導力車オプションを集めた。"
+        },
+        "japanese": {
+          "name": "カーマニア",
+          "description": "全ての導力車オプションを集めた。"
+        },
+        "koreana": {
+          "name": "카 마니아",
+          "description": "모든 도력차 옵션을 모았다."
+        },
+        "schinese": {
+          "name": "车迷",
+          "description": "收集所有导力车组件。"
+        },
+        "tchinese": {
+          "name": "車迷",
+          "description": "收集所有導力車組件。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_09": {
+      "translations": {
+        "english": {
+          "name": "爆釣王",
+          "description": "全ての魚を釣った。"
+        },
+        "japanese": {
+          "name": "爆釣王",
+          "description": "全ての魚を釣った。"
+        },
+        "koreana": {
+          "name": "폭조왕",
+          "description": "모든 물고기를 잡았다."
+        },
+        "schinese": {
+          "name": "爆钓王",
+          "description": "钓获所有鱼。"
+        },
+        "tchinese": {
+          "name": "爆釣王",
+          "description": "釣獲所有魚。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_10": {
+      "translations": {
+        "english": {
+          "name": "炎の料理人",
+          "description": "全てのレシピを集めた。"
+        },
+        "japanese": {
+          "name": "炎の料理人",
+          "description": "全てのレシピを集めた。"
+        },
+        "koreana": {
+          "name": "불꽃의 요리사",
+          "description": "모든 레시피를 모았다."
+        },
+        "schinese": {
+          "name": "炎之料理人",
+          "description": "收集所有食谱。"
+        },
+        "tchinese": {
+          "name": "炎之料理人",
+          "description": "收集所有食譜。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_11": {
+      "translations": {
+        "english": {
+          "name": "三ツ星シェフ",
+          "description": "全ての大成功料理を作成した。"
+        },
+        "japanese": {
+          "name": "三ツ星シェフ",
+          "description": "全ての大成功料理を作成した。"
+        },
+        "koreana": {
+          "name": "3-Star 셰프",
+          "description": "모든 대성공 요리를 만들었다."
+        },
+        "schinese": {
+          "name": "三星厨师",
+          "description": "完成所有大成功料理。"
+        },
+        "tchinese": {
+          "name": "三星廚師",
+          "description": "完成所有大成功料理。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_12": {
+      "translations": {
+        "english": {
+          "name": "型破りシェフ",
+          "description": "全ての予想外料理を作成した。"
+        },
+        "japanese": {
+          "name": "型破りシェフ",
+          "description": "全ての予想外料理を作成した。"
+        },
+        "koreana": {
+          "name": "파격의 셰프",
+          "description": "모든 뜻밖의 요리를 만들었다."
+        },
+        "schinese": {
+          "name": "独树一帜的厨师",
+          "description": "完成所有预想外料理。"
+        },
+        "tchinese": {
+          "name": "獨樹一幟的廚師",
+          "description": "完成所有預想外料理。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_13": {
+      "translations": {
+        "english": {
+          "name": "百万長者",
+          "description": "所持金が1,000,000ミラ以上になった。"
+        },
+        "japanese": {
+          "name": "百万長者",
+          "description": "所持金が1,000,000ミラ以上になった。"
+        },
+        "koreana": {
+          "name": "백만장자",
+          "description": "소지금이 1,000,000미라 이상이 됐다."
+        },
+        "schinese": {
+          "name": "百万富翁",
+          "description": "持有金钱达到1,000,000米拉以上。"
+        },
+        "tchinese": {
+          "name": "百萬富翁",
+          "description": "持有金錢達到1,000,000米拉以上。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_14": {
+      "translations": {
+        "english": {
+          "name": "継続の粋人",
+          "description": "プレイ時間が１００時間を越えた。"
+        },
+        "japanese": {
+          "name": "継続の粋人",
+          "description": "プレイ時間が１００時間を越えた。"
+        },
+        "koreana": {
+          "name": "영원의 풍류인",
+          "description": "플레이 시간이 100시간을 넘었다."
+        },
+        "schinese": {
+          "name": "延续之雅士",
+          "description": "游玩时间超过100小时。"
+        },
+        "tchinese": {
+          "name": "延續之雅士",
+          "description": "遊玩時間超過100小時。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_15": {
+      "translations": {
+        "english": {
+          "name": "ホラーバスター",
+          "description": "ホラーコースターで４０００ポイントを獲得した。"
+        },
+        "japanese": {
+          "name": "ホラーバスター",
+          "description": "ホラーコースターで４０００ポイントを獲得した。"
+        },
+        "koreana": {
+          "name": "호러 버스터",
+          "description": "호러코스터에서 4000포인트를 획득했다."
+        },
+        "schinese": {
+          "name": "心脏大颗",
+          "description": "在恐怖云霄飞车游戏中获得4000分。"
+        },
+        "tchinese": {
+          "name": "心臟大顆",
+          "description": "在恐怖雲霄飛車遊戲中獲得4000分。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_16": {
+      "translations": {
+        "english": {
+          "name": "ポムっと！マスター",
+          "description": "『ポムっと！』で全ての対戦キャラを倒した。"
+        },
+        "japanese": {
+          "name": "ポムっと！マスター",
+          "description": "『ポムっと！』で全ての対戦キャラを倒した。"
+        },
+        "koreana": {
+          "name": "폼폼！ 마스터",
+          "description": "『폼폼！』에서 모든 대전 캐릭터를 쓰러뜨렸다."
+        },
+        "schinese": {
+          "name": "波姆碰！大师",
+          "description": "在『波姆碰！』游戏中战胜所有对手。"
+        },
+        "tchinese": {
+          "name": "波姆碰！大師",
+          "description": "在『波姆碰！』遊戲中戰勝所有對手。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_17": {
+      "translations": {
+        "english": {
+          "name": "力戦の勇士",
+          "description": "戦闘勝利回数１００回達成。"
+        },
+        "japanese": {
+          "name": "力戦の勇士",
+          "description": "戦闘勝利回数１００回達成。"
+        },
+        "koreana": {
+          "name": "역전의 용사",
+          "description": "전투 승리 횟수 100회를 달성했다."
+        },
+        "schinese": {
+          "name": "力战之勇士",
+          "description": "战斗胜利次数达到100次。"
+        },
+        "tchinese": {
+          "name": "力戰之勇士",
+          "description": "戰鬥勝利次數達到100次。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_18": {
+      "translations": {
+        "english": {
+          "name": "奮戦の猛者",
+          "description": "戦闘勝利回数５００回達成。"
+        },
+        "japanese": {
+          "name": "奮戦の猛者",
+          "description": "戦闘勝利回数５００回達成。"
+        },
+        "koreana": {
+          "name": "분전의 맹자",
+          "description": "전투 승리 횟수 500회를 달성했다."
+        },
+        "schinese": {
+          "name": "奋战之猛者",
+          "description": "战斗胜利次数达到500次。"
+        },
+        "tchinese": {
+          "name": "奮戰之猛者",
+          "description": "戰鬥勝利次數達到500次。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_19": {
+      "translations": {
+        "english": {
+          "name": "歴戦の勝者",
+          "description": "戦闘勝利回数１０００回達成。"
+        },
+        "japanese": {
+          "name": "歴戦の勝者",
+          "description": "戦闘勝利回数１０００回達成。"
+        },
+        "koreana": {
+          "name": "역전의 승자",
+          "description": "전투 승리 횟수 1000회를 달성했다."
+        },
+        "schinese": {
+          "name": "历战之胜者",
+          "description": "战斗胜利次数达到1000次。"
+        },
+        "tchinese": {
+          "name": "歷戰之勝者",
+          "description": "戰鬥勝利次數達到1000次。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_20": {
+      "translations": {
+        "english": {
+          "name": "千討の志士",
+          "description": "敵を２０００体以上倒した。"
+        },
+        "japanese": {
+          "name": "千討の志士",
+          "description": "敵を２０００体以上倒した。"
+        },
+        "koreana": {
+          "name": "천토의 지사",
+          "description": "적을 2000마리 이상 쓰러뜨렸다."
+        },
+        "schinese": {
+          "name": "千讨之志士",
+          "description": "打倒2000个以上的敌人。"
+        },
+        "tchinese": {
+          "name": "千討之志士",
+          "description": "打倒2000個以上的敵人。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_21": {
+      "translations": {
+        "english": {
+          "name": "雷光一閃",
+          "description": "先制攻撃発生回数１００回達成。"
+        },
+        "japanese": {
+          "name": "雷光一閃",
+          "description": "先制攻撃発生回数１００回達成。"
+        },
+        "koreana": {
+          "name": "뇌광일섬",
+          "description": "선제 공격 발생 횟수를 총 100회 달성했다."
+        },
+        "schinese": {
+          "name": "雷光一闪",
+          "description": "发动先制攻击次数达到100次。"
+        },
+        "tchinese": {
+          "name": "雷光一閃",
+          "description": "發動先制攻擊次數達到100次。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_22": {
+      "translations": {
+        "english": {
+          "name": "超絶秘技",
+          "description": "Ｓブレイク発動回数１００回達成。"
+        },
+        "japanese": {
+          "name": "超絶秘技",
+          "description": "Ｓブレイク発動回数１００回達成。"
+        },
+        "koreana": {
+          "name": "초절비기",
+          "description": "S브레이크 발동 횟수를 100회 달성했다."
+        },
+        "schinese": {
+          "name": "超绝秘技",
+          "description": "发动S-BREAK次数达到100次。"
+        },
+        "tchinese": {
+          "name": "超絕秘技",
+          "description": "發動Ｓ−ＢＲＥＡＫ次數達到100次。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_23": {
+      "translations": {
+        "english": {
+          "name": "百花迎撃",
+          "description": "敵のアーツ・技の駆動を１００回阻止した。"
+        },
+        "japanese": {
+          "name": "百花迎撃",
+          "description": "敵のアーツ・技の駆動を１００回阻止した。"
+        },
+        "koreana": {
+          "name": "백화영격",
+          "description": "적의 기술/아츠 구동을 100회 저지했다."
+        },
+        "schinese": {
+          "name": "百花迎击",
+          "description": "阻止敌人的招式、魔法驱动达100次。"
+        },
+        "tchinese": {
+          "name": "百花迎擊",
+          "description": "阻止敵人的招式・魔法驅動達100次。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_24": {
+      "translations": {
+        "english": {
+          "name": "絢爛攻守",
+          "description": "タクティカルボーナス値×４．００以上達成。"
+        },
+        "japanese": {
+          "name": "絢爛攻守",
+          "description": "タクティカルボーナス値×４．００以上達成。"
+        },
+        "koreana": {
+          "name": "현란공수",
+          "description": "택티컬 보너스치×4.00 이상을 달성했다."
+        },
+        "schinese": {
+          "name": "绚烂攻守",
+          "description": "达成暴击奖励值×4.00以上。"
+        },
+        "tchinese": {
+          "name": "絢爛攻守",
+          "description": "達成爆擊獎勵值×4.00以上。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_25": {
+      "translations": {
+        "english": {
+          "name": "連戦連破",
+          "description": "３連チェインバトルに勝利した。"
+        },
+        "japanese": {
+          "name": "連戦連破",
+          "description": "３連チェインバトルに勝利した。"
+        },
+        "koreana": {
+          "name": "연전연파",
+          "description": "3연 체인 배틀에서 승리했다."
+        },
+        "schinese": {
+          "name": "连战连破",
+          "description": "在3连锁战斗中获得胜利。"
+        },
+        "tchinese": {
+          "name": "連戰連破",
+          "description": "在3連鎖戰鬥中獲得勝利。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_26": {
+      "translations": {
+        "english": {
+          "name": "八頭撃滅",
+          "description": "敵８体を同時に倒した。"
+        },
+        "japanese": {
+          "name": "八頭撃滅",
+          "description": "敵８体を同時に倒した。"
+        },
+        "koreana": {
+          "name": "팔두격멸",
+          "description": "적 8마리를 동시에 쓰러뜨렸다."
+        },
+        "schinese": {
+          "name": "八头击灭",
+          "description": "同时打倒8名敌人。"
+        },
+        "tchinese": {
+          "name": "八頭擊滅",
+          "description": "同時打倒8名敵人。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_27": {
+      "translations": {
+        "english": {
+          "name": "滅絶淘汰",
+          "description": "一度の戦闘で１６体の敵を倒した。"
+        },
+        "japanese": {
+          "name": "滅絶淘汰",
+          "description": "一度の戦闘で１６体の敵を倒した。"
+        },
+        "koreana": {
+          "name": "멸절도태",
+          "description": "한 번의 전투에서 적 16마리를 쓰러뜨렸다."
+        },
+        "schinese": {
+          "name": "灭绝淘汰",
+          "description": "单一战斗打倒16名敌人。"
+        },
+        "tchinese": {
+          "name": "滅絕淘汰",
+          "description": "單一戰鬥打倒16名敵人。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_28": {
+      "translations": {
+        "english": {
+          "name": "爆裂果敢",
+          "description": "バーストを５０回発動した。"
+        },
+        "japanese": {
+          "name": "爆裂果敢",
+          "description": "バーストを５０回発動した。"
+        },
+        "koreana": {
+          "name": "폭렬과감",
+          "description": "버스트를 50회 발동했다."
+        },
+        "schinese": {
+          "name": "爆裂果敢",
+          "description": "发动50次爆裂猛攻。"
+        },
+        "tchinese": {
+          "name": "爆裂果敢",
+          "description": "發動50次爆裂猛攻。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_29": {
+      "translations": {
+        "english": {
+          "name": "至高の剣",
+          "description": "最強武器を作成した。"
+        },
+        "japanese": {
+          "name": "至高の剣",
+          "description": "最強武器を作成した。"
+        },
+        "koreana": {
+          "name": "지고의 검",
+          "description": "최강의 무기를 만들었다."
+        },
+        "schinese": {
+          "name": "至高之剑",
+          "description": "制作最强武器。"
+        },
+        "tchinese": {
+          "name": "至高之劍",
+          "description": "製作最強武器。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_30": {
+      "translations": {
+        "english": {
+          "name": "至境の珠",
+          "description": "七属性のマスターアーツを使えるようにした。"
+        },
+        "japanese": {
+          "name": "至境の珠",
+          "description": "七属性のマスターアーツを使えるようにした。"
+        },
+        "koreana": {
+          "name": "지고의 구슬",
+          "description": "7속성의 마스터 아츠를 사용할 수 있게 됐다."
+        },
+        "schinese": {
+          "name": "至境之珠",
+          "description": "变得可使用七属性的核心魔法。"
+        },
+        "tchinese": {
+          "name": "至境之珠",
+          "description": "變得可使用七屬性的核心魔法。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_31": {
+      "translations": {
+        "english": {
+          "name": "七耀の賢士",
+          "description": "七属性全ての最強攻撃アーツを使える状態にした。"
+        },
+        "japanese": {
+          "name": "七耀の賢士",
+          "description": "七属性全ての最強攻撃アーツを使える状態にした。"
+        },
+        "koreana": {
+          "name": "칠요의 현자",
+          "description": "7속성의 모든 최강 공격 아츠를 사용할 수 있게 됐다."
+        },
+        "schinese": {
+          "name": "七耀之贤士",
+          "description": "变得能使用七属性所有最强攻击魔法。"
+        },
+        "tchinese": {
+          "name": "七耀之賢士",
+          "description": "變得能使用七屬性所有最強攻擊魔法。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_32": {
+      "translations": {
+        "english": {
+          "name": "無双の烈士",
+          "description": "ロイド、エリィ、ティオ、ランディのレベルを１２０まで上げた。"
+        },
+        "japanese": {
+          "name": "無双の烈士",
+          "description": "ロイド、エリィ、ティオ、ランディのレベルを１２０まで上げた。"
+        },
+        "koreana": {
+          "name": "무쌍의 열사",
+          "description": "로이드, 엘리, 티오, 랜디의 레벨을 120까지 올렸다."
+        },
+        "schinese": {
+          "name": "无双之烈士",
+          "description": "罗伊德、艾莉、缇欧、兰迪的等级达到120。"
+        },
+        "tchinese": {
+          "name": "無雙之烈士",
+          "description": "羅伊德、艾莉、緹歐、蘭迪的等級達到１２０。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_33": {
+      "translations": {
+        "english": {
+          "name": "コンビマスター",
+          "description": "全てのコンビクラフトを修得した。"
+        },
+        "japanese": {
+          "name": "コンビマスター",
+          "description": "全てのコンビクラフトを修得した。"
+        },
+        "koreana": {
+          "name": "콤비 마스터",
+          "description": "모든 콤비 크래프트를 습득했다."
+        },
+        "schinese": {
+          "name": "组合战技大师",
+          "description": "习得所有组合战技。"
+        },
+        "tchinese": {
+          "name": "組合戰技大師",
+          "description": "習得所有組合戰技。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_34": {
+      "translations": {
+        "english": {
+          "name": "超一流捜査官",
+          "description": "上級捜査官・１ＳＴになった。"
+        },
+        "japanese": {
+          "name": "超一流捜査官",
+          "description": "上級捜査官・１ＳＴになった。"
+        },
+        "koreana": {
+          "name": "초일류 수사관",
+          "description": "상급 수사관 1st가 됐다."
+        },
+        "schinese": {
+          "name": "超一流搜查官",
+          "description": "成为上级搜查官·1ST。"
+        },
+        "tchinese": {
+          "name": "超一流搜查官",
+          "description": "成為上級搜查官・１ＳＴ。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_35": {
+      "translations": {
+        "english": {
+          "name": "腕利き捜査官",
+          "description": "難易度ハード以上でゲームをクリアした。"
+        },
+        "japanese": {
+          "name": "腕利き捜査官",
+          "description": "難易度ハード以上でゲームをクリアした。"
+        },
+        "koreana": {
+          "name": "베테랑 수사관",
+          "description": "난이도 하드 이상으로 게임을 클리어했다."
+        },
+        "schinese": {
+          "name": "老练的搜查官",
+          "description": "以HARD以上的难度完成游戏。"
+        },
+        "tchinese": {
+          "name": "老練的搜查官",
+          "description": "以HARD以上的難度完成遊戲。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_36": {
+      "translations": {
+        "english": {
+          "name": "伝説の捜査官",
+          "description": "難易度ナイトメアでゲームをクリアした。"
+        },
+        "japanese": {
+          "name": "伝説の捜査官",
+          "description": "難易度ナイトメアでゲームをクリアした。"
+        },
+        "koreana": {
+          "name": "전설의 수사관",
+          "description": "난이도 나이트메어로 게임을 클리어했다."
+        },
+        "schinese": {
+          "name": "传说中的搜查官",
+          "description": "以NIGHTMARE难度完成游戏。"
+        },
+        "tchinese": {
+          "name": "傳說中的搜查官",
+          "description": "以NIGHTMARE難度完成遊戲。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_37": {
+      "translations": {
+        "english": {
+          "name": "Ｄの追及者",
+          "description": "Ｄ∴Ｇ教団の端末を全て解析した。"
+        },
+        "japanese": {
+          "name": "Ｄの追及者",
+          "description": "Ｄ∴Ｇ教団の端末を全て解析した。"
+        },
+        "koreana": {
+          "name": "D의 추구자",
+          "description": "D∴G 교단의 단말을 모두 해석했다."
+        },
+        "schinese": {
+          "name": "D之追究者",
+          "description": "解析所有D∴G教团的终端资料。"
+        },
+        "tchinese": {
+          "name": "Ｄ之追究者",
+          "description": "解析所有Ｄ∴Ｇ教團的終端資料。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_38": {
+      "translations": {
+        "english": {
+          "name": "解き明かせし者",
+          "description": "イアン弁護士が計画の首謀者の１人だと気付いた。"
+        },
+        "japanese": {
+          "name": "解き明かせし者",
+          "description": "イアン弁護士が計画の首謀者の１人だと気付いた。"
+        },
+        "koreana": {
+          "name": "밝혀낸 자",
+          "description": "이안 변호사가 계획의 주모자 중 한 명이란 것을 깨달았다."
+        },
+        "schinese": {
+          "name": "解明真相者",
+          "description": "察觉伊安律师为计划的首谋者之一。"
+        },
+        "tchinese": {
+          "name": "解明真相者",
+          "description": "察覺伊安律師為計畫的首謀者之一。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_39": {
+      "translations": {
+        "english": {
+          "name": "紅の討伐者",
+          "description": "【ヴァーミリオン】を倒した。"
+        },
+        "japanese": {
+          "name": "紅の討伐者",
+          "description": "【ヴァーミリオン】を倒した。"
+        },
+        "koreana": {
+          "name": "붉은 토벌자",
+          "description": "【버밀리온】을 쓰러뜨렸다."
+        },
+        "schinese": {
+          "name": "绯红的讨伐者",
+          "description": "打倒【绯红】。"
+        },
+        "tchinese": {
+          "name": "緋紅的討伐者",
+          "description": "打倒【緋紅】。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_40": {
+      "translations": {
+        "english": {
+          "name": "鋼に届きし者",
+          "description": "《鋼の聖女》アリアンロードの膝を付かせた。"
+        },
+        "japanese": {
+          "name": "鋼に届きし者",
+          "description": "《鋼の聖女》アリアンロードの膝を付かせた。"
+        },
+        "koreana": {
+          "name": "강철에 닿은 자",
+          "description": "《강철의 성녀》 아리안로드를 무릎 꿇게 했다."
+        },
+        "schinese": {
+          "name": "钢的击退者",
+          "description": "使『钢之圣女』雅里安洛德屈膝跪地。"
+        },
+        "tchinese": {
+          "name": "鋼的擊退者",
+          "description": "使『鋼之聖女』雅里安洛德屈膝跪地。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_41": {
+      "translations": {
+        "english": {
+          "name": "Ｄの残影",
+          "description": "序章『Ｄの残影』をクリアした。"
+        },
+        "japanese": {
+          "name": "Ｄの残影",
+          "description": "序章『Ｄの残影』をクリアした。"
+        },
+        "koreana": {
+          "name": "D의 잔영",
+          "description": "서장 『D의 잔영』을 클리어했다."
+        },
+        "schinese": {
+          "name": "D的残影",
+          "description": "完成序章『D的残影』。"
+        },
+        "tchinese": {
+          "name": "Ｄ的殘影",
+          "description": "完成序章『Ｄ的殘影』。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_42": {
+      "translations": {
+        "english": {
+          "name": "予兆〜新たなる日々",
+          "description": "第１章『予兆〜新たなる日々』をクリアした。"
+        },
+        "japanese": {
+          "name": "予兆〜新たなる日々",
+          "description": "第１章『予兆〜新たなる日々』をクリアした。"
+        },
+        "koreana": {
+          "name": "전조～새로운 나날",
+          "description": "제1장 『전조～새로운 나날』을 클리어했다."
+        },
+        "schinese": {
+          "name": "预兆～崭新的每一日",
+          "description": "完成第1章『预兆～崭新的每一日』。"
+        },
+        "tchinese": {
+          "name": "預兆～嶄新的每一日",
+          "description": "完成第１章『預兆～嶄新的每一日』。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_43": {
+      "translations": {
+        "english": {
+          "name": "西ゼムリア通商会議",
+          "description": "第２章『西ゼムリア通商会議』をクリアした。"
+        },
+        "japanese": {
+          "name": "西ゼムリア通商会議",
+          "description": "第２章『西ゼムリア通商会議』をクリアした。"
+        },
+        "koreana": {
+          "name": "서 제무리아 통상회의",
+          "description": "제2장 『서 제무리아 통상회의』를 클리어했다."
+        },
+        "schinese": {
+          "name": "西塞姆利亚通商会议",
+          "description": "完成第2章『西塞姆利亚通商会议』。"
+        },
+        "tchinese": {
+          "name": "西塞姆利亞通商會議",
+          "description": "完成第２章『西塞姆利亞通商會議』。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_44": {
+      "translations": {
+        "english": {
+          "name": "束の間の休息",
+          "description": "インターミッション『束の間の休息』をクリアした。"
+        },
+        "japanese": {
+          "name": "束の間の休息",
+          "description": "インターミッション『束の間の休息』をクリアした。"
+        },
+        "koreana": {
+          "name": "짧은 휴식",
+          "description": "인터미션 『짧은 휴식』을 클리어했다."
+        },
+        "schinese": {
+          "name": "短暂的休息",
+          "description": "完成间章『短暂的休息』。"
+        },
+        "tchinese": {
+          "name": "短暫的休息",
+          "description": "完成間章『短暫的休息』。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_45": {
+      "translations": {
+        "english": {
+          "name": "胎動〜獣たちの謝肉祭",
+          "description": "第３章『胎動〜獣たちの謝肉祭』をクリアした。"
+        },
+        "japanese": {
+          "name": "胎動〜獣たちの謝肉祭",
+          "description": "第３章『胎動〜獣たちの謝肉祭』をクリアした。"
+        },
+        "koreana": {
+          "name": "태동～짐승들의 사육제",
+          "description": "제3장 『태동～짐승들의 사육제』를 클리어했다."
+        },
+        "schinese": {
+          "name": "胎动～众兽的狂欢节",
+          "description": "完成第3章『胎动～众兽的狂欢节』。"
+        },
+        "tchinese": {
+          "name": "胎動～眾獸的狂歡節",
+          "description": "完成第３章『胎動～眾獸的狂歡節』。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_46": {
+      "translations": {
+        "english": {
+          "name": "運命のクロスベル",
+          "description": "第４章『運命のクロスベル』をクリアした。"
+        },
+        "japanese": {
+          "name": "運命のクロスベル",
+          "description": "第４章『運命のクロスベル』をクリアした。"
+        },
+        "koreana": {
+          "name": "운명의 크로스벨",
+          "description": "제4장 『운명의 크로스벨』을 클리어했다."
+        },
+        "schinese": {
+          "name": "命运未卜的克洛斯贝尔",
+          "description": "完成第4章『命运未卜的克洛斯贝尔』。"
+        },
+        "tchinese": {
+          "name": "命運未卜的克洛斯貝爾",
+          "description": "完成第４章『命運未卜的克洛斯貝爾』。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_47": {
+      "translations": {
+        "english": {
+          "name": "偽りの楽土を越えて",
+          "description": "断章『偽りの楽土を越えて』をクリアした。"
+        },
+        "japanese": {
+          "name": "偽りの楽土を越えて",
+          "description": "断章『偽りの楽土を越えて』をクリアした。"
+        },
+        "koreana": {
+          "name": "거짓 낙원을 넘어서",
+          "description": "단막 『거짓 낙원을 넘어서』를 클리어했다."
+        },
+        "schinese": {
+          "name": "跨越虚幻的乐土",
+          "description": "完成断章『跨越虚幻的乐土』。"
+        },
+        "tchinese": {
+          "name": "跨越虛幻的樂土",
+          "description": "完成斷章『跨越虛幻的樂土』。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_48": {
+      "translations": {
+        "english": {
+          "name": "それでも僕らは。",
+          "description": "終章『それでも僕らは。』をクリアした。"
+        },
+        "japanese": {
+          "name": "それでも僕らは。",
+          "description": "終章『それでも僕らは。』をクリアした。"
+        },
+        "koreana": {
+          "name": "그래도 우리는.",
+          "description": "종장 『그래도 우리는.』을 클리어했다."
+        },
+        "schinese": {
+          "name": "即使如此我们仍是……",
+          "description": "完成终章『即使如此我们仍是……』。"
+        },
+        "tchinese": {
+          "name": "即使如此我們仍是……",
+          "description": "完成終章『即使如此我們仍是……』。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_49": {
+      "translations": {
+        "english": {
+          "name": "エリィとの絆",
+          "description": "エリィとの絆を深めた。"
+        },
+        "japanese": {
+          "name": "エリィとの絆",
+          "description": "エリィとの絆を深めた。"
+        },
+        "koreana": {
+          "name": "엘리와의 인연",
+          "description": "엘리와의 인연이 깊어졌다."
+        },
+        "schinese": {
+          "name": "和艾莉的羁绊",
+          "description": "和艾莉培养出深厚的羁绊。"
+        },
+        "tchinese": {
+          "name": "和艾莉的羈絆",
+          "description": "和艾莉培養出深厚的羈絆。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_50": {
+      "translations": {
+        "english": {
+          "name": "ティオとの絆",
+          "description": "ティオとの絆を深めた。"
+        },
+        "japanese": {
+          "name": "ティオとの絆",
+          "description": "ティオとの絆を深めた。"
+        },
+        "koreana": {
+          "name": "티오와의 인연",
+          "description": "티오와의 인연이 깊어졌다."
+        },
+        "schinese": {
+          "name": "和缇欧的羁绊",
+          "description": "和缇欧培养出深厚的羁绊。"
+        },
+        "tchinese": {
+          "name": "和緹歐的羈絆",
+          "description": "和緹歐培養出深厚的羈絆。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_51": {
+      "translations": {
+        "english": {
+          "name": "ランディとの絆",
+          "description": "ランディとの絆を深めた。"
+        },
+        "japanese": {
+          "name": "ランディとの絆",
+          "description": "ランディとの絆を深めた。"
+        },
+        "koreana": {
+          "name": "랜디와의 인연",
+          "description": "랜디와의 인연이 깊어졌다."
+        },
+        "schinese": {
+          "name": "和兰迪的羁绊",
+          "description": "和兰迪培养出深厚的羁绊。"
+        },
+        "tchinese": {
+          "name": "和蘭迪的羈絆",
+          "description": "和蘭迪培養出深厚的羈絆。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_52": {
+      "translations": {
+        "english": {
+          "name": "ノエルとの絆",
+          "description": "ノエルとの絆を深めた。"
+        },
+        "japanese": {
+          "name": "ノエルとの絆",
+          "description": "ノエルとの絆を深めた。"
+        },
+        "koreana": {
+          "name": "노엘과의 인연",
+          "description": "노엘과의 인연이 깊어졌다."
+        },
+        "schinese": {
+          "name": "和诺艾儿的羁绊",
+          "description": "和诺艾儿培养出深厚的羁绊。"
+        },
+        "tchinese": {
+          "name": "和諾艾兒的羈絆",
+          "description": "和諾艾兒培養出深厚的羈絆。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_53": {
+      "translations": {
+        "english": {
+          "name": "ワジとの絆",
+          "description": "ワジとの絆を深めた。"
+        },
+        "japanese": {
+          "name": "ワジとの絆",
+          "description": "ワジとの絆を深めた。"
+        },
+        "koreana": {
+          "name": "와지와의 인연",
+          "description": "와지와의 인연이 깊어졌다."
+        },
+        "schinese": {
+          "name": "和瓦奇的羁绊",
+          "description": "和瓦奇培养出深厚的羁绊。"
+        },
+        "tchinese": {
+          "name": "和瓦奇的羈絆",
+          "description": "和瓦奇培養出深厚的羈絆。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_54": {
+      "translations": {
+        "english": {
+          "name": "リーシャとの絆",
+          "description": "リーシャとの絆を深めた。"
+        },
+        "japanese": {
+          "name": "リーシャとの絆",
+          "description": "リーシャとの絆を深めた。"
+        },
+        "koreana": {
+          "name": "리샤와의 인연",
+          "description": "리샤와의 인연이 깊어졌다."
+        },
+        "schinese": {
+          "name": "和莉夏的羁绊",
+          "description": "和莉夏培养出深厚的羁绊。"
+        },
+        "tchinese": {
+          "name": "和莉夏的羈絆",
+          "description": "和莉夏培養出深厚的羈絆。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_55": {
+      "translations": {
+        "english": {
+          "name": "ダドリーとの絆",
+          "description": "ダドリーとの絆を深めた。"
+        },
+        "japanese": {
+          "name": "ダドリーとの絆",
+          "description": "ダドリーとの絆を深めた。"
+        },
+        "koreana": {
+          "name": "더들리와의 인연",
+          "description": "더들리와의 인연이 깊어졌다."
+        },
+        "schinese": {
+          "name": "和达德利的羁绊",
+          "description": "和达德利培养出深厚的羁绊。"
+        },
+        "tchinese": {
+          "name": "和達德利的羈絆",
+          "description": "和達德利培養出深厚的羈絆。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_56": {
+      "translations": {
+        "english": {
+          "name": "届いた想い、繋がる絆",
+          "description": "キーア、フラン、セシル、イリア、シュリとの絆を深めた。"
+        },
+        "japanese": {
+          "name": "届いた想い、繋がる絆",
+          "description": "キーア、フラン、セシル、イリア、シュリとの絆を深めた。"
+        },
+        "koreana": {
+          "name": "전해진 마음, 이어지는 인연",
+          "description": "키아, 프란, 세실, 일리야, 쉴리와의 인연이 깊어졌다."
+        },
+        "schinese": {
+          "name": "届传至的思念、紧连的羁绊",
+          "description": "和琪雅、芙兰、赛西儿、伊莉雅、修莉培养出深厚的羁绊。"
+        },
+        "tchinese": {
+          "name": "届傳至的思念、緊連的羈絆",
+          "description": "和琪雅、芙蘭、賽西兒、伊莉雅、修莉培養出深厚的羈絆。"
+        }
+      }
+    },
+    "NEW_ACHIEVEMENT_57": {
+      "translations": {
+        "english": {
+          "name": "THE LEGEND OF HEROES",
+          "description": "Earned all achievements."
+        },
+        "japanese": {
+          "name": "THE LEGEND OF HEROES",
+          "description": "全ての実績を獲得した。"
+        },
+        "koreana": {
+          "name": "THE LEGEND OF HEROES",
+          "description": "모든 도전 과제를 획득했다."
+        },
+        "schinese": {
+          "name": "THE LEGEND OF HEROES",
+          "description": "获得了所有成就。"
+        },
+        "tchinese": {
+          "name": "THE LEGEND OF HEROES",
+          "description": "獲得了所有成就。"
+        }
+      }
+    }
+  }
+}
