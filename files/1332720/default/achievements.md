@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_1332720.bin"`
-Source SHA-256: `"84f92bba8cb716a42c62a464652a2c785ded67647c4c232bdebef480db299927"`
+Source SHA-256: `"8bffb1444bcd1cda3f68ae15313cbddaec46b24efba146421fab61cc67348a5e"`
 Added: 50; Changed: 0; Removed: 0
 
 ## Added: `"GET_25K"`
@@ -530,7 +530,7 @@ Added: 50; Changed: 0; Removed: 0
 ### Description
 
 - **english:** `"Make total of 175k$"`
-- **schinese:** `"在 DarkBank 总计存款 175000 美元"`
+- **schinese:** `"累计赚取 175000 美元"`
 
 ## Added: `"CONTRACTS"`
 
