@@ -1,0 +1,671 @@
+{
+  "version": 2,
+  "app_id": "250520",
+  "variant_id": "default",
+  "languages": [
+    "english",
+    "schinese"
+  ],
+  "achievements": {
+    "ACH_CHILL_X_ENEMIES": {
+      "translations": {
+        "english": {
+          "name": "Someone Need A Chill Pill?",
+          "description": "Chill enemies 50 times"
+        },
+        "schinese": {
+          "name": "谁需要冷静一下？",
+          "description": "使敌人陷入寒意50次。"
+        }
+      }
+    },
+    "ACH_DEAL_OVERKILL_DAMAGE_WITH_WEAPON": {
+      "translations": {
+        "english": {
+          "name": "It's Super Effective!",
+          "description": "Deal over 500 damage with a weapon or an unarmed attack"
+        },
+        "schinese": {
+          "name": "效果拔群！",
+          "description": "用武器或徒手攻击造成超过500点伤害。"
+        }
+      }
+    },
+    "ACH_DISARM_X_TRAPS": {
+      "translations": {
+        "english": {
+          "name": "It's Always the Blue Wire",
+          "description": "Disarm 50 traps"
+        },
+        "schinese": {
+          "name": "永远是蓝线",
+          "description": "拆除50个陷阱。"
+        }
+      }
+    },
+    "ACH_DISCOVER_X_SECRETS": {
+      "translations": {
+        "english": {
+          "name": "Snoop Dog",
+          "description": "Discover 10 hidden objects or passages (traps don't count)"
+        },
+        "schinese": {
+          "name": "嗅探大师",
+          "description": "发现10个隐藏物品或通道（陷阱不计）。"
+        }
+      }
+    },
+    "ACH_EAT_X_MEALS": {
+      "translations": {
+        "english": {
+          "name": "Rat Meat Gourmand",
+          "description": "Eat 50 meals"
+        },
+        "schinese": {
+          "name": "鼠肉美食家",
+          "description": "食用50份餐食。"
+        }
+      }
+    },
+    "ACH_EVADE_3_ATTACKS": {
+      "translations": {
+        "english": {
+          "name": "Can't Touch This!",
+          "description": "Evade 3 attacks in a row in a single turn"
+        },
+        "schinese": {
+          "name": "一下都碰不到！",
+          "description": "在一个回合内连续闪避3次攻击。"
+        }
+      }
+    },
+    "ACH_EXECUTE_X_HUMANS": {
+      "translations": {
+        "english": {
+          "name": "Hitman",
+          "description": "Kill 10 humans using the Execute attack"
+        },
+        "schinese": {
+          "name": "职业杀手",
+          "description": "使用“处决”攻击杀死10个人类。"
+        }
+      }
+    },
+    "ACH_FINISH_AS_MUTANT": {
+      "translations": {
+        "english": {
+          "name": "Mutated Happily Ever After",
+          "description": "Finished the game as a mutant."
+        },
+        "schinese": {
+          "name": "变异者的幸福结局",
+          "description": "以变异体身份完成游戏。"
+        }
+      }
+    },
+    "ACH_FIRST_BLOOD": {
+      "translations": {
+        "english": {
+          "name": "First Blood!",
+          "description": "Kill a living creature"
+        },
+        "schinese": {
+          "name": "第一滴血！",
+          "description": "杀死一只生物。"
+        }
+      }
+    },
+    "ACH_FREEZE_X_ENEMIES": {
+      "translations": {
+        "english": {
+          "name": "Mr. Freeze",
+          "description": "Freeze enemies 30 times"
+        },
+        "schinese": {
+          "name": "急冻先生",
+          "description": "冻结敌人30次。"
+        }
+      }
+    },
+    "ACH_GET_KILLED_BY_SAME_ROBOT_3_TIMES": {
+      "translations": {
+        "english": {
+          "name": "I'm Afraid I Can't Let You Do That",
+          "description": "Get killed by the same robot 3 times in one sitting"
+        },
+        "schinese": {
+          "name": "恐怕我不能让你这么做",
+          "description": "在一次连续游玩中被同一台机器人杀死3次。"
+        }
+      }
+    },
+    "ACH_HACK_X_LOCKS": {
+      "translations": {
+        "english": {
+          "name": "Manual Override",
+          "description": "Hack 50 electronic locks"
+        },
+        "schinese": {
+          "name": "手动接管",
+          "description": "破解50把电子锁。"
+        }
+      }
+    },
+    "ACH_IGNITE_X_ENEMIES": {
+      "translations": {
+        "english": {
+          "name": "Pyromaniac",
+          "description": "Ignite enemies 30 times"
+        },
+        "schinese": {
+          "name": "纵火狂",
+          "description": "点燃敌人30次。"
+        }
+      }
+    },
+    "ACH_INCAPACITATE_X_ENEMIES": {
+      "translations": {
+        "english": {
+          "name": "Resisted Arrest",
+          "description": "Incapacitate enemies 30 times"
+        },
+        "schinese": {
+          "name": "拒捕无效",
+          "description": "使30名敌人失去行动能力。"
+        }
+      }
+    },
+    "ACH_KILL_ENEMY_WITH_DIRTY_KICK": {
+      "translations": {
+        "english": {
+          "name": "Chuck Attack",
+          "description": "Kill an enemy with Dirty Kick"
+        },
+        "schinese": {
+          "name": "夺命阴踢",
+          "description": "用“下流踢”杀死一名敌人。"
+        }
+      }
+    },
+    "ACH_KILL_ENEMY_WITH_LAST_BULLET": {
+      "translations": {
+        "english": {
+          "name": "Do You Feel Lucky, Punk?",
+          "description": "Kill an enemy with the last bullet in the magazine"
+        },
+        "schinese": {
+          "name": "你觉得自己走运吗，混蛋？",
+          "description": "用弹匣中的最后一颗子弹杀死一名敌人。"
+        }
+      }
+    },
+    "ACH_KILL_ONLY_YOURSELF_WITH_GRENADE": {
+      "translations": {
+        "english": {
+          "name": "You Throw Like a Girl",
+          "description": "Kill only yourself with a grenade"
+        },
+        "schinese": {
+          "name": "投掷鬼才",
+          "description": "用一枚手雷只炸死自己。"
+        }
+      }
+    },
+    "ACH_KILL_TCHORT": {
+      "translations": {
+        "english": {
+          "name": "Biodeicide",
+          "description": "Whether it was a monster or a god, it's dead now."
+        },
+        "schinese": {
+          "name": "生物弑神",
+          "description": "无论它是怪物还是神，现在都已死去。"
+        }
+      }
+    },
+    "ACH_KILL_X_HUMANS": {
+      "translations": {
+        "english": {
+          "name": "Antisocial Tendencies",
+          "description": "Kill 100 humans"
+        },
+        "schinese": {
+          "name": "反社会倾向",
+          "description": "杀死100个人类。"
+        }
+      }
+    },
+    "ACH_KILL_X_INSECTOIDS": {
+      "translations": {
+        "english": {
+          "name": "It's Buggy",
+          "description": "Kill 100 insectoids"
+        },
+        "schinese": {
+          "name": "虫虫成灾",
+          "description": "杀死100只昆虫类敌人。"
+        }
+      }
+    },
+    "ACH_KILL_X_RATHOUNDS": {
+      "translations": {
+        "english": {
+          "name": "Somebody Called For an Exterminator?",
+          "description": "Kill 100 rathounds"
+        },
+        "schinese": {
+          "name": "有人叫灭鼠队吗？",
+          "description": "杀死100只鼠犬。"
+        }
+      }
+    },
+    "ACH_KILL_X_ROBOTS": {
+      "translations": {
+        "english": {
+          "name": "Terminator Exterminator",
+          "description": "Kill 50 robots"
+        },
+        "schinese": {
+          "name": "机器人终结者",
+          "description": "杀死50台机器人。"
+        }
+      }
+    },
+    "ACH_KILL_X_WITH_ACID": {
+      "translations": {
+        "english": {
+          "name": "Acid Trip",
+          "description": "Kill 50 enemies with acid"
+        },
+        "schinese": {
+          "name": "酸蚀幻旅",
+          "description": "用酸液杀死50名敌人。"
+        }
+      }
+    },
+    "ACH_KILL_X_WITH_CROSSBOW": {
+      "translations": {
+        "english": {
+          "name": "Put this Apple on Your Head",
+          "description": "Kill 50 enemies with a crossbow"
+        },
+        "schinese": {
+          "name": "把苹果顶在头上",
+          "description": "用弩杀死50名敌人。"
+        }
+      }
+    },
+    "ACH_KILL_X_WITH_ENERGY_WEAPONS": {
+      "translations": {
+        "english": {
+          "name": "Phasers Set to Kill",
+          "description": "Kill 50 enemies with energy weapons"
+        },
+        "schinese": {
+          "name": "相位枪，击杀模式",
+          "description": "用能量武器杀死50名敌人。"
+        }
+      }
+    },
+    "ACH_KILL_X_WITH_FIREARMS": {
+      "translations": {
+        "english": {
+          "name": "Run and Gun",
+          "description": "Kill 50 enemies with firearms"
+        },
+        "schinese": {
+          "name": "边跑边打",
+          "description": "用火器杀死50名敌人。"
+        }
+      }
+    },
+    "ACH_KILL_X_WITH_FISTS": {
+      "translations": {
+        "english": {
+          "name": "Backalley Pugilism",
+          "description": "Kill 50 enemies unarmed or with fist weapons"
+        },
+        "schinese": {
+          "name": "后巷格斗术",
+          "description": "徒手或使用拳套武器杀死50名敌人。"
+        }
+      }
+    },
+    "ACH_KILL_X_WITH_GRENADES": {
+      "translations": {
+        "english": {
+          "name": "Fire in the Hole!",
+          "description": "Kill 50 enemies with grenades"
+        },
+        "schinese": {
+          "name": "小心手雷！",
+          "description": "用手雷杀死50名敌人。"
+        }
+      }
+    },
+    "ACH_KILL_X_WITH_KNIFE": {
+      "translations": {
+        "english": {
+          "name": "Mr. Stabby",
+          "description": "Kill 50 enemies with a knife"
+        },
+        "schinese": {
+          "name": "戳刺先生",
+          "description": "用刀杀死50名敌人。"
+        }
+      }
+    },
+    "ACH_KILL_X_WITH_METATHERMICS": {
+      "translations": {
+        "english": {
+          "name": "Fire and Ice",
+          "description": "Kill 50 enemies with metathermic psi abilities"
+        },
+        "schinese": {
+          "name": "冰与火",
+          "description": "用灵能热力学技能杀死50名敌人。"
+        }
+      }
+    },
+    "ACH_KILL_X_WITH_ONE_BURST": {
+      "translations": {
+        "english": {
+          "name": "Spray And Pray",
+          "description": "Kill 3 enemies with a single burst attack"
+        },
+        "schinese": {
+          "name": "扫射祈祷",
+          "description": "用一次连发攻击杀死3名敌人。"
+        }
+      }
+    },
+    "ACH_KILL_X_WITH_ONE_GRENADE": {
+      "translations": {
+        "english": {
+          "name": "Within The Budget",
+          "description": "Kill 5 enemies with a single grenade"
+        },
+        "schinese": {
+          "name": "控制预算",
+          "description": "用一枚手雷杀死5名敌人。"
+        }
+      }
+    },
+    "ACH_KILL_X_WITH_PSYCHOKINETICS": {
+      "translations": {
+        "english": {
+          "name": "Reach Out and Touch Somebody",
+          "description": "Kill 50 enemies with psychokinetic psi abilities"
+        },
+        "schinese": {
+          "name": "隔空触杀",
+          "description": "用念动力灵能技能杀死50名敌人。"
+        }
+      }
+    },
+    "ACH_KILL_X_WITH_SLEDGEHAMMER": {
+      "translations": {
+        "english": {
+          "name": "It's Hammer Time!",
+          "description": "Kill 50 enemies with a sledgehammer"
+        },
+        "schinese": {
+          "name": "大锤时间！",
+          "description": "用大锤杀死50名敌人。"
+        }
+      }
+    },
+    "ACH_KILL_X_WITH_SPEAR": {
+      "translations": {
+        "english": {
+          "name": "Impaler",
+          "description": "Kill 50 enemies with a spear"
+        },
+        "schinese": {
+          "name": "穿刺者",
+          "description": "用长矛杀死50名敌人。"
+        }
+      }
+    },
+    "ACH_KILL_X_WITH_SWORD": {
+      "translations": {
+        "english": {
+          "name": "Die by the Sword",
+          "description": "Kill 50 enemies with a sword"
+        },
+        "schinese": {
+          "name": "死于剑下",
+          "description": "用剑杀死50名敌人。"
+        }
+      }
+    },
+    "ACH_KILL_X_WITH_TEMPORAL_MANIPULATION": {
+      "translations": {
+        "english": {
+          "name": "Your Time is Up!",
+          "description": "Kill 50 enemies with temporal manipulation psi abilities"
+        },
+        "schinese": {
+          "name": "你的时间到了！",
+          "description": "用时间操控灵能技能杀死50名敌人。"
+        }
+      }
+    },
+    "ACH_KILL_X_WITH_THOUGHT_CONTROL": {
+      "translations": {
+        "english": {
+          "name": "Look Into My Eyes",
+          "description": "Kill 50 enemies with thought control psi abilities"
+        },
+        "schinese": {
+          "name": "看着我的眼睛",
+          "description": "用思维控制灵能技能杀死50名敌人。"
+        }
+      }
+    },
+    "ACH_KILL_X_WITH_TRAPS": {
+      "translations": {
+        "english": {
+          "name": "Mine, All Mine!",
+          "description": "Kill 50 enemies with traps"
+        },
+        "schinese": {
+          "name": "这些雷全是我的！",
+          "description": "用陷阱杀死50名敌人。"
+        }
+      }
+    },
+    "ACH_KILL_YOUR_DOPPELGANGER": {
+      "translations": {
+        "english": {
+          "name": "There Can Be Only One",
+          "description": "Kill your doppelganger"
+        },
+        "schinese": {
+          "name": "只能有一个",
+          "description": "杀死你的灵能分身。"
+        }
+      }
+    },
+    "ACH_LEAVE_ZONE_IN_COMBAT": {
+      "translations": {
+        "english": {
+          "name": "Tactical Retreat",
+          "description": "Leave an area during combat"
+        },
+        "schinese": {
+          "name": "战术撤退",
+          "description": "在战斗中离开一个区域。"
+        }
+      }
+    },
+    "ACH_MISS_X_AIMED_SHOTS": {
+      "translations": {
+        "english": {
+          "name": "Back To The Shooting Range...",
+          "description": "Miss 10 aimed shots"
+        },
+        "schinese": {
+          "name": "回靶场再练练……",
+          "description": "打空10次瞄准射击。"
+        }
+      }
+    },
+    "ACH_PICK_X_LOCKS": {
+      "translations": {
+        "english": {
+          "name": "Skeleton Key",
+          "description": "Pick 50 mechanical locks"
+        },
+        "schinese": {
+          "name": "万能钥匙",
+          "description": "撬开50把机械锁。"
+        }
+      }
+    },
+    "ACH_PICK_X_MUSHROOMS": {
+      "translations": {
+        "english": {
+          "name": "Shroomhead",
+          "description": "Pick 100 mushrooms"
+        },
+        "schinese": {
+          "name": "蘑菇脑袋",
+          "description": "采集100个蘑菇。"
+        }
+      }
+    },
+    "ACH_RESTEALTH_IN_COMBAT": {
+      "translations": {
+        "english": {
+          "name": "Now You See Me...",
+          "description": "Successfully restealth during combat"
+        },
+        "schinese": {
+          "name": "现在你看不到我了……",
+          "description": "在战斗中成功重新进入潜行。"
+        }
+      }
+    },
+    "ACH_SHATTER_ENEMY": {
+      "translations": {
+        "english": {
+          "name": "Rest In Pieces",
+          "description": "Shatter an enemy"
+        },
+        "schinese": {
+          "name": "碎成渣吧",
+          "description": "使一名敌人粉碎。"
+        }
+      }
+    },
+    "ACH_SHORTCIRCUIT_X_ENEMIES": {
+      "translations": {
+        "english": {
+          "name": "What Does This Button Do?",
+          "description": "Short-circuit enemies 30 times"
+        },
+        "schinese": {
+          "name": "这个按钮有什么用？",
+          "description": "使敌人短路30次。"
+        }
+      }
+    },
+    "ACH_SNIPE_FULL_HP_ENEMY": {
+      "translations": {
+        "english": {
+          "name": "One Shot - One Kill",
+          "description": "Snipe down a full health enemy"
+        },
+        "schinese": {
+          "name": "一枪一杀",
+          "description": "狙击杀死一名满血敌人。"
+        }
+      }
+    },
+    "ACH_STEAL_X_ITEMS": {
+      "translations": {
+        "english": {
+          "name": "Kleptomaniac",
+          "description": "Steal 30 items"
+        },
+        "schinese": {
+          "name": "盗窃癖",
+          "description": "偷窃30件物品。"
+        }
+      }
+    },
+    "ACH_STUN_X_ENEMIES": {
+      "translations": {
+        "english": {
+          "name": "Look At All The Pretty Stars",
+          "description": "Stun enemies 30 times"
+        },
+        "schinese": {
+          "name": "满眼都是星星",
+          "description": "眩晕敌人30次。"
+        }
+      }
+    },
+    "ACH_SURVIVE_WITH_1_HP": {
+      "translations": {
+        "english": {
+          "name": "Just a Flesh Wound",
+          "description": "Survive an attack with 1 health"
+        },
+        "schinese": {
+          "name": "只是皮肉伤",
+          "description": "以1点生命值承受一次攻击并存活。"
+        }
+      }
+    },
+    "ACH_USE_X_ADRENALINE_SHOTS": {
+      "translations": {
+        "english": {
+          "name": "Thrill Junkie",
+          "description": "Use 30 adrenaline shots"
+        },
+        "schinese": {
+          "name": "亢奋成瘾",
+          "description": "使用30支肾上腺素注射剂。"
+        }
+      }
+    },
+    "ACH_USE_X_HEALTH_HYPOS": {
+      "translations": {
+        "english": {
+          "name": "Universal Recipient",
+          "description": "Use 50 health hypos"
+        },
+        "schinese": {
+          "name": "万能受血者",
+          "description": "使用50支生命治疗针。"
+        }
+      }
+    },
+    "ACH_USE_X_MORPHINE_SHOTS": {
+      "translations": {
+        "english": {
+          "name": "Pain Free",
+          "description": "Use 15 morphine shots"
+        },
+        "schinese": {
+          "name": "疼痛消失",
+          "description": "使用15支吗啡注射剂。"
+        }
+      }
+    },
+    "ACH_USE_X_PSI_BOOSTERS": {
+      "translations": {
+        "english": {
+          "name": "The Other Side",
+          "description": "Use 50 psi boosters"
+        },
+        "schinese": {
+          "name": "灵能彼岸",
+          "description": "使用50支灵能增强剂。"
+        }
+      }
+    }
+  }
+}
