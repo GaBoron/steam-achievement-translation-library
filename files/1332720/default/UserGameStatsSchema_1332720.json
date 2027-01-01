@@ -1,0 +1,612 @@
+{
+  "version": 1,
+  "app_id": "1332720",
+  "variant_id": "default",
+  "source_sha256": "84f92bba8cb716a42c62a464652a2c785ded67647c4c232bdebef480db299927",
+  "languages": [
+    "english",
+    "schinese"
+  ],
+  "achievements": {
+    "GET_25K": {
+      "translations": {
+        "english": {
+          "name": "Safe thief",
+          "description": "50k$ balance in DarkBank"
+        },
+        "schinese": {
+          "name": "安全的小偷",
+          "description": "在 DarkBank 里存 50000 美元"
+        }
+      }
+    },
+    "FIRST_HEIST": {
+      "translations": {
+        "english": {
+          "name": "First heist",
+          "description": "Complete the first heist"
+        },
+        "schinese": {
+          "name": "第一个盗宝案",
+          "description": "完成第一个盗宝案"
+        }
+      }
+    },
+    "GET_CAUGHT": {
+      "translations": {
+        "english": {
+          "name": "Whoops",
+          "description": "Get caught by the police"
+        },
+        "schinese": {
+          "name": "啊哦",
+          "description": "被警察抓住"
+        }
+      }
+    },
+    "STEAL_SPECIAL_ITEM": {
+      "translations": {
+        "english": {
+          "name": "Special item",
+          "description": "Steal a special item"
+        },
+        "schinese": {
+          "name": "特殊物品",
+          "description": "偷取一个特殊物品"
+        }
+      }
+    },
+    "COMPLETE_STORY": {
+      "translations": {
+        "english": {
+          "name": "Free man",
+          "description": "Complete the story mode"
+        },
+        "schinese": {
+          "name": "自由人",
+          "description": "完成剧情模式"
+        }
+      }
+    },
+    "GET_LEVEL_25": {
+      "translations": {
+        "english": {
+          "name": "Knowledge",
+          "description": "Get to Level 25"
+        },
+        "schinese": {
+          "name": "知识",
+          "description": "升到 25 级"
+        }
+      }
+    },
+    "BUY_GARAGE": {
+      "translations": {
+        "english": {
+          "name": "Garage owner",
+          "description": "Buy a garage"
+        },
+        "schinese": {
+          "name": "车库拥有者",
+          "description": "购买车库"
+        }
+      }
+    },
+    "ESCAPE_COPS": {
+      "translations": {
+        "english": {
+          "name": "Escape cops",
+          "description": "Escape from cops without leaving the location"
+        },
+        "schinese": {
+          "name": "逃脱警察",
+          "description": "不离开现场的情况下摆脱警察"
+        }
+      }
+    },
+    "PAY_RENT": {
+      "translations": {
+        "english": {
+          "name": "Pay rent",
+          "description": "Pay rent like a normal citizen would"
+        },
+        "schinese": {
+          "name": "付房租",
+          "description": "像普通公民一样付房租"
+        }
+      }
+    },
+    "COMPLETE_MADISON": {
+      "translations": {
+        "english": {
+          "name": "Madison St.",
+          "description": "Complete all residences in Madison Street"
+        },
+        "schinese": {
+          "name": "Madison 街",
+          "description": "完成 Madison 街的所有任务"
+        }
+      }
+    },
+    "COMPLETE_HILLVILLE": {
+      "translations": {
+        "english": {
+          "name": "Hillville St.",
+          "description": "Complete all residences in Hillville Street"
+        },
+        "schinese": {
+          "name": "Hillville 街",
+          "description": "完成 Hillville 街的所有任务"
+        }
+      }
+    },
+    "EASTER_EGGS": {
+      "translations": {
+        "english": {
+          "name": "Collect all 5 easter eggs",
+          "description": "Find all photos from Thief Simulator 1"
+        },
+        "schinese": {
+          "name": "收集全部 5 个彩蛋",
+          "description": "找到 5 张小偷模拟器 1 代的彩蛋照片"
+        }
+      }
+    },
+    "GO_TO_JAIL": {
+      "translations": {
+        "english": {
+          "name": "Lawbreaker",
+          "description": "Go to jail"
+        },
+        "schinese": {
+          "name": "不法分子",
+          "description": "进监狱"
+        }
+      }
+    },
+    "30_DAYS": {
+      "translations": {
+        "english": {
+          "name": "A month",
+          "description": "Pass 30 in-game days"
+        },
+        "schinese": {
+          "name": "一个月",
+          "description": "度过 30 天游戏时间"
+        }
+      }
+    },
+    "150_LOCKS": {
+      "translations": {
+        "english": {
+          "name": "Mr. Lockpick",
+          "description": "Open 150 locks"
+        },
+        "schinese": {
+          "name": "开锁先生",
+          "description": "开 150 把锁"
+        }
+      }
+    },
+    "250_ITEMS": {
+      "translations": {
+        "english": {
+          "name": "I like stealing",
+          "description": "Steal 250 items"
+        },
+        "schinese": {
+          "name": "我爱偷东西",
+          "description": "偷 250 个小件"
+        }
+      }
+    },
+    "500_ITEMS": {
+      "translations": {
+        "english": {
+          "name": "Half a thousand",
+          "description": "Steal 500 items"
+        },
+        "schinese": {
+          "name": "五百",
+          "description": "偷 500 个小件"
+        }
+      }
+    },
+    "25_BIG_ITEMS": {
+      "translations": {
+        "english": {
+          "name": "Carrier",
+          "description": "Steal 25 big items"
+        },
+        "schinese": {
+          "name": "搬运人",
+          "description": "偷 25 个大件"
+        }
+      }
+    },
+    "75_BIG_ITEMS": {
+      "translations": {
+        "english": {
+          "name": "My poor trunk",
+          "description": "Steal 75 big items"
+        },
+        "schinese": {
+          "name": "我可怜的行李箱",
+          "description": "偷 75 个大件"
+        }
+      }
+    },
+    "25_MISSIONS": {
+      "translations": {
+        "english": {
+          "name": "Errand boy",
+          "description": "Complete 25 missions"
+        },
+        "schinese": {
+          "name": "跑腿的",
+          "description": "完成 25 个任务"
+        }
+      }
+    },
+    "25_PICKPOCKET": {
+      "translations": {
+        "english": {
+          "name": "Long hand",
+          "description": "Pickpocket 25 people"
+        },
+        "schinese": {
+          "name": "小手不干净",
+          "description": "扒窃 25 人"
+        }
+      }
+    },
+    "15_KM": {
+      "translations": {
+        "english": {
+          "name": "Traveler",
+          "description": "Travel 15km"
+        },
+        "schinese": {
+          "name": "旅行者",
+          "description": "移动 15 km"
+        }
+      }
+    },
+    "ESCAPE_JAIL": {
+      "translations": {
+        "english": {
+          "name": "Prison break",
+          "description": "Escape jail"
+        },
+        "schinese": {
+          "name": "越狱",
+          "description": "逃出监狱"
+        }
+      }
+    },
+    "KIDNAPPER_VAN": {
+      "translations": {
+        "english": {
+          "name": "Suspicious van",
+          "description": "Find the kidnapper's van"
+        },
+        "schinese": {
+          "name": "可疑的货车",
+          "description": "找到绑匪的货车"
+        }
+      }
+    },
+    "DRUNK": {
+      "translations": {
+        "english": {
+          "name": "Dude, get sober",
+          "description": "Steal an item while drunk"
+        },
+        "schinese": {
+          "name": "哥们，清醒清醒吧",
+          "description": "醉酒时偷一件物品"
+        }
+      }
+    },
+    "STOLEN_REWARD": {
+      "translations": {
+        "english": {
+          "name": "StolenRewards",
+          "description": "Get all rewards on StolenRewards"
+        },
+        "schinese": {
+          "name": "StolenRewards",
+          "description": "在 StolenRewards 网站上领取所有奖励"
+        }
+      }
+    },
+    "HOT_ITEM": {
+      "translations": {
+        "english": {
+          "name": "So hot it burns",
+          "description": "Sell a hot item"
+        },
+        "schinese": {
+          "name": "热得烫手",
+          "description": "卖掉一件热卖物品"
+        }
+      }
+    },
+    "POLICEMAN": {
+      "translations": {
+        "english": {
+          "name": "Police down",
+          "description": "Take out a policeman / policewoman"
+        },
+        "schinese": {
+          "name": "警员倒地",
+          "description": "干掉一名警察/女警察"
+        }
+      }
+    },
+    "STOLEN_CARS": {
+      "translations": {
+        "english": {
+          "name": "Car dealer",
+          "description": "Steal all cars / vehicles"
+        },
+        "schinese": {
+          "name": "汽车经销商",
+          "description": "偷所有汽车/车辆"
+        }
+      }
+    },
+    "GTA": {
+      "translations": {
+        "english": {
+          "name": "GTA",
+          "description": "Escape a 3 star police chase"
+        },
+        "schinese": {
+          "name": "GTA",
+          "description": "逃离 3 星通缉的警察追捕"
+        }
+      }
+    },
+    "KNOCK_OUT": {
+      "translations": {
+        "english": {
+          "name": "Brutal thief",
+          "description": "Knock out 30 people (baton / sleeping gas / tranquilizer)"
+        },
+        "schinese": {
+          "name": "残忍的小偷",
+          "description": "击倒30人（警棍 / 催眠气体 / 麻醉剂）"
+        }
+      }
+    },
+    "PAINTINGS": {
+      "translations": {
+        "english": {
+          "name": "Art collector",
+          "description": "Fill all places with paintings in your hideout"
+        },
+        "schinese": {
+          "name": "艺术收藏家",
+          "description": "在你的藏身处所有可挂画的位置都挂上画作"
+        }
+      }
+    },
+    "BLACKBAY": {
+      "translations": {
+        "english": {
+          "name": "Blackbay",
+          "description": "Complete 20 lists on Blackbay"
+        },
+        "schinese": {
+          "name": "黑湾",
+          "description": "在黑湾上完成 20 次通缉物品清单"
+        }
+      }
+    },
+    "TRANQ": {
+      "translations": {
+        "english": {
+          "name": "Shh, time to sleep",
+          "description": "Buy the tranquilizer gun"
+        },
+        "schinese": {
+          "name": "嘘，该睡觉了",
+          "description": "买一把麻醉枪"
+        }
+      }
+    },
+    "MASK": {
+      "translations": {
+        "english": {
+          "name": "Who am I?",
+          "description": "Buy the ski mask"
+        },
+        "schinese": {
+          "name": "我是谁？",
+          "description": "购买滑雪面具"
+        }
+      }
+    },
+    "VERY_DRUNK": {
+      "translations": {
+        "english": {
+          "name": "I'M CELEBRATING",
+          "description": "Get so drunk you can't drink any more"
+        },
+        "schinese": {
+          "name": "我正在庆祝",
+          "description": "喝得太醉了，再也喝不下了"
+        }
+      }
+    },
+    "UPGRADE_HOUSE": {
+      "translations": {
+        "english": {
+          "name": "House Flipper",
+          "description": "Fix your house"
+        },
+        "schinese": {
+          "name": "房产达人",
+          "description": "修缮房屋"
+        }
+      }
+    },
+    "PARCELS": {
+      "translations": {
+        "english": {
+          "name": "Courier",
+          "description": "Open 5 parcel lockers"
+        },
+        "schinese": {
+          "name": "快递员",
+          "description": "打开 5 个快递柜"
+        }
+      }
+    },
+    "PAYPHONE_MADISON": {
+      "translations": {
+        "english": {
+          "name": "Quick work",
+          "description": "Complete payphone missions in Madison St."
+        },
+        "schinese": {
+          "name": "手脚麻利",
+          "description": "完成 Madison 街的电话挑战任务"
+        }
+      }
+    },
+    "SPECIAL_SKILLS": {
+      "translations": {
+        "english": {
+          "name": "So special",
+          "description": "Learn 8 special skills"
+        },
+        "schinese": {
+          "name": "如此特别",
+          "description": "学习 8 个特殊技能"
+        }
+      }
+    },
+    "PAYPHONE_HILLVILLE": {
+      "translations": {
+        "english": {
+          "name": "Quick, hard work",
+          "description": "Complete payphone missions in Hillville St."
+        },
+        "schinese": {
+          "name": "快速且辛苦的工作",
+          "description": "完成 Hillville 街的电话挑战任务"
+        }
+      }
+    },
+    "BUY_MUSTANG": {
+      "translations": {
+        "english": {
+          "name": "Need for speed",
+          "description": "Buy the Shadowhawk GT"
+        },
+        "schinese": {
+          "name": "极品飞车",
+          "description": "购买 Shadowhawk GT"
+        }
+      }
+    },
+    "HARDCORE_STORY": {
+      "translations": {
+        "english": {
+          "name": "Hardcore thief",
+          "description": "Complete the story on hardcore mode"
+        },
+        "schinese": {
+          "name": "硬核小偷",
+          "description": "以硬核模式完成剧情模式"
+        }
+      }
+    },
+    "MONEY_MAKER": {
+      "translations": {
+        "english": {
+          "name": "Money maker",
+          "description": "Make total of 175k$"
+        },
+        "schinese": {
+          "name": "摇钱树",
+          "description": "在 DarkBank 总计存款 175000 美元"
+        }
+      }
+    },
+    "CONTRACTS": {
+      "translations": {
+        "english": {
+          "name": "Thief Contract",
+          "description": "Complete 10 contracts"
+        },
+        "schinese": {
+          "name": "小偷合约",
+          "description": "完成 10 个小偷合约"
+        }
+      }
+    },
+    "DISCOVER_200_ITEMS": {
+      "translations": {
+        "english": {
+          "name": "Thief discoverer",
+          "description": "Discover 200 stealable items"
+        },
+        "schinese": {
+          "name": "窃贼发现者",
+          "description": "发现 200 件可偷物品"
+        }
+      }
+    },
+    "HIDDEN_ITEMS": {
+      "translations": {
+        "english": {
+          "name": "Clever eye",
+          "description": "Find 10 hidden items"
+        },
+        "schinese": {
+          "name": "敏锐的眼光",
+          "description": "找到 10 个隐藏物品"
+        }
+      }
+    },
+    "BLACKBAY_50": {
+      "translations": {
+        "english": {
+          "name": "Blackbay Master",
+          "description": "Complete 50 lists on Blackbay"
+        },
+        "schinese": {
+          "name": "黑湾大师",
+          "description": "在黑湾上完成 50 次通缉物品清单"
+        }
+      }
+    },
+    "DIG_HOLES": {
+      "translations": {
+        "english": {
+          "name": "Treasure hunter",
+          "description": "Dig 5 holes"
+        },
+        "schinese": {
+          "name": "宝藏猎人",
+          "description": "挖 5 个洞‌"
+        }
+      }
+    },
+    "SURVIVALIST": {
+      "translations": {
+        "english": {
+          "name": "Survivalist",
+          "description": "Survive a week on Survival mode"
+        },
+        "schinese": {
+          "name": "生存主义者",
+          "description": "在生存模式下存活一周"
+        }
+      }
+    }
+  }
+}
