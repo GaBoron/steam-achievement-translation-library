@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_1461920.json"`
-Source SHA-256: `"eb7fe39d068fb4432fe685df42152fdde04ccf27d3f554ec686c5004b7a7d2d5"`
+Source SHA-256: `"e5c222527c945e2129cb4816d22bef07bfbda92ca7f6415048369ae2bdf2e0aa"`
 Added: 57; Changed: 0; Removed: 0
 
 ## Added: `"NEW_ACHIEVEMENT_01"`
@@ -91,7 +91,7 @@ Added: 57; Changed: 0; Removed: 0
 - **english:** `"全ての宝箱を開いた。"`
 - **japanese:** `"全ての宝箱を開いた。"`
 - **koreana:** `"모든 보물 상자를 열었다."`
-- **schinese:** `"开启所有宝箱。"`
+- **schinese:** `"在同一周目内开启所有宝箱。"`
 - **tchinese:** `"開啟所有寶箱。"`
 
 ## Added: `"NEW_ACHIEVEMENT_06"`
