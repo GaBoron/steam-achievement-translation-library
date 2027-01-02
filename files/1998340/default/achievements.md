@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_1998340.json"`
-Source SHA-256: `"761f4bef5cf0cc4b835462f2145c4845469940f51f5d5308dbb72542bb022eac"`
+Source SHA-256: `"4c8f52bf7e60aa2d85638b2b8a9b2f14715f878ffb7aa7ce3d25b544b8213cb7"`
 Added: 47; Changed: 0; Removed: 0
 
 ## Added: `"ACHIEVEMENT_00"`
@@ -433,8 +433,8 @@ Added: 47; Changed: 0; Removed: 0
 
 - **english:** `"[Coitus] Physical intercourse. The precourse to life."`
 - **japanese:** `"【性交（せいこう）】性的な肉体の交わりであり男女の性器の結合。生の目的の一つ。"`
-- **schinese:** `"【性交】性的肉体交合，男女器物的结合。生命的目的之一。"`
-- **tchinese:** `"【性交】性的肉體交合，男女器物的結合。生命的目的之一。"`
+- **schinese:** `"【性交】性的肉体交合，男女生殖器的结合。生命的目的之一。"`
+- **tchinese:** `"【性交】性的肉體交合，男女生殖器的結合。生命的目的之一。"`
 
 ## Added: `"ACHIEVEMENT_27"`
 
