@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_566540.json"`
-Source SHA-256: `"577f84766134e80260a74b7a22c303717db2125268b5bab579a69ce1a1c857a4"`
+Source SHA-256: `"594c9f2b2e1c5e1dcf505ea1afe76eef7be7762eac73a5a4e766f0416c35fabf"`
 Added: 57; Changed: 0; Removed: 0
 
 ## Added: `"ACHIEVEMENT0"`
@@ -830,7 +830,7 @@ Added: 57; Changed: 0; Removed: 0
 - **french:** `"« J'ai peur. J'ai peur. J'ai peur. J'ai peur. J'ai si peur. J'ai peur. J'ai peur. J'ai peur. J'ai peur. J'ai peur. J'ai peur. J'ai peur. J'ai si peur. J'ai peur. J'ai peur. J'ai peur. J'ai peur. J'ai peur. J'ai peur. J'ai peur. J'ai si peur. J'ai peur. J'ai peur. J'ai peur. »"`
 - **japanese:** `"恐ろしい。恐ろしい。恐ろしい。恐ろしい。恐ろしい。恐ろしい。恐ろしい。恐ろしい。恐ろしい。恐ろしい。恐ろしい。恐ろしい。恐ろしい。"`
 - **schinese:** `"好恐怖、好恐怖、好恐怖、好恐怖、好恐怖、好恐怖、好恐怖、好恐怖、好恐怖、好恐怖、好恐怖、好恐怖、好恐怖、"`
-- **tchinese:** `"好恐怖、好恐怖、好恐怖、好恐怖、好恐怖、好恐怖、好恐怖、好恐怖、好恐怖、好恐怖、好恐怖、好恐怖、好恐怖、好恐怖、好恐怖、好恐怖、"`
+- **tchinese:** `"好恐怖、好恐怖、好恐怖、好恐怖、好恐怖、好恐怖、好恐怖、好恐怖、好恐怖、好恐怖、好恐怖、好恐怖、好恐怖、"`
 
 ## Added: `"ACHIEVEMENT50"`
 
