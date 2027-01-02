@@ -1,7 +1,7 @@
 # Achievement review
 
 Schema: `"UserGameStatsSchema_1457520.json"`
-Source SHA-256: `"78781ebb4c7382e49724301df152fd08baf2a662a1fb6ec71c28951bc731c995"`
+Source SHA-256: `"786340ff254d8bcdec868ea7f2cba56e5e1e00882e55c13816844b5fafb109cb"`
 Added: 49; Changed: 0; Removed: 0
 
 ## Added: `"NEW_ACHIEVEMENT_01"`
@@ -163,7 +163,7 @@ Added: 49; Changed: 0; Removed: 0
 - **english:** `"Opened every treasure chest in a single playthrough."`
 - **japanese:** `"全ての宝箱を開いた。"`
 - **koreana:** `"모든 보물 상자를 열었다."`
-- **schinese:** `"开启所有宝箱。"`
+- **schinese:** `"在同一周目内开启所有宝箱。"`
 - **tchinese:** `"開啟所有寶箱。"`
 
 ## Added: `"NEW_ACHIEVEMENT_10"`
@@ -541,7 +541,7 @@ Added: 49; Changed: 0; Removed: 0
 - **english:** `"Cleared the game with all your party members' levels below 40."`
 - **japanese:** `"全員レベル40以下でゲームをクリアした。"`
 - **koreana:** `"모든 파티원 레벨 40 이하로 게임을 클리어했다."`
-- **schinese:** `"所有人等级低于40的状态下完成游戏。"`
+- **schinese:** `"在所有成员等级均不超过40级的情况下完成游戏。"`
 - **tchinese:** `"所有人等級低於40的狀態下完成遊戲。"`
 
 ## Added: `"NEW_ACHIEVEMENT_31"`
